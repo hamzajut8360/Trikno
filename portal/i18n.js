@@ -430,17 +430,17 @@
     });
 
     // Back to main website link localized
-    const mainHref = (lang === 'es') ? '/es/index' : (lang === 'fr') ? '/fr/index' : (lang === 'en') ? '/en/index' : '/index.html';
+    const mainHref = (lang === 'es') ? '/es/' : (lang === 'fr') ? '/fr/' : (lang === 'en') ? '/en/' : '/';
     document.querySelectorAll('.btn-back-main, [data-i18n="mainSite"]').forEach(el => {
       if (el.tagName === 'A') el.setAttribute('href', mainHref);
     });
 
     // Propagate selected language to Configurator and Portfolio links
     document.querySelectorAll('a[href*="/portal/configurator/"]').forEach(el => {
-      el.setAttribute('href', '/portal/configurator/index.html?lang=' + lang);
+      el.setAttribute('href', '/portal/configurator/?lang=' + lang);
     });
     document.querySelectorAll('a[href*="/portal/portfolio/"]').forEach(el => {
-      el.setAttribute('href', '/portal/portfolio/index.html?lang=' + lang);
+      el.setAttribute('href', '/portal/portfolio/?lang=' + lang);
     });
 
     updateLangSwitchUI(lang);

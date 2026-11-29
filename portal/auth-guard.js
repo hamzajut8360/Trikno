@@ -23,7 +23,7 @@
     }
     sessionStorage.removeItem(SESSION_KEY);
     localStorage.removeItem(SESSION_KEY);
-    let loginUrl = '/portal/login.html';
+    let loginUrl = '/portal/login';
     if (window.location.protocol === 'file:') {
       loginUrl = 'login.html';
     }
@@ -35,7 +35,7 @@
   
   // If not on login page and not authenticated -> redirect to login
   if (!user && !currentPath.includes('login')) {
-    let loginUrl = '/portal/login.html';
+    let loginUrl = '/portal/login';
     if (window.location.protocol === 'file:') {
       loginUrl = 'login.html';
     }

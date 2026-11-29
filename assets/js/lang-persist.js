@@ -40,7 +40,7 @@
         var p = window.location.pathname || '/';
         var target;
         if (p === '/' || p === '/index' || p === '/index.html') {
-          target = '/' + saved + '/index';
+          target = '/' + saved + '/';
         } else {
           target = '/' + saved + p;
         }

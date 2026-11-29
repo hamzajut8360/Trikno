@@ -101,7 +101,7 @@
     }
     sessionStorage.removeItem(SESSION_KEY);
     localStorage.removeItem(SESSION_KEY);
-    let loginUrl = '/portal/login.html';
+    let loginUrl = '/portal/login';
     if (window.location.protocol === 'file:') loginUrl = 'login.html';
     window.location.replace(loginUrl);
   }

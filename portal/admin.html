@@ -375,7 +375,7 @@ img { max-width: 100%; display: block; }
 <!-- Header -->
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand" href="/index.html">
+    <a class="brand" href="/">
       <img src="/assets/img/Logo/trikno-logo.png" alt="TRIKNO Logo">
     </a>
 
@@ -394,7 +394,7 @@ img { max-width: 100%; display: block; }
         </div>
       </div>
 
-      <a href="/portal/index.html" class="btn-nav-dash" data-i18n="adminBackToDash">← Zum Dashboard</a>
+      <a href="/portal/" class="btn-nav-dash" data-i18n="adminBackToDash">← Zum Dashboard</a>
       <button type="button" class="btn-nav-logout" onclick="TriknoAuth.logout()" data-i18n="logout">Abmelden</button>
     </div>
   </div>
@@ -404,7 +404,7 @@ img { max-width: 100%; display: block; }
 <section class="app-hero">
   <div class="container">
     <div class="breadcrumb-nav">
-      <a href="/portal/index.html" data-i18n="partnerPortal">Partner Portal</a>
+      <a href="/portal/" data-i18n="partnerPortal">Partner Portal</a>
       <span>/</span>
       <span data-i18n="adminNav">Benutzerverwaltung</span>
     </div>
@@ -515,7 +515,7 @@ img { max-width: 100%; display: block; }
     </div>
     <div class="footer-bottom">
       <span data-i18n="footerCopyright">© 2026 TRIKNO AG · Alle Rechte vorbehalten.</span>
-      <a href="/index.html" data-i18n="mainSite">Hauptwebsite</a>
+      <a href="/" data-i18n="mainSite">Hauptwebsite</a>
     </div>
   </div>
 </footer>
@@ -531,7 +531,7 @@ img { max-width: 100%; display: block; }
 const currentUser = TriknoAuth.getUser();
 if (!currentUser || (currentUser.role !== 'admin' && !currentUser.email.toLowerCase().includes('admin'))) {
   alert(TriknoI18n.t('accessDenied'));
-  window.location.replace('index.html');
+  window.location.replace('/portal/');
 }
 
 let lastCreatedCreds = '';
@@ -577,7 +577,7 @@ function renderUsers() {
 }
 
 function copyCreds(email, pwd) {
-  const portalUrl = window.location.origin + '/portal/login.html';
+  const portalUrl = window.location.origin + '/portal/login';
   const text = `TRIKNO Partner Portal Credentials:\nPortal: ${portalUrl}\nEmail: ${email}\nPassword: ${pwd}`;
   navigator.clipboard.writeText(text).then(() => {
     alert(TriknoI18n.t('copySuccess') + '\n\n' + text);
@@ -601,7 +601,7 @@ document.getElementById('add-user-form').addEventListener('submit', async functi
   if (res.success) {
     const banner = document.getElementById('success-banner');
     const textEl = document.getElementById('success-text');
-    const portalUrl = window.location.origin + '/portal/login.html';
+    const portalUrl = window.location.origin + '/portal/login';
     lastCreatedCreds = `TRIKNO Partner Portal Credentials:\nPortal: ${portalUrl}\nEmail: ${email}\nPassword: ${pwd}`;
     
     const isEn = TriknoI18n.getLang() === 'en';

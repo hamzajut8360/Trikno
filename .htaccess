@@ -4,6 +4,11 @@ RewriteBase /
 
 # Prevent directory listing
 Options -Indexes
+DirectoryIndex index.html
+
+# Strip /index and /index.html from URL bar
+RewriteRule ^index(?:\.html)?$ / [R=301,NC,L]
+RewriteRule ^(en|es|fr|portal|portal/portfolio|portal/configurator)/index(?:\.html)?$ /$1/ [R=301,NC,L]
 
 # Legacy application redirects
 RewriteRule ^en-nuesse-und-fruechte/?$ en/nuesse-und-fruechte [R=301,NC,L]

@@ -213,7 +213,7 @@
       localStorage.setItem('trikno_portal_lang', lang);
       localStorage.setItem('trikno_site_lang', lang);
     } catch (e) {}
-    $('.btn-topbar-portal').attr('href', '/portal/index.html?lang=' + lang);
+    $('.btn-topbar-portal').attr('href', '/portal/?lang=' + lang);
 
     var t = (window.TRIKNO_TRANSLATIONS && window.TRIKNO_TRANSLATIONS[lang]) || window.TRIKNO_TRANSLATIONS.en;
 

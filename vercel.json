@@ -32,6 +32,13 @@
     { "source": "/draco/:match*", "destination": "/portal/configurator/draco/:match*" }
   ],
   "redirects": [
+    { "source": "/index", "destination": "/", "permanent": true },
+    { "source": "/en/index", "destination": "/en/", "permanent": true },
+    { "source": "/es/index", "destination": "/es/", "permanent": true },
+    { "source": "/fr/index", "destination": "/fr/", "permanent": true },
+    { "source": "/portal/index", "destination": "/portal/", "permanent": true },
+    { "source": "/portal/portfolio/index", "destination": "/portal/portfolio/", "permanent": true },
+    { "source": "/portal/configurator/index", "destination": "/portal/configurator/", "permanent": true },
     { "source": "/en-nuesse-und-fruechte", "destination": "/en/nuesse-und-fruechte", "permanent": true },
     { "source": "/en-freidressieren", "destination": "/en/freidressieren", "permanent": true },
     { "source": "/en-hohlformen", "destination": "/en/hohlformen", "permanent": true },

@@ -287,7 +287,7 @@ img { max-width: 100%; display: block; }
 <!-- Header -->
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand" href="/index.html">
+    <a class="brand" href="/">
       <img src="/assets/img/Logo/trikno-logo.png" alt="TRIKNO Logo">
     </a>
     <div class="header-nav-right">
@@ -303,7 +303,7 @@ img { max-width: 100%; display: block; }
           <button type="button" class="lang-opt" data-lang="fr" role="menuitem"><span class="lang-code">FR</span><span class="lang-name">Français</span></button>
         </div>
       </div>
-      <a href="/index.html" class="btn-back-main" data-i18n="backToMain">← Hauptwebsite</a>
+      <a href="/" class="btn-back-main" data-i18n="backToMain">← Hauptwebsite</a>
     </div>
   </div>
 </header>
@@ -312,7 +312,7 @@ img { max-width: 100%; display: block; }
 <section class="app-hero">
   <div class="container">
     <div class="breadcrumb-nav">
-      <a href="/index.html" data-i18n="mainSite">Hauptwebsite</a>
+      <a href="/" data-i18n="mainSite">Hauptwebsite</a>
       <span>/</span>
       <span data-i18n="partnerPortal">Partner &amp; Lieferantenportal</span>
     </div>
@@ -388,7 +388,7 @@ img { max-width: 100%; display: block; }
     </div>
     <div class="footer-bottom">
       <span data-i18n="footerCopyright">© 2026 TRIKNO AG · Alle Rechte vorbehalten.</span>
-      <a href="/index.html" data-i18n="mainSite">Hauptwebsite</a>
+      <a href="/" data-i18n="mainSite">Hauptwebsite</a>
     </div>
   </div>
 </footer>
@@ -403,7 +403,7 @@ img { max-width: 100%; display: block; }
 // If already logged in, redirect to dashboard
 const user = PortalAuth.getCurrentUser();
 if (user) {
-  window.location.replace('/portal/index.html');
+  window.location.replace('/portal/');
 }
 
 document.getElementById('login-form').addEventListener('submit', async function (e) {
@@ -431,7 +431,7 @@ document.getElementById('login-form').addEventListener('submit', async function 
       if (redirect && redirect.includes('/portal/')) {
         window.location.replace(redirect);
       } else {
-        window.location.replace('/portal/index.html');
+        window.location.replace('/portal/');
       }
     } else {
       errorEl.textContent = TriknoI18n.t('errInvalid');
