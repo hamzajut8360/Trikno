@@ -2833,7 +2833,7 @@ window.TRIKNO_PRODUCTS_ES = {
       }
     ],
     "cutoutImage": "assets/img/Produkte/Elevator.jpg",
-    "pdf": "/assets/pdf/Trikno_company_presentation_english_1-26.pdf"
+    "pdf": "/assets/pdf/Trikno_company_presentation_spanish_01-26.pdf"
   },
   "roboter": {
     "name": "Robótica",
@@ -6197,7 +6197,7 @@ window.TRIKNO_PRODUCTS_FR = {
       }
     ],
     "cutoutImage": "assets/img/Produkte/Elevator.jpg",
-    "pdf": "/assets/pdf/Trikno_company_presentation_english_1-26.pdf"
+    "pdf": "/assets/pdf/Trikno_company_presentation_spanish_01-26.pdf"
   },
   "roboter": {
     "name": "Robotique",

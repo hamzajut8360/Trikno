@@ -253,7 +253,9 @@
     if ($('#btn-about-presentation').length) {
       var presPdf = (lang === 'de')
         ? 'assets/pdf/Trikno_company_presentation_german_01-26.pdf'
-        : 'assets/pdf/Trikno_company_presentation_english_1-26.pdf';
+        : (lang === 'es')
+          ? 'assets/pdf/Trikno_company_presentation_spanish_01-26.pdf'
+          : 'assets/pdf/Trikno_company_presentation_english_1-26.pdf';
       $('#btn-about-presentation').attr('href', presPdf);
       $('#btn-about-presentation').attr('aria-label', t.aboutBtnPresentation || (lang === 'de' ? 'Firmenpräsentation' : 'Company Presentation'));
     }
