@@ -598,6 +598,11 @@
 
   function resolveProductPdf(rawPdf) {
     if (!rawPdf) return 'assets/pdf/Trikno_Imagebrochure_2026-08_EN_V5.pdf';
+    if (rawPdf.indexOf('Trikno_company_presentation_') !== -1) {
+      if (currentLang === 'de') return '/assets/pdf/Trikno_company_presentation_german_01-26.pdf';
+      if (currentLang === 'es') return '/assets/pdf/Trikno_company_presentation_spanish_01-26.pdf';
+      return '/assets/pdf/Trikno_company_presentation_english_1-26.pdf';
+    }
     var isGerman = (currentLang === 'de');
     if (isGerman) {
       if (rawPdf.indexOf('_Technisches Datenblatt_EN.pdf') !== -1) {
