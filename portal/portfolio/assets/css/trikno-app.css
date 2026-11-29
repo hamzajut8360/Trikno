@@ -2001,16 +2001,18 @@ body.inner-page-open #homepage-lang-fixed {
   border-color: #54acc9 !important;
 }
 
-/* Circular thumbnail cutout matching the datasheet PDF */
+/* Full-frame rounded thumbnail (never crops tall/wide datasheet figures) */
 .app-ds-circle-wrap {
-  width: 74px !important;
-  height: 74px !important;
+  width: 86px !important;
+  height: 86px !important;
   flex-shrink: 0 !important;
-  border-radius: 50% !important;
+  border-radius: 14px !important;
   overflow: hidden !important;
-  background: #f1f5f9 !important;
-  border: 3px solid #ffffff !important;
-  box-shadow: 0 4px 12px rgba(40, 45, 50, 0.16) !important;
+  background: #ffffff !important;
+  border: 1.5px solid #e2e8f0 !important;
+  box-shadow: 0 4px 12px rgba(40, 45, 50, 0.1) !important;
+  padding: 4px !important;
+  box-sizing: border-box !important;
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
@@ -2019,8 +2021,8 @@ body.inner-page-open #homepage-lang-fixed {
 .app-ds-circle-img {
   width: 100% !important;
   height: 100% !important;
-  object-fit: cover !important;
-  border-radius: 50% !important;
+  object-fit: contain !important;
+  border-radius: 10px !important;
   display: block !important;
 }
 

@@ -1,207 +1,382 @@
-/**
- * TRIKNO BILINGUAL TRANSLATION ENGINE (German & English)
- * Complete translations for UI, Topbars, About Page, Products Catalog, and Machine Details.
- */
-
 window.TRIKNO_TRANSLATIONS = {
-  de: {
-    back: '← Zurück',
-    introVideo: 'Intro Video',
-    ourProducts: 'Unsere Produkte',
-    viewProduct: 'Produkt ansehen',
-    technicalDatasheet: 'Technisches Datenblatt',
-    video: 'Video',
-    aboutBadge: 'Schweizer Schokoladen- & Süsswarenmaschinen',
-    aboutTitle: 'Über TRIKNO',
-    aboutLead: 'Wir sind die Schweizer Experten für hochwertigste Schokoladen- und Süsswarenmaschinen auf dem Markt: von handlichen Giessmaschinen zur Unterstützung der handwerklichen Produktion bis hin zu kompletten Produktionslinien für die grössten Schokoladenhersteller weltweit.',
-    heroSubtitle: 'Präzise, schnell, modular, kraftvoll und erweiterbar',
-    aboutVision: '«Süsses nur mit Trikno!» Unsere Technologien, unsere Verfahrenstechnik und unsere Maschinen sollen der weltweite Goldstandard in der Industriellen Branche werden.',
-    aboutMission: '«Ihre Idee – unsere flexible Lösung». Zusammen entwickeln wir Ihren Erfolg.',
-    aboutBtnVideo: 'Trikno Video',
-    videoModalBack: '← Zurück',
-    aboutBtnPresentation: 'Firmenpräsentation',
-    aboutBtnApplications: 'Unsere Applikationen',
-    appBadge: 'Für jede Anwendung das richtige Produkt',
-    appTitle: 'Applikationen in der Übersicht',
-    appDesc: 'Von der klassischen Schokoladentafel bis zur kunstvollen Freihandarbeit – unsere Systeme decken die gesamte Bandbreite der Süsswarenproduktion ab.',
-    applications: [
-      { slug: 'one-shot', kicker: 'Effizienz aus einem Guss', title: 'One-Shot', desc: 'Das effiziente und wiederholgenaue zeitgleiche Giessen von Hülle und Füllung in einem Arbeitsgang für Pralinen, Riegel und Tafeln.' },
-      { slug: 'dekorieren', kicker: 'Für extrem detaillierte Feinarbeiten', title: 'Dekorieren', desc: 'Detailliertes Gestalten von Hohlfiguren, Pralinen, Schokoladentafeln oder Lollies – hochgenau gefüllt und gestaltet.' },
-      { slug: 'nuesse-und-fruechte', kicker: 'Nüsse & Früchte', title: 'Grosse Inklusionen', desc: 'Zuverlässige Verarbeitung von Massen mit grossstückigen Zutaten wie ganzen Nüssen, Trockenfrüchten oder Marshmallows.' },
-      { slug: 'coldpress', kicker: 'Patentiert – nur bei TRIKNO', title: 'ColdPress-Verfahren', desc: 'Unser einzigartiges Verfahren für Pralinen, Tafeln, Hohlfiguren, Halbfabrikate im Blister und Schokolade mit Waffeln oder Keksen.' },
-      { slug: 'freidressieren', kicker: 'Für kleine Kunstwerke', title: 'Freidressieren', desc: 'Direktes Giessen ohne Form auf einem Kühlband für Produkte mit kunstvollem, hochwertigem und kreativem Aussehen.' },
-      { slug: 'sandwich', kicker: 'Für Macarons und Co.', title: 'Macarons', desc: 'Präzise und flexible Herstellung von Sandwichprodukten ganz nach Ihren Anforderungen und Wünschen.' },
-      { slug: 'solid', kicker: 'Einfach aber lecker', title: 'Solid', desc: 'Traditionelle Schokoladentafeln sind immer noch die beliebteste Form von Schokolade.' },
-      { slug: 'hohlformen', kicker: 'Osterhasen und Co.', title: 'Hohlformen', desc: 'Wer kennt sie nicht – die Schokoladen-Weihnachtsmänner, Osterhasen oder Glückskäfer.' },
-      { slug: 'biscuits', kicker: 'Zwei Materialien', title: 'Biscuit', desc: 'Das Verschmelzen von knusprigem Biscuit mit knackiger Schokolade ist ein Traum vieler.' }
+  "de": {
+    "back": "← Zurück",
+    "introVideo": "Intro Video",
+    "ourProducts": "Unsere Produkte",
+    "viewProduct": "Produkt ansehen",
+    "technicalDatasheet": "Technisches Datenblatt",
+    "video": "Video",
+    "aboutBadge": "Schweizer Schokoladen- & Süsswarenmaschinen",
+    "aboutTitle": "Über TRIKNO",
+    "aboutLead": "Wir sind die Schweizer Experten für hochwertigste Schokoladen- und Süsswarenmaschinen auf dem Markt: von handlichen Giessmaschinen zur Unterstützung der handwerklichen Produktion bis hin zu kompletten Produktionslinien für die grössten Schokoladenhersteller weltweit.",
+    "heroSubtitle": "Präzise, schnell, modular, kraftvoll und erweiterbar",
+    "aboutVision": "«Süsses nur mit Trikno!» Unsere Technologien, unsere Verfahrenstechnik und unsere Maschinen sollen der weltweite Goldstandard in der Industriellen Branche werden.",
+    "aboutMission": "«Ihre Idee – unsere flexible Lösung». Zusammen entwickeln wir Ihren Erfolg.",
+    "aboutBtnVideo": "Trikno Video",
+    "videoModalBack": "← Zurück",
+    "aboutBtnPresentation": "Firmenpräsentation",
+    "aboutBtnApplications": "Unsere Applikationen",
+    "appBadge": "Für jede Anwendung das richtige Produkt",
+    "appTitle": "Applikationen in der Übersicht",
+    "appDesc": "Von der klassischen Schokoladentafel bis zur kunstvollen Freihandarbeit – unsere Systeme decken die gesamte Bandbreite der Süsswarenproduktion ab.",
+    "applications": [
+      {
+        "slug": "one-shot",
+        "kicker": "Effizienz aus einem Guss",
+        "title": "One-Shot",
+        "desc": "Das effiziente und wiederholgenaue zeitgleiche Giessen von Hülle und Füllung in einem Arbeitsgang für Pralinen, Riegel und Tafeln."
+      },
+      {
+        "slug": "dekorieren",
+        "kicker": "Für extrem detaillierte Feinarbeiten",
+        "title": "Dekorieren",
+        "desc": "Detailliertes Gestalten von Hohlfiguren, Pralinen, Schokoladentafeln oder Lollies – hochgenau gefüllt und gestaltet."
+      },
+      {
+        "slug": "nuesse-und-fruechte",
+        "kicker": "Nüsse & Früchte",
+        "title": "Grosse Inklusionen",
+        "desc": "Zuverlässige Verarbeitung von Massen mit grossstückigen Zutaten wie ganzen Nüssen, Trockenfrüchten oder Marshmallows."
+      },
+      {
+        "slug": "coldpress",
+        "kicker": "Patentiert – nur bei TRIKNO",
+        "title": "ColdPress-Verfahren",
+        "desc": "Unser einzigartiges Verfahren für Pralinen, Tafeln, Hohlfiguren, Halbfabrikate im Blister und Schokolade mit Waffeln oder Keksen."
+      },
+      {
+        "slug": "freidressieren",
+        "kicker": "Für kleine Kunstwerke",
+        "title": "Freidressieren",
+        "desc": "Direktes Giessen ohne Form auf einem Kühlband für Produkte mit kunstvollem, hochwertigem und kreativem Aussehen."
+      },
+      {
+        "slug": "sandwich",
+        "kicker": "Für Macarons und Co.",
+        "title": "Macarons",
+        "desc": "Präzise und flexible Herstellung von Sandwichprodukten ganz nach Ihren Anforderungen und Wünschen."
+      },
+      {
+        "slug": "solid",
+        "kicker": "Einfach aber lecker",
+        "title": "Solid",
+        "desc": "Traditionelle Schokoladentafeln sind immer noch die beliebteste Form von Schokolade."
+      },
+      {
+        "slug": "hohlformen",
+        "kicker": "Osterhasen und Co.",
+        "title": "Hohlformen",
+        "desc": "Wer kennt sie nicht – die Schokoladen-Weihnachtsmänner, Osterhasen oder Glückskäfer."
+      },
+      {
+        "slug": "biscuits",
+        "kicker": "Zwei Materialien",
+        "title": "Biscuit",
+        "desc": "Das Verschmelzen von knusprigem Biscuit mit knackiger Schokolade ist ein Traum vieler."
+      }
     ],
-    aboutBtn: 'Unsere Produkte',
-    aboutCaption: 'Step 3 - Schlüsselfertiges Produktionsanlagen-Layout',
-    productsBadge: 'Schweizer Ingenieurskunst',
-    productsTitle: 'Unsere Produkte',
-    productsSubtitle: 'Von der handlichen Confiseur-Maschine bis zur vollautomatisierten industriellen Gesamtanlage – entdecken Sie unsere Giessmaschinen und innovativen Peripheriegeräte.',
-    catGiess: 'Giessmaschinen',
-    catPeriph: 'Peripheriegeräte',
-    variantsHead: 'Ausführungs-Varianten',
-    modularVariant: 'Modulare Ausführung',
-    additionalOption: 'Zusatzoption',
-    tabs: {
-      '01': '01 Intro',
-      '02': '02 Maschine',
-      '03': '03 Eigenschaften',
-      '04': '04 Varianten',
-      '05': '05 Optionen',
-      '06': '06 Anwendung'
+    "aboutBtn": "Unsere Produkte",
+    "aboutCaption": "Step 3 - Schlüsselfertiges Produktionsanlagen-Layout",
+    "productsBadge": "Schweizer Ingenieurskunst",
+    "productsTitle": "Unsere Produkte",
+    "productsSubtitle": "Von der handlichen Confiseur-Maschine bis zur vollautomatisierten industriellen Gesamtanlage – entdecken Sie unsere Giessmaschinen und innovativen Peripheriegeräte.",
+    "catGiess": "Giessmaschinen",
+    "catPeriph": "Peripheriegeräte",
+    "variantsHead": "Ausführungs-Varianten",
+    "modularVariant": "Modulare Ausführung",
+    "additionalOption": "Zusatzoption",
+    "tabs": {
+      "01": "01 Intro",
+      "02": "02 Maschine",
+      "03": "03 Eigenschaften",
+      "04": "04 Varianten",
+      "05": "05 Optionen",
+      "06": "06 Anwendung"
     }
   },
-  en: {
-    back: '← Back',
-    introVideo: 'Intro Video',
-    ourProducts: 'Our Products',
-    viewProduct: 'View Product',
-    technicalDatasheet: 'Technical Datasheet',
-    video: 'Video',
-    aboutBadge: 'Swiss Chocolate & Sweets Machinery',
-    aboutTitle: 'About TRIKNO',
-    aboutLead: 'We are the Swiss experts for the highest quality chocolate and confectionery machines on the market: from small depositing machines to support artisanal production to complete production lines for the largest chocolate manufacturers worldwide.',
-    heroSubtitle: 'Precise, fast, modular, powerful and expandable',
-    aboutVision: '"Sweets only with Trikno!" Our technologies, our process engineering and our machines shall become the worldwide gold standard in the industrial confectionery industry.',
-    aboutMission: '"Your idea – our flexible solution". Together we develop your success.',
-    aboutBtnVideo: 'Trikno Video',
-    aboutBtnPresentation: 'Company Presentation',
-    aboutBtnApplications: 'Our Applications',
-    videoModalBack: '← Back',
-    aboutBtn: 'Our Products',
-    aboutCaption: 'Step 3 – Turnkey Production Line Layout',
-    productsBadge: 'Swiss Engineering Excellence',
-    productsTitle: 'Our Products',
-    productsSubtitle: 'From handy artisanal depositing machines to fully automated industrial turnkey lines – discover our depositing machines and innovative peripheral equipment.',
-    appBadge: 'The Right Product for Every Application',
-    appTitle: 'Overview of Applications',
-    appDesc: 'From classic chocolate tablets to artistic handcrafting – our systems cover the entire spectrum of confectionery production.',
-    applications: [
-      { slug: 'one-shot', kicker: 'Efficiency in a Single Operation', title: 'One-Shot', desc: 'Efficient, repeatable simultaneous depositing of shell and filling in a single operation for pralines, bars, and tablets.' },
-      { slug: 'dekorieren', kicker: 'For Extremely Intricate Detail', title: 'Decoration', desc: 'Detailed shaping of hollow figures, pralines, chocolate tablets, or lollipops – filled and crafted with highest precision.' },
-      { slug: 'nuesse-und-fruechte', kicker: 'Nuts & Fruits', title: 'Nuts & Fruits', desc: 'Reliable processing of masses with large ingredients such as whole nuts, dried fruit, or marshmallows.' },
-      { slug: 'coldpress', kicker: 'Patented – Only at TRIKNO', title: 'ColdPress method', desc: 'Our unique patented process for pralines, tablets, hollow figures, blister pre-products, and chocolate with wafers or biscuits.' },
-      { slug: 'freidressieren', kicker: 'For Small Works of Art', title: 'Free Dressing', desc: 'Direct depositing without moulds onto a cooling belt for products with an artistic, premium, and creative appearance.' },
-      { slug: 'sandwich', kicker: 'For Macarons & More', title: 'Macarons', desc: 'Precise and flexible manufacturing of sandwich products tailored exactly to your requirements and specifications.' },
-      { slug: 'solid', kicker: 'Simple yet Delicious', title: 'Solid', desc: 'Traditional chocolate tablets remain the most popular format of chocolate worldwide.' },
-      { slug: 'hohlformen', kicker: 'Seasonal & Hollow Figures', title: 'Hollow Figures', desc: 'Beloved everywhere – chocolate Santas, Easter bunnies, or seasonal figures produced with uniform wall thickness.' },
-      { slug: 'biscuits', kicker: 'Two Textures United', title: 'Biscuits', desc: 'Merging crunchy biscuit with rich chocolate is a classic confectionery favorite across global markets.' }
+  "en": {
+    "back": "← Back",
+    "introVideo": "Intro Video",
+    "ourProducts": "Our Products",
+    "viewProduct": "View Product",
+    "technicalDatasheet": "Technical Datasheet",
+    "video": "Video",
+    "aboutBadge": "Swiss Chocolate & Sweets Machinery",
+    "aboutTitle": "About TRIKNO",
+    "aboutLead": "We are the Swiss experts for the highest quality chocolate and confectionery machines on the market: from small depositing machines to support artisanal production to complete production lines for the largest chocolate manufacturers worldwide.",
+    "heroSubtitle": "Precise, fast, modular, powerful and expandable",
+    "aboutVision": "\"Sweets only with Trikno!\" Our technologies, our process engineering and our machines shall become the worldwide gold standard in the industrial confectionery industry.",
+    "aboutMission": "\"Your idea – our flexible solution\". Together we develop your success.",
+    "aboutBtnVideo": "Trikno Video",
+    "aboutBtnPresentation": "Company Presentation",
+    "aboutBtnApplications": "Our Applications",
+    "videoModalBack": "← Back",
+    "aboutBtn": "Our Products",
+    "aboutCaption": "Step 3 – Turnkey Production Line Layout",
+    "productsBadge": "Swiss Engineering Excellence",
+    "productsTitle": "Our Products",
+    "productsSubtitle": "From handy artisanal depositing machines to fully automated industrial turnkey lines – discover our depositing machines and innovative peripheral equipment.",
+    "appBadge": "The Right Product for Every Application",
+    "appTitle": "Overview of Applications",
+    "appDesc": "From classic chocolate tablets to artistic handcrafting – our systems cover the entire spectrum of confectionery production.",
+    "applications": [
+      {
+        "slug": "one-shot",
+        "kicker": "Efficiency in a Single Operation",
+        "title": "One-Shot",
+        "desc": "Efficient, repeatable simultaneous depositing of shell and filling in a single operation for pralines, bars, and tablets."
+      },
+      {
+        "slug": "dekorieren",
+        "kicker": "For Extremely Intricate Detail",
+        "title": "Decoration",
+        "desc": "Detailed shaping of hollow figures, pralines, chocolate tablets, or lollipops – filled and crafted with highest precision."
+      },
+      {
+        "slug": "nuesse-und-fruechte",
+        "kicker": "Nuts & Fruits",
+        "title": "Nuts & Fruits",
+        "desc": "Reliable processing of masses with large ingredients such as whole nuts, dried fruit, or marshmallows."
+      },
+      {
+        "slug": "coldpress",
+        "kicker": "Patented – Only at TRIKNO",
+        "title": "ColdPress method",
+        "desc": "Our unique patented process for pralines, tablets, hollow figures, blister pre-products, and chocolate with wafers or biscuits."
+      },
+      {
+        "slug": "freidressieren",
+        "kicker": "For Small Works of Art",
+        "title": "Free Dressing",
+        "desc": "Direct depositing without moulds onto a cooling belt for products with an artistic, premium, and creative appearance."
+      },
+      {
+        "slug": "sandwich",
+        "kicker": "For Macarons & More",
+        "title": "Macarons",
+        "desc": "Precise and flexible manufacturing of sandwich products tailored exactly to your requirements and specifications."
+      },
+      {
+        "slug": "solid",
+        "kicker": "Simple yet Delicious",
+        "title": "Solid",
+        "desc": "Traditional chocolate tablets remain the most popular format of chocolate worldwide."
+      },
+      {
+        "slug": "hohlformen",
+        "kicker": "Seasonal & Hollow Figures",
+        "title": "Hollow Figures",
+        "desc": "Beloved everywhere – chocolate Santas, Easter bunnies, or seasonal figures produced with uniform wall thickness."
+      },
+      {
+        "slug": "biscuits",
+        "kicker": "Two Textures United",
+        "title": "Biscuits",
+        "desc": "Merging crunchy biscuit with rich chocolate is a classic confectionery favorite across global markets."
+      }
     ],
-    catGiess: 'Depositing Machines',
-    catPeriph: 'Peripheral Equipment',
-    variantsHead: 'Design Variants',
-    modularVariant: 'Modular Configuration',
-    additionalOption: 'Additional Option',
-    tabs: {
-      '01': '01 Intro',
-      '02': '02 Machine',
-      '03': '03 Characteristics',
-      '04': '04 Variants',
-      '05': '05 Options',
-      '06': '06 Application'
+    "catGiess": "Depositing Machines",
+    "catPeriph": "Peripheral Equipment",
+    "variantsHead": "Design Variants",
+    "modularVariant": "Modular Configuration",
+    "additionalOption": "Additional Option",
+    "tabs": {
+      "01": "01 Intro",
+      "02": "02 Machine",
+      "03": "03 Characteristics",
+      "04": "04 Variants",
+      "05": "05 Options",
+      "06": "06 Application"
     }
   },
-  es: {
-    back: '← Volver',
-    introVideo: 'Vídeo de introducción',
-    ourProducts: 'Nuestros productos',
-    viewProduct: 'Ver producto',
-    technicalDatasheet: 'Ficha técnica',
-    video: 'Vídeo',
-    aboutBadge: 'Maquinaria suiza de chocolate y confitería',
-    aboutTitle: 'Acerca de TRIKNO',
-    aboutLead: 'Somos los expertos suizos en maquinaria de chocolate y confitería de la más alta calidad en el mercado: desde pequeñas dosificadoras para la producción artesanal hasta líneas de producción completas para los mayores fabricantes de chocolate del mundo.',
-    heroSubtitle: 'Preciso, rápido, modular, potente y ampliable',
-    aboutVision: '«¡Dulces solo con Trikno!» Nuestras tecnologías, nuestra ingeniería de procesos y nuestras máquinas aspiran a ser el estándar de oro mundial en la industria de la confitería.',
-    aboutMission: '«Su idea – nuestra solución flexible». Juntos desarrollamos su éxito.',
-    aboutBtnVideo: 'Vídeo Trikno',
-    aboutBtnPresentation: 'Presentación de la empresa',
-    aboutBtnApplications: 'Nuestras aplicaciones',
-    videoModalBack: '← Volver',
-    aboutBtn: 'Nuestros productos',
-    aboutCaption: 'Paso 3 – Diseño de línea de producción llave en mano',
-    productsBadge: 'Excelencia en ingeniería suiza',
-    productsTitle: 'Nuestros productos',
-    productsSubtitle: 'Desde prácticas máquinas dosificadoras artesanales hasta líneas llave en mano industriales totalmente automatizadas: descubra nuestras máquinas dosificadoras y periféricos innovadores.',
-    appBadge: 'El producto adecuado para cada aplicación',
-    appTitle: 'Resumen de aplicaciones',
-    appDesc: 'Desde la clásica tableta de chocolate hasta creaciones artísticas: nuestros sistemas cubren toda la gama de producción de confitería.',
-    applications: [
-      { slug: 'one-shot', kicker: 'Eficiencia en una sola pasada', title: 'One-Shot', desc: 'Dosificación simultánea, eficiente y repetible de cubierta y relleno en un solo paso para bombones, barras y tabletas.' },
-      { slug: 'dekorieren', kicker: 'Para detalles extremadamente finos', title: 'Decoración', desc: 'Moldeado detallado de figuras huecas, bombones, tabletas o piruletas con la máxima precisión.' },
-      { slug: 'nuesse-und-fruechte', kicker: 'Nueces y frutas', title: 'Grandes inclusiones', desc: 'Procesamiento fiable de masas con ingredientes grandes como nueces enteras, frutos secos o nubes de azúcar.' },
-      { slug: 'coldpress', kicker: 'Patentado – Solo en TRIKNO', title: 'Método ColdPress', desc: 'Nuestro exclusivo proceso patentado para bombones, tabletas, figuras huecas, blísteres y chocolate con barquillos o galletas.' },
-      { slug: 'freidressieren', kicker: 'Para pequeñas obras de arte', title: 'Dosificación libre', desc: 'Dosificación directa sin molde sobre banda de enfriamiento para productos con apariencia artesanal, prémium y creativa.' },
-      { slug: 'sandwich', kicker: 'Para macarons y más', title: 'Macarons', desc: 'Fabricación precisa y flexible de productos sándwich adaptados exactamente a sus requisitos.' },
-      { slug: 'solid', kicker: 'Simple y delicioso', title: 'Sólido', desc: 'Las tabletas tradicionales de chocolate siguen siendo el formato favorito a nivel mundial.' },
-      { slug: 'hohlformen', kicker: 'Figuras de temporada y huecas', title: 'Figuras huecas', desc: 'Los favoritos de todos: Papá Noel, conejos de Pascua o figuras estacionales con grosor uniforme de pared.' },
-      { slug: 'biscuits', kicker: 'Dos texturas unidas', title: 'Galletas', desc: 'La unión de galleta crujiente con chocolate selecto es el sueño de todo amante de los dulces.' }
+  "es": {
+    "back": "← Volver",
+    "introVideo": "Vídeo de introducción",
+    "ourProducts": "Nuestros productos",
+    "viewProduct": "Ver producto",
+    "technicalDatasheet": "Ficha técnica",
+    "video": "Vídeo",
+    "aboutBadge": "Maquinaria suiza de chocolate y confitería",
+    "aboutTitle": "Acerca de TRIKNO",
+    "aboutLead": "Somos los expertos suizos en maquinaria de chocolate y confitería de la más alta calidad en el mercado: desde pequeñas dosificadoras para la producción artesanal hasta líneas de producción completas para los mayores fabricantes de chocolate del mundo.",
+    "heroSubtitle": "Preciso, rápido, modular, potente y ampliable",
+    "aboutVision": "«¡Dulces solo con Trikno!» Nuestras tecnologías, nuestra ingeniería de procesos y nuestras máquinas aspiran a ser el estándar de oro mundial en la industria de la confitería.",
+    "aboutMission": "«Su idea – nuestra solución flexible». Juntos desarrollamos su éxito.",
+    "aboutBtnVideo": "Vídeo Trikno",
+    "aboutBtnPresentation": "Presentación de la empresa",
+    "aboutBtnApplications": "Nuestras aplicaciones",
+    "videoModalBack": "← Volver",
+    "aboutBtn": "Nuestros productos",
+    "aboutCaption": "Paso 3 – Diseño de línea de producción llave en mano",
+    "productsBadge": "Excelencia en ingeniería suiza",
+    "productsTitle": "Nuestros productos",
+    "productsSubtitle": "Desde prácticas máquinas dosificadoras artesanales hasta líneas llave en mano industriales totalmente automatizadas: descubra nuestras máquinas dosificadoras y periféricos innovadores.",
+    "appBadge": "El producto adecuado para cada aplicación",
+    "appTitle": "Resumen de aplicaciones",
+    "appDesc": "Desde la clásica tableta de chocolate hasta creaciones artísticas: nuestros sistemas cubren toda la gama de producción de confitería.",
+    "applications": [
+      {
+        "slug": "one-shot",
+        "kicker": "Eficiencia en una sola pasada",
+        "title": "One-Shot",
+        "desc": "Dosificación simultánea, eficiente y repetible de cubierta y relleno en un solo paso para bombones, barras y tabletas."
+      },
+      {
+        "slug": "dekorieren",
+        "kicker": "Para detalles extremadamente finos",
+        "title": "Decoración",
+        "desc": "Moldeado detallado de figuras huecas, bombones, tabletas o piruletas con la máxima precisión."
+      },
+      {
+        "slug": "nuesse-und-fruechte",
+        "kicker": "Nueces y frutas",
+        "title": "Grandes inclusiones",
+        "desc": "Procesamiento fiable de masas con ingredientes grandes como nueces enteras, frutos secos o nubes de azúcar."
+      },
+      {
+        "slug": "coldpress",
+        "kicker": "Patentado – Solo en TRIKNO",
+        "title": "Método ColdPress",
+        "desc": "Nuestro exclusivo proceso patentado para bombones, tabletas, figuras huecas, blísteres y chocolate con barquillos o galletas."
+      },
+      {
+        "slug": "freidressieren",
+        "kicker": "Para pequeñas obras de arte",
+        "title": "Dosificación libre",
+        "desc": "Dosificación directa sin molde sobre banda de enfriamiento para productos con apariencia artesanal, prémium y creativa."
+      },
+      {
+        "slug": "sandwich",
+        "kicker": "Para macarons y más",
+        "title": "Macarons",
+        "desc": "Fabricación precisa y flexible de productos sándwich adaptados exactamente a sus requisitos."
+      },
+      {
+        "slug": "solid",
+        "kicker": "Simple y delicioso",
+        "title": "Sólido",
+        "desc": "Las tabletas tradicionales de chocolate siguen siendo el formato favorito a nivel mundial."
+      },
+      {
+        "slug": "hohlformen",
+        "kicker": "Figuras de temporada y huecas",
+        "title": "Figuras huecas",
+        "desc": "Los favoritos de todos: Papá Noel, conejos de Pascua o figuras estacionales con grosor uniforme de pared."
+      },
+      {
+        "slug": "biscuits",
+        "kicker": "Dos texturas unidas",
+        "title": "Galletas",
+        "desc": "La unión de galleta crujiente con chocolate selecto es el sueño de todo amante de los dulces."
+      }
     ],
-    catGiess: 'Máquinas dosificadoras',
-    catPeriph: 'Equipos periféricos',
-    variantsHead: 'Variantes de diseño',
-    modularVariant: 'Configuración modular',
-    additionalOption: 'Opción adicional',
-    tabs: {
-      '01': '01 Intro',
-      '02': '02 Máquina',
-      '03': '03 Características',
-      '04': '04 Variantes',
-      '05': '05 Opciones',
-      '06': '06 Aplicación'
+    "catGiess": "Máquinas dosificadoras",
+    "catPeriph": "Equipos periféricos",
+    "variantsHead": "Variantes de diseño",
+    "modularVariant": "Configuración modular",
+    "additionalOption": "Opción adicional",
+    "tabs": {
+      "01": "01 Intro",
+      "02": "02 Máquina",
+      "03": "03 Características",
+      "04": "04 Variantes",
+      "05": "05 Opciones",
+      "06": "06 Aplicación"
     }
   },
-  fr: {
-    back: '← Retour',
-    introVideo: 'Vidéo d\'introduction',
-    ourProducts: 'Nos produits',
-    viewProduct: 'Voir le produit',
-    technicalDatasheet: 'Fiche technique',
-    video: 'Vidéo',
-    aboutBadge: 'Machines suisses de chocolaterie et confiserie',
-    aboutTitle: 'À propos de TRIKNO',
-    aboutLead: 'Nous sommes les experts suisses des machines de chocolaterie et de confiserie de la plus haute qualité sur le marché : des dresseuses artisanales compactes aux lignes de production industrielles complètes pour les plus grands chocolatiers au monde.',
-    heroSubtitle: 'Précis, rapide, modulaire, puissant et évolutif',
-    aboutVision: '« La confiserie uniquement avec Trikno ! » Nos technologies, notre ingénierie de procédé et nos machines visent à devenir la référence mondiale de l\'industrie.',
-    aboutMission: '« Votre idée – notre solution flexible ». Ensemble, développons votre réussite.',
-    aboutBtnVideo: 'Vidéo Trikno',
-    aboutBtnPresentation: 'Présentation de l\'entreprise',
-    aboutBtnApplications: 'Nos applications',
-    videoModalBack: '← Retour',
-    aboutBtn: 'Nos produits',
-    aboutCaption: 'Étape 3 – Conception de ligne de production clé en main',
-    productsBadge: 'Excellence de l\'ingénierie suisse',
-    productsTitle: 'Nos produits',
-    productsSubtitle: 'Des dresseuses artisanales compactes aux lignes industrielles clés en main entièrement automatisées : découvrez nos dresseuses et équipements périphériques innovants.',
-    appBadge: 'Le bon équipement pour chaque application',
-    appTitle: 'Aperçu des applications',
-    appDesc: 'De la tablette de chocolat traditionnelle aux créations artistiques : nos équipements couvrent l\'ensemble de la production de confiserie.',
-    applications: [
-      { slug: 'one-shot', kicker: 'Efficacité en une seule passe', title: 'One-Shot', desc: 'Dressage simultané, précis et répétable de la coque et du fourrage en un seul passage pour pralines, barres et tablettes.' },
-      { slug: 'dekorieren', kicker: 'Pour des finitions extrêmement détaillées', title: 'Décoration', desc: 'Moulage détaillé de figurines creuses, pralines, tablettes ou sucettes avec la plus haute précision.' },
-      { slug: 'nuesse-und-fruechte', kicker: 'Noix & fruits', title: 'Grandes inclusions', desc: 'Traitement fiable des masses avec de gros morceaux comme des noix entières, des fruits secs ou des guimauves.' },
-      { slug: 'coldpress', kicker: 'Breveté – Uniquement chez TRIKNO', title: 'Procédé ColdPress', desc: 'Notre procédé exclusif et breveté pour pralines, tablettes, moulages creux, blisters et chocolat avec gaufrettes ou biscuits.' },
-      { slug: 'freidressieren', kicker: 'Pour de véritables œuvres d\'art', title: 'Dressage libre', desc: 'Dressage direct sans moule sur tapis refroidi pour des produits d\'aspect artistique, raffiné et créatif.' },
-      { slug: 'sandwich', kicker: 'Pour macarons et spécialités', title: 'Macarons', desc: 'Fabrication précise et flexible de produits sandwichs personnalisés selon vos exigences.' },
-      { slug: 'solid', kicker: 'Simple et savoureux', title: 'Plein', desc: 'Les tablettes de chocolat traditionnelles demeurent le format le plus apprécié au monde.' },
-      { slug: 'hohlformen', kicker: 'Figurines creuses et saisonnières', title: 'Moulages creux', desc: 'Les incontournables pères Noël, lapins de Pâques et coccinelles en chocolat avec épaisseur de paroi uniforme.' },
-      { slug: 'biscuits', kicker: 'L\'alliance de deux textures', title: 'Biscuits', desc: 'L\'union du biscuit croustillant et du chocolat croquant est un grand classique très apprécié.' }
+  "fr": {
+    "back": "← Retour",
+    "introVideo": "Vidéo d'introduction",
+    "ourProducts": "Nos produits",
+    "viewProduct": "Voir le produit",
+    "technicalDatasheet": "Fiche technique",
+    "video": "Vidéo",
+    "aboutBadge": "Machines suisses de chocolaterie et confiserie",
+    "aboutTitle": "À propos de TRIKNO",
+    "aboutLead": "Nous sommes les experts suisses des machines de chocolaterie et de confiserie de la plus haute qualité sur le marché : des dresseuses artisanales compactes aux lignes de production industrielles complètes pour les plus grands chocolatiers au monde.",
+    "heroSubtitle": "Précis, rapide, modulaire, puissant et évolutif",
+    "aboutVision": "« La confiserie uniquement avec Trikno ! » Nos technologies, notre ingénierie de procédé et nos machines visent à devenir la référence mondiale de l'industrie.",
+    "aboutMission": "« Votre idée – notre solution flexible ». Ensemble, développons votre réussite.",
+    "aboutBtnVideo": "Vidéo Trikno",
+    "aboutBtnPresentation": "Présentation de l'entreprise",
+    "aboutBtnApplications": "Nos applications",
+    "videoModalBack": "← Retour",
+    "aboutBtn": "Nos produits",
+    "aboutCaption": "Étape 3 – Conception de ligne de production clé en main",
+    "productsBadge": "Excellence de l'ingénierie suisse",
+    "productsTitle": "Nos produits",
+    "productsSubtitle": "Des dresseuses artisanales compactes aux lignes industrielles clés en main entièrement automatisées : découvrez nos dresseuses et équipements périphériques innovants.",
+    "appBadge": "Le bon équipement pour chaque application",
+    "appTitle": "Aperçu des applications",
+    "appDesc": "De la tablette de chocolat traditionnelle aux créations artistiques : nos équipements couvrent l'ensemble de la production de confiserie.",
+    "applications": [
+      {
+        "slug": "one-shot",
+        "kicker": "Efficacité en une seule passe",
+        "title": "One-Shot",
+        "desc": "Dressage simultané, précis et répétable de la coque et du fourrage en un seul passage pour pralines, barres et tablettes."
+      },
+      {
+        "slug": "dekorieren",
+        "kicker": "Pour des finitions extrêmement détaillées",
+        "title": "Décoration",
+        "desc": "Moulage détaillé de figurines creuses, pralines, tablettes ou sucettes avec la plus haute précision."
+      },
+      {
+        "slug": "nuesse-und-fruechte",
+        "kicker": "Noix & fruits",
+        "title": "Grandes inclusions",
+        "desc": "Traitement fiable des masses avec de gros morceaux comme des noix entières, des fruits secs ou des guimauves."
+      },
+      {
+        "slug": "coldpress",
+        "kicker": "Breveté – Uniquement chez TRIKNO",
+        "title": "Procédé ColdPress",
+        "desc": "Notre procédé exclusif et breveté pour pralines, tablettes, moulages creux, blisters et chocolat avec gaufrettes ou biscuits."
+      },
+      {
+        "slug": "freidressieren",
+        "kicker": "Pour de véritables œuvres d'art",
+        "title": "Dressage libre",
+        "desc": "Dressage direct sans moule sur tapis refroidi pour des produits d'aspect artistique, raffiné et créatif."
+      },
+      {
+        "slug": "sandwich",
+        "kicker": "Pour macarons et spécialités",
+        "title": "Macarons",
+        "desc": "Fabrication précise et flexible de produits sandwichs personnalisés selon vos exigences."
+      },
+      {
+        "slug": "solid",
+        "kicker": "Simple et savoureux",
+        "title": "Plein",
+        "desc": "Les tablettes de chocolat traditionnelles demeurent le format le plus apprécié au monde."
+      },
+      {
+        "slug": "hohlformen",
+        "kicker": "Figurines creuses et saisonnières",
+        "title": "Moulages creux",
+        "desc": "Les incontournables pères Noël, lapins de Pâques et coccinelles en chocolat avec épaisseur de paroi uniforme."
+      },
+      {
+        "slug": "biscuits",
+        "kicker": "L'alliance de deux textures",
+        "title": "Biscuits",
+        "desc": "L'union du biscuit croustillant et du chocolat croquant est un grand classique très apprécié."
+      }
     ],
-    catGiess: 'Dresseuses',
-    catPeriph: 'Équipements périphériques',
-    variantsHead: 'Variantes de conception',
-    modularVariant: 'Configuration modulaire',
-    additionalOption: 'Option supplémentaire',
-    tabs: {
-      '01': '01 Intro',
-      '02': '02 Machine',
-      '03': '03 Caractéristiques',
-      '04': '04 Variantes',
-      '05': '05 Options',
-      '06': '06 Application'
+    "catGiess": "Dresseuses",
+    "catPeriph": "Équipements périphériques",
+    "variantsHead": "Variantes de conception",
+    "modularVariant": "Configuration modulaire",
+    "additionalOption": "Option supplémentaire",
+    "tabs": {
+      "01": "01 Intro",
+      "02": "02 Machine",
+      "03": "03 Caractéristiques",
+      "04": "04 Variantes",
+      "05": "05 Options",
+      "06": "06 Application"
     }
   }
 };
@@ -407,7 +582,7 @@ window.TRIKNO_PRODUCTS_EN = {
     "applications": [
       {
         "title": "Tablets",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tablets without filling",
           "Tablets with small inclusions up to 3 mm"
@@ -415,7 +590,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Pralines & Bars",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "2-color filled pralines (One Shot)",
           "2-color filled chocolate bars (One Shot)",
@@ -425,7 +600,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Macarons",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Fillings for macarons",
           "Fillings for alfajores"
@@ -605,7 +780,7 @@ window.TRIKNO_PRODUCTS_EN = {
     "applications": [
       {
         "title": "Tablets",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tablets without filling",
           "Tablets with small inclusions up to 3 mm"
@@ -613,7 +788,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Pralines & Bars",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "2-color filled pralines (One Shot)",
           "2-color filled chocolate bars (One Shot)",
@@ -623,7 +798,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Macarons",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Fillings for macarons",
           "Fillings for alfajores"
@@ -822,7 +997,7 @@ window.TRIKNO_PRODUCTS_EN = {
     "applications": [
       {
         "title": "Pralines & Bars",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "2-color filled pralines (One Shot)",
           "2-color filled chocolate bars (One Shot)",
@@ -832,7 +1007,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Macarons",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Fillings for macarons",
           "Fillings for alfajores"
@@ -840,7 +1015,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Tablets",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tablets without filling",
           "Tablets with small inclusions up to 3 mm"
@@ -1009,7 +1184,7 @@ window.TRIKNO_PRODUCTS_EN = {
         "applications": [
           {
             "title": "Tablets & Chocolate Bars",
-            "image": "assets/img/Applikationen/Solid.png",
+            "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
             "items": [
               "Tablets without filling",
               "Tablets with small inclusions up to 3 mm",
@@ -1018,7 +1193,7 @@ window.TRIKNO_PRODUCTS_EN = {
           },
           {
             "title": "Pralines & Bars",
-            "image": "assets/img/Applikationen/One-Shot.jpg",
+            "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
             "items": [
               "2-color pralines (One Shot)",
               "2-color chocolate bars (One Shot)",
@@ -1029,7 +1204,7 @@ window.TRIKNO_PRODUCTS_EN = {
           },
           {
             "title": "Freeform Depositing",
-            "image": "assets/img/Applikationen/Freidressieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
             "items": [
               "Freeform shapes without filling",
               "Freeform shapes with filling",
@@ -1038,7 +1213,7 @@ window.TRIKNO_PRODUCTS_EN = {
           },
           {
             "title": "Macarons",
-            "image": "assets/img/Applikationen/Sandwich.jpg",
+            "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
             "items": [
               "Shells and fillings for macarons",
               "Fillings for alfajores"
@@ -1046,7 +1221,7 @@ window.TRIKNO_PRODUCTS_EN = {
           },
           {
             "title": "Decorations",
-            "image": "assets/img/Applikationen/Dekorieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-decorations.jpg",
             "items": [
               "Small decorations 0.1g (e.g. eye)",
               "Large decorations (e.g. body)"
@@ -1196,7 +1371,7 @@ window.TRIKNO_PRODUCTS_EN = {
         "applications": [
           {
             "title": "Tablets & Chocolate Bars",
-            "image": "assets/img/Applikationen/Solid.png",
+            "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
             "items": [
               "Tablets without filling",
               "Tablets with small inclusions up to 3 mm",
@@ -1205,7 +1380,7 @@ window.TRIKNO_PRODUCTS_EN = {
           },
           {
             "title": "Pralines & Bars",
-            "image": "assets/img/Applikationen/One-Shot.jpg",
+            "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
             "items": [
               "2-color filled pralines (One Shot)",
               "2-color filled chocolate bars (One Shot)",
@@ -1216,7 +1391,7 @@ window.TRIKNO_PRODUCTS_EN = {
           },
           {
             "title": "Freeform Depositing",
-            "image": "assets/img/Applikationen/Freidressieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
             "items": [
               "Freeform shapes without filling",
               "Freeform shapes with filling",
@@ -1225,7 +1400,7 @@ window.TRIKNO_PRODUCTS_EN = {
           },
           {
             "title": "Macarons",
-            "image": "assets/img/Applikationen/Sandwich.jpg",
+            "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
             "items": [
               "Fillings for macarons",
               "Fillings for alfajores"
@@ -1233,7 +1408,7 @@ window.TRIKNO_PRODUCTS_EN = {
           },
           {
             "title": "Nuts & Fruits",
-            "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+            "image": "assets/img/Applikationen/ds/ds-decorations.jpg",
             "items": [
               "High proportion of large inclusions such as whole nuts or frozen berries up to 40%"
             ]
@@ -1279,7 +1454,7 @@ window.TRIKNO_PRODUCTS_EN = {
     "applications": [
       {
         "title": "Tablets & Chocolate Bars",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tablets without filling",
           "Tablets with small inclusions up to 3 mm",
@@ -1288,7 +1463,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Pralines & Bars",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "2-color pralines (One Shot)",
           "2-color chocolate bars (One Shot)",
@@ -1299,7 +1474,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Freeform Depositing",
-        "image": "assets/img/Applikationen/Freidressieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
         "items": [
           "Freeform shapes without filling",
           "Freeform shapes with filling",
@@ -1308,7 +1483,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Macarons",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Shells and fillings for macarons",
           "Fillings for alfajores"
@@ -1316,7 +1491,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Decorations",
-        "image": "assets/img/Applikationen/Dekorieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-decorations.jpg",
         "items": [
           "Small decorations 0.1g (e.g. eye)",
           "Large decorations (e.g. body)"
@@ -1496,7 +1671,7 @@ window.TRIKNO_PRODUCTS_EN = {
         "applications": [
           {
             "title": "Tablets & Chocolate Bars",
-            "image": "assets/img/Applikationen/Solid.png",
+            "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
             "items": [
               "Tablets without filling",
               "Tablets with small inclusions up to 3 mm",
@@ -1505,7 +1680,7 @@ window.TRIKNO_PRODUCTS_EN = {
           },
           {
             "title": "Pralines & Bars",
-            "image": "assets/img/Applikationen/One-Shot.jpg",
+            "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
             "items": [
               "2-color filled pralines (One Shot)",
               "2-color filled chocolate bars (One Shot)",
@@ -1516,7 +1691,7 @@ window.TRIKNO_PRODUCTS_EN = {
           },
           {
             "title": "Freeform Depositing",
-            "image": "assets/img/Applikationen/Freidressieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
             "items": [
               "Freeform shapes without filling",
               "Freeform shapes with filling",
@@ -1525,7 +1700,7 @@ window.TRIKNO_PRODUCTS_EN = {
           },
           {
             "title": "Macarons",
-            "image": "assets/img/Applikationen/Sandwich.jpg",
+            "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
             "items": [
               "Fillings for macarons",
               "Fillings for alfajores"
@@ -1533,7 +1708,7 @@ window.TRIKNO_PRODUCTS_EN = {
           },
           {
             "title": "Decorations",
-            "image": "assets/img/Applikationen/Dekorieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-hollow-group.jpg",
             "items": [
               "Small decorations 0.1g (e.g. eye)",
               "Large decorations (e.g. body)"
@@ -1694,7 +1869,7 @@ window.TRIKNO_PRODUCTS_EN = {
         "applications": [
           {
             "title": "Tablets & Chocolate Bars",
-            "image": "assets/img/Applikationen/Solid.png",
+            "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
             "items": [
               "Tablets without filling",
               "Tablets with small inclusions up to 3 mm",
@@ -1703,7 +1878,7 @@ window.TRIKNO_PRODUCTS_EN = {
           },
           {
             "title": "Pralines & Bars",
-            "image": "assets/img/Applikationen/One-Shot.jpg",
+            "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
             "items": [
               "2-color filled pralines (One Shot)",
               "2-color filled chocolate bars (One Shot)",
@@ -1714,7 +1889,7 @@ window.TRIKNO_PRODUCTS_EN = {
           },
           {
             "title": "Freeform Depositing",
-            "image": "assets/img/Applikationen/Freidressieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
             "items": [
               "Freeform shapes without filling",
               "Freeform shapes with filling",
@@ -1723,7 +1898,7 @@ window.TRIKNO_PRODUCTS_EN = {
           },
           {
             "title": "Macarons",
-            "image": "assets/img/Applikationen/Sandwich.jpg",
+            "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
             "items": [
               "Fillings for macarons",
               "Fillings for alfajores"
@@ -1731,7 +1906,7 @@ window.TRIKNO_PRODUCTS_EN = {
           },
           {
             "title": "Nuts & Fruits",
-            "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+            "image": "assets/img/Applikationen/ds/ds-hollow-group.jpg",
             "items": [
               "High proportion of large inclusions up to 40%"
             ]
@@ -1777,7 +1952,7 @@ window.TRIKNO_PRODUCTS_EN = {
     "applications": [
       {
         "title": "Tablets & Chocolate Bars",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tablets without filling",
           "Tablets with small inclusions up to 3 mm",
@@ -1786,7 +1961,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Pralines & Bars",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "2-color filled pralines (One Shot)",
           "2-color filled chocolate bars (One Shot)",
@@ -1797,7 +1972,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Freeform Depositing",
-        "image": "assets/img/Applikationen/Freidressieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
         "items": [
           "Freeform shapes without filling",
           "Freeform shapes with filling",
@@ -1806,7 +1981,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Macarons",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Fillings for macarons",
           "Fillings for alfajores"
@@ -1814,7 +1989,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Decorations",
-        "image": "assets/img/Applikationen/Dekorieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-hollow-group.jpg",
         "items": [
           "Small decorations 0.1g (e.g. eye)",
           "Large decorations (e.g. body)"
@@ -1976,7 +2151,7 @@ window.TRIKNO_PRODUCTS_EN = {
     "applications": [
       {
         "title": "Tablets & Bars",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Degassing and eliminating micro air bubbles",
           "Pore-free snap and flawless surface"
@@ -1984,7 +2159,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Nuts & Fruits",
-        "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+        "image": "assets/img/Applikationen/ds/ds-nuts-fruits.jpg",
         "items": [
           "Homogeneous embedding of chunky ingredients",
           "Uniform leveling across mold cavities"
@@ -1992,7 +2167,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Shells & Fine Castings",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ds/ds-coldpress-shells.jpg",
         "items": [
           "Complete filling of sharp corners and relief details",
           "Optimal mass distribution for stamping and depositing"
@@ -2236,7 +2411,7 @@ window.TRIKNO_PRODUCTS_EN = {
     "applications": [
       {
         "title": "Praline Shells",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ds/ds-coldpress-shells.jpg",
         "items": [
           "Praline shells with melting edge",
           "Extremely uniform wall thickness",
@@ -2253,7 +2428,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Bar Shells & Halves",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/Hohlformen.png",
         "items": [
           "Bar shells & hollow sphere halves",
           "Ultra-thin wall thickness"
@@ -2402,27 +2577,35 @@ window.TRIKNO_PRODUCTS_EN = {
     ],
     "applications": [
       {
-        "title": "Hollow Figures of All Kinds",
-        "image": "assets/img/Applikationen/Hohlformen.png",
+        "title": "Hollow Spheres & Eggs",
+        "image": "assets/img/Applikationen/ds/ds-hollow-egg.jpg",
         "items": [
-          "Easter bunnies, Santas, and seasonal figures",
+          "Pore-free, brilliant surface finish",
           "Hollow spheres, eggs, and specialty forms"
         ]
       },
       {
-        "title": "Homogeneous Wall Thickness",
-        "image": "assets/img/Applikationen/Hohlformen.png",
+        "title": "Animal & Specialty Figures",
+        "image": "assets/img/Applikationen/ds/ds-hollow-pig.jpg",
         "items": [
-          "2 rotating drums with 12 rotating elements",
-          "Up to 24 mold frames simultaneously"
+          "Contactless electromagnetic vibration",
+          "Zero air bubbles for clean demoulding"
         ]
       },
       {
-        "title": "Bubble-Free Surfaces",
-        "image": "assets/img/Applikationen/Hohlformen.png",
+        "title": "Easter Bunnies & Seasonal Figures",
+        "image": "assets/img/Applikationen/ds/ds-hollow-bunny.jpg",
         "items": [
-          "Contactless electromagnetic vibration",
-          "Zero air bubbles for brilliant surface shine"
+          "Easter bunnies and seasonal hollow figures",
+          "Magnetic holding devices for up to 24 mould frames"
+        ]
+      },
+      {
+        "title": "Santas & Homogeneous Wall Thickness",
+        "image": "assets/img/Applikationen/ds/ds-hollow-santa.jpg",
+        "items": [
+          "2 rotating drums with 12 rotating elements",
+          "Continuously adjustable rotor and element speeds"
         ]
       }
     ]
@@ -2615,8 +2798,8 @@ window.TRIKNO_PRODUCTS_EN = {
     ],
     "applications": [
       {
-        "title": "Tablets",
-        "image": "assets/img/Applikationen/Solid.png",
+        "title": "Chocolate Tablets",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tablets without filling",
           "Tablets with small inclusions up to 3 mm",
@@ -2625,7 +2808,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Pralines & Bars",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "2-color filled pralines (One Shot)",
           "2-color filled chocolate bars (One Shot)",
@@ -2635,8 +2818,8 @@ window.TRIKNO_PRODUCTS_EN = {
         ]
       },
       {
-        "title": "Fillings",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "title": "Macarons",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Fillings for macarons",
           "Fillings for alfajores"
@@ -2644,14 +2827,14 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Nuts & Fruits",
-        "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+        "image": "assets/img/Applikationen/ds/ds-nuts-fruits.jpg",
         "items": [
           "High proportion of inclusions such as whole nuts or frozen fruits – up to 40%"
         ]
       },
       {
         "title": "Decorations",
-        "image": "assets/img/Applikationen/Dekorieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-hollow-group.jpg",
         "items": [
           "Small decorations 0.1g (eye)",
           "Large decorations (body)"
@@ -2815,7 +2998,7 @@ window.TRIKNO_PRODUCTS_EN = {
     "applications": [
       {
         "title": "Trimming & Scraping",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ds/ds-handling-trimmer.jpg",
         "items": [
           "Clean trimming of ColdPress excess material",
           "Bottom scraping for flat mold undersides"
@@ -2823,7 +3006,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Mold Turning",
-        "image": "assets/img/Produkte/peripheriegeraete.png",
+        "image": "assets/img/Applikationen/ds/ds-handling-turner.jpg",
         "items": [
           "Automatic 180° inversion with/without plaque",
           "Gentle demolding onto carrier plates"
@@ -2831,7 +3014,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Mold Openers",
-        "image": "assets/img/Applikationen/Hohlformen.png",
+        "image": "assets/img/Applikationen/ds/ds-handling-opener.jpg",
         "items": [
           "Opening two-part molds (One-Shot spheres)",
           "Opening bookmoulds (hollow eggs & figures)"
@@ -2839,7 +3022,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Pick’n’Place & Spreading",
-        "image": "assets/img/Applikationen/Biscuits.jpg",
+        "image": "assets/img/Applikationen/ds/ds-handling-spreader.jpg",
         "items": [
           "Demolding and format-accurate spreading",
           "Direct insertion into blisters and trays"
@@ -2991,7 +3174,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "RFID Faulty Mold Detection",
-        "image": "assets/img/Produkte/Vision-control-diagram.png",
+        "image": "assets/img/Applikationen/ds/ds-hollow-group.jpg",
         "items": [
           "Automatic 25-mold memory",
           "Prevents incorrect mold types from entering line"
@@ -2999,7 +3182,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Multi-Color Inspection",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Monitoring color marbling and consistency",
           "Detection of core leakage in One-Shot products"
@@ -3040,7 +3223,10 @@ window.TRIKNO_PRODUCTS_EN = {
       }
     ],
     "cutoutImage": "assets/img/Produkte/Elevator.jpg",
-    "pdf": "/assets/pdf/Trikno_company_presentation_english_1-26.pdf"
+    "pdf": "/assets/pdf/Trikno_company_presentation_english_1-26.pdf",
+    "description": "The vertical paternoster overcomes height differences effortlessly and serves as an active buffer or vertical cooling tower in the production line.",
+    "variantsTitle": "Design Variants",
+    "variantsText": "Available as a pure lifting elevator or as an insulated, actively cooled tower."
   },
   "roboter": {
     "name": "Robotics",
@@ -3050,7 +3236,7 @@ window.TRIKNO_PRODUCTS_EN = {
     "applications": [
       {
         "title": "Cooling & Heating Cells",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Automated loading and unloading of cooling and heating cells",
           "Synchronized cycle with continuous production lines"
@@ -3058,7 +3244,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Mould Handling & Changing Station",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ds/ds-handling-turner.jpg",
         "items": [
           "Fast automatic mould changeover and precision feeding",
           "High payload capacity for tools from 3 to 100 kg"
@@ -3066,7 +3252,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Bottom & Edge Stripper",
-        "image": "assets/img/Applikationen/Biscuits.jpg",
+        "image": "assets/img/Applikationen/ds/ds-handling-trimmer.jpg",
         "items": [
           "Precision scraping and trimming of chocolate moulds",
           "Food-grade hygienic design approved for chocolate production"
@@ -3074,7 +3260,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Pick & Place Packaging",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/Biscuits.jpg",
         "items": [
           "Gentle insertion of delicate confectionery into blisters and boxes",
           "High speed operation up to 24 cycles/min"
@@ -3082,7 +3268,10 @@ window.TRIKNO_PRODUCTS_EN = {
       }
     ],
     "cutoutImage": "assets/img/Produkte/Roboter.jpg",
-    "pdf": "/assets/pdf/THS-Handling System_Technical DataSheet_EN.pdf"
+    "pdf": "/assets/pdf/THS-Handling System_Technical DataSheet_EN.pdf",
+    "description": "TRIKNO robotic cells automate loading, mould changing, blister packaging, and palletizing with maximum precision.",
+    "variantsTitle": "Design Variants",
+    "variantsText": "4-axis SCARA and 6-axis articulated-arm robots with custom-engineered gripper technology."
   },
   "gesamtanlagen": {
     "name": "Turnkey Plants",
@@ -3100,12 +3289,15 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Customized Engineering",
-        "image": "assets/img/Applikationen/Gesamtsortiment.jpg",
+        "image": "assets/img/Applikationen/ds/ds-decorations.jpg",
         "items": [
           "Swiss turnkey plants for 24/7 continuous output"
         ]
       }
-    ]
+    ],
+    "description": "TRIKNO plans, engineers, and realizes complete, turnkey chocolate and confectionery lines for leading manufacturers worldwide.",
+    "variantsTitle": "Modular Line Concept",
+    "variantsText": "Seamless integration of depositing machines, ColdPress stations, cooling towers, vibration lines, and robotics to Industry 4.0 standards."
   },
   "alpha-nuss": {
     "name": "Alpha Nut",
@@ -3152,7 +3344,7 @@ window.TRIKNO_PRODUCTS_EN = {
     "applications": [
       {
         "title": "Tablets & Chocolate Bars",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tablets without filling",
           "Tablets with small inclusions up to 3 mm",
@@ -3161,7 +3353,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Pralines & Bars",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "2-color filled pralines (One Shot)",
           "2-color filled chocolate bars (One Shot)",
@@ -3172,7 +3364,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Freeform Depositing",
-        "image": "assets/img/Applikationen/Freidressieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
         "items": [
           "Freeform shapes without filling",
           "Freeform shapes with filling",
@@ -3181,7 +3373,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Macarons",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Fillings for macarons",
           "Fillings for alfajores"
@@ -3189,7 +3381,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Nuts & Fruits",
-        "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+        "image": "assets/img/Applikationen/ds/ds-nuts-fruits.jpg",
         "items": [
           "High proportion of large inclusions such as whole nuts or frozen berries up to 40%"
         ]
@@ -3377,7 +3569,7 @@ window.TRIKNO_PRODUCTS_EN = {
     "applications": [
       {
         "title": "Tablets & Chocolate Bars",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tablets without filling",
           "Tablets with small inclusions up to 3 mm",
@@ -3386,7 +3578,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Pralines & Bars",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "2-color filled pralines (One Shot)",
           "2-color filled chocolate bars (One Shot)",
@@ -3397,7 +3589,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Freeform Depositing",
-        "image": "assets/img/Applikationen/Freidressieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
         "items": [
           "Freeform shapes without filling",
           "Freeform shapes with filling",
@@ -3406,7 +3598,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Macarons",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Fillings for macarons",
           "Fillings for alfajores"
@@ -3414,7 +3606,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Nuts & Fruits",
-        "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+        "image": "assets/img/Applikationen/ds/ds-nuts-fruits.jpg",
         "items": [
           "High proportion of large inclusions up to 40%"
         ]

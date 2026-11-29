@@ -1,4 +1,5 @@
-const products = [
+// TRIKNO Product Data (DE base)
+window.TRIKNO_PRODUCTS = [
   {
     "id": "omega-compact",
     "name": "Omega Compact",
@@ -267,7 +268,7 @@ const products = [
     "applications": [
       {
         "title": "Tafeln",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tafeln ohne Füllung",
           "Tafeln mit kleinen Inklusionen bis 3 mm"
@@ -275,7 +276,7 @@ const products = [
       },
       {
         "title": "Pralinen & Riegel",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Pralinen 2-farbig gefüllt (One Shot)",
           "Schokoriegel 2-farbig gefüllt (One Shot)",
@@ -285,7 +286,7 @@ const products = [
       },
       {
         "title": "Macarons",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Füllungen für Macarons",
           "Füllungen für Alfajores"
@@ -546,7 +547,7 @@ const products = [
     "applications": [
       {
         "title": "Tafeln",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tafeln ohne Füllung",
           "Tafeln mit kleinen Inklusionen bis 3 mm"
@@ -554,7 +555,7 @@ const products = [
       },
       {
         "title": "Pralinen & Riegel",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Pralinen 2-farbig gefüllt (One Shot)",
           "Schokoriegel 2-farbig gefüllt (One Shot)",
@@ -564,7 +565,7 @@ const products = [
       },
       {
         "title": "Macarons",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Füllungen für Macarons",
           "Füllungen für Alfajores"
@@ -873,7 +874,7 @@ const products = [
     "applications": [
       {
         "title": "Pralinen",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Pralinen gefüllt, 2-farbig (One Shot)",
           "Schokoriegel gefüllt, 2-farbig (One Shot)",
@@ -883,7 +884,7 @@ const products = [
       },
       {
         "title": "Macarons",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Füllungen für Macarons",
           "Füllungen für Alfajores"
@@ -891,7 +892,7 @@ const products = [
       },
       {
         "title": "Tafeln",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tafeln ohne Füllung",
           "Tafeln mit kleinen Inklusionen bis 3 mm"
@@ -1166,7 +1167,7 @@ const products = [
         "applications": [
           {
             "title": "Tafeln",
-            "image": "assets/img/Applikationen/Solid.png",
+            "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
             "items": [
               "Tafeln ohne Füllung",
               "Tafeln mit kleinen Inklusionen bis 3 mm",
@@ -1175,7 +1176,7 @@ const products = [
           },
           {
             "title": "Pralinen & Riegel",
-            "image": "assets/img/Applikationen/One-Shot.jpg",
+            "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
             "items": [
               "Pralinen 2-farbig (One Shot)",
               "Schokoriegel 2-farbig (One Shot)",
@@ -1186,7 +1187,7 @@ const products = [
           },
           {
             "title": "Freiformen",
-            "image": "assets/img/Applikationen/Freidressieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
             "items": [
               "Freiformen ohne Füllung",
               "Freiformen mit Füllung",
@@ -1195,7 +1196,7 @@ const products = [
           },
           {
             "title": "Macarons",
-            "image": "assets/img/Applikationen/Sandwich.jpg",
+            "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
             "items": [
               "Schalen und Füllungen für Macarons",
               "Füllungen für Alfajores"
@@ -1203,7 +1204,7 @@ const products = [
           },
           {
             "title": "Dekorationen",
-            "image": "assets/img/Applikationen/Dekorieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-decorations.jpg",
             "items": [
               "Dekorationen klein 0.1g (Auge)",
               "Dekorationen gross (Körper)"
@@ -1437,7 +1438,7 @@ const products = [
         "applications": [
           {
             "title": "Tafeln",
-            "image": "assets/img/Applikationen/Solid.png",
+            "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
             "items": [
               "Tafeln ohne Füllung",
               "Tafeln mit kleinen Inklusionen bis 3 mm",
@@ -1446,7 +1447,7 @@ const products = [
           },
           {
             "title": "Pralinen",
-            "image": "assets/img/Applikationen/One-Shot.jpg",
+            "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
             "items": [
               "Pralinen 2-farbig gefüllt (One Shot)",
               "Schokoriegel 2-farbig gefüllt (One Shot)",
@@ -1457,7 +1458,7 @@ const products = [
           },
           {
             "title": "Freiformen",
-            "image": "assets/img/Applikationen/Freidressieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
             "items": [
               "Freiformen ohne Füllung",
               "Freiformen mit Füllung",
@@ -1466,7 +1467,7 @@ const products = [
           },
           {
             "title": "Macarons",
-            "image": "assets/img/Applikationen/Sandwich.jpg",
+            "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
             "items": [
               "Füllungen für Macarons",
               "Füllungen für Alfajores"
@@ -1474,7 +1475,7 @@ const products = [
           },
           {
             "title": "Nüsse und Früchte",
-            "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+            "image": "assets/img/Applikationen/ds/ds-decorations.jpg",
             "items": [
               "hoher Anteil von grossen Inklusionen wie ganzen Nüssen oder tiefgefrohrenen Beeren bis zu 40%"
             ]
@@ -1520,7 +1521,7 @@ const products = [
     "applications": [
       {
         "title": "Tafeln",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tafeln ohne Füllung",
           "Tafeln mit kleinen Inklusionen bis 3 mm",
@@ -1529,7 +1530,7 @@ const products = [
       },
       {
         "title": "Pralinen & Riegel",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Pralinen 2-farbig (One Shot)",
           "Schokoriegel 2-farbig (One Shot)",
@@ -1540,7 +1541,7 @@ const products = [
       },
       {
         "title": "Freiformen",
-        "image": "assets/img/Applikationen/Freidressieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
         "items": [
           "Freiformen ohne Füllung",
           "Freiformen mit Füllung",
@@ -1549,7 +1550,7 @@ const products = [
       },
       {
         "title": "Macarons",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Schalen und Füllungen für Macarons",
           "Füllungen für Alfajores"
@@ -1557,7 +1558,7 @@ const products = [
       },
       {
         "title": "Dekorationen",
-        "image": "assets/img/Applikationen/Dekorieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-decorations.jpg",
         "items": [
           "Dekorationen klein 0.1g (Auge)",
           "Dekorationen gross (Körper)"
@@ -1633,7 +1634,7 @@ const products = [
     "applications": [
       {
         "title": "Tafeln",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tafeln ohne Füllung",
           "Tafeln mit kleinen Inklusionen bis 3 mm",
@@ -1642,7 +1643,7 @@ const products = [
       },
       {
         "title": "Pralinen",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Pralinen 2-farbig gefüllt (One Shot)",
           "Schokoriegel 2-farbig gefüllt (One Shot)",
@@ -1653,7 +1654,7 @@ const products = [
       },
       {
         "title": "Freiformen",
-        "image": "assets/img/Applikationen/Freidressieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
         "items": [
           "Freiformen ohne Füllung",
           "Freiformen mit Füllung",
@@ -1662,7 +1663,7 @@ const products = [
       },
       {
         "title": "Macarons",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Füllungen für Macarons",
           "Füllungen für Alfajores"
@@ -1670,7 +1671,7 @@ const products = [
       },
       {
         "title": "Nüsse und Früchte",
-        "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+        "image": "assets/img/Applikationen/ds/ds-nuts-fruits.jpg",
         "items": [
           "hoher Anteil von grossen Inklusionen wie ganzen Nüssen oder tiefgefrohrenen Beeren bis zu 40%"
         ]
@@ -2170,7 +2171,7 @@ const products = [
         "applications": [
           {
             "title": "Tafeln",
-            "image": "assets/img/Applikationen/Solid.png",
+            "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
             "items": [
               "Tafeln ohne Füllung",
               "Tafeln mit kleinen Inklusionen bis 3 mm",
@@ -2179,7 +2180,7 @@ const products = [
           },
           {
             "title": "Pralinen & Riegel",
-            "image": "assets/img/Applikationen/One-Shot.jpg",
+            "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
             "items": [
               "Pralinen 2-farbig gefüllt (One Shot)",
               "Schokoriegel 2-farbig gefüllt (One Shot)",
@@ -2190,7 +2191,7 @@ const products = [
           },
           {
             "title": "Freiformen",
-            "image": "assets/img/Applikationen/Freidressieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
             "items": [
               "Freiformen ohne Füllung",
               "Freiformen mit Füllung",
@@ -2199,7 +2200,7 @@ const products = [
           },
           {
             "title": "Macarons",
-            "image": "assets/img/Applikationen/Sandwich.jpg",
+            "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
             "items": [
               "Füllungen für Macarons",
               "Füllungen für Alfajores"
@@ -2207,7 +2208,7 @@ const products = [
           },
           {
             "title": "Dekorationen",
-            "image": "assets/img/Applikationen/Dekorieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-hollow-group.jpg",
             "items": [
               "Dekorationen klein 0.1g (Auge)",
               "Dekorationen gross (Körper)"
@@ -2463,7 +2464,7 @@ const products = [
         "applications": [
           {
             "title": "Tafeln",
-            "image": "assets/img/Applikationen/Solid.png",
+            "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
             "items": [
               "Tafeln ohne Füllung",
               "Tafeln mit kleinen Inklusionen bis 3 mm",
@@ -2472,7 +2473,7 @@ const products = [
           },
           {
             "title": "Pralinen",
-            "image": "assets/img/Applikationen/One-Shot.jpg",
+            "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
             "items": [
               "Pralinen 2-farbig gefüllt (One Shot)",
               "Schokoriegel 2-farbig gefüllt (One Shot)",
@@ -2483,7 +2484,7 @@ const products = [
           },
           {
             "title": "Freiformen",
-            "image": "assets/img/Applikationen/Freidressieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
             "items": [
               "Freiformen ohne Füllung",
               "Freiformen mit Füllung",
@@ -2492,7 +2493,7 @@ const products = [
           },
           {
             "title": "Macarons",
-            "image": "assets/img/Applikationen/Sandwich.jpg",
+            "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
             "items": [
               "Füllungen für Macarons",
               "Füllungen für Alfajores"
@@ -2500,7 +2501,7 @@ const products = [
           },
           {
             "title": "Nüsse und Früchte",
-            "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+            "image": "assets/img/Applikationen/ds/ds-hollow-group.jpg",
             "items": [
               "hoher Anteil von grossen Inklusionen wie ganzen Nüssen oder tiefgefrohrenen Beeren bis zu 40%"
             ]
@@ -2545,7 +2546,7 @@ const products = [
     "applications": [
       {
         "title": "Tafeln",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tafeln ohne Füllung",
           "Tafeln mit kleinen Inklusionen bis 3 mm",
@@ -2554,7 +2555,7 @@ const products = [
       },
       {
         "title": "Pralinen & Riegel",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Pralinen 2-farbig gefüllt (One Shot)",
           "Schokoriegel 2-farbig gefüllt (One Shot)",
@@ -2565,7 +2566,7 @@ const products = [
       },
       {
         "title": "Freiformen",
-        "image": "assets/img/Applikationen/Freidressieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
         "items": [
           "Freiformen ohne Füllung",
           "Freiformen mit Füllung",
@@ -2574,7 +2575,7 @@ const products = [
       },
       {
         "title": "Macarons",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Füllungen für Macarons",
           "Füllungen für Alfajores"
@@ -2582,7 +2583,7 @@ const products = [
       },
       {
         "title": "Dekorationen",
-        "image": "assets/img/Applikationen/Dekorieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-hollow-group.jpg",
         "items": [
           "Dekorationen klein 0.1g (Auge)",
           "Dekorationen gross (Körper)"
@@ -2642,7 +2643,7 @@ const products = [
     "applications": [
       {
         "title": "Tafeln",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tafeln ohne Füllung",
           "Tafeln mit kleinen Inklusionen bis 3 mm",
@@ -2651,7 +2652,7 @@ const products = [
       },
       {
         "title": "Pralinen",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Pralinen 2-farbig gefüllt (One Shot)",
           "Schokoriegel 2-farbig gefüllt (One Shot)",
@@ -2662,7 +2663,7 @@ const products = [
       },
       {
         "title": "Freiformen",
-        "image": "assets/img/Applikationen/Freidressieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
         "items": [
           "Freiformen ohne Füllung",
           "Freiformen mit Füllung",
@@ -2671,7 +2672,7 @@ const products = [
       },
       {
         "title": "Macarons",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Füllungen für Macarons",
           "Füllungen für Alfajores"
@@ -2679,7 +2680,7 @@ const products = [
       },
       {
         "title": "Nüsse und Früchte",
-        "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+        "image": "assets/img/Applikationen/ds/ds-nuts-fruits.jpg",
         "items": [
           "hoher Anteil von grossen Inklusionen wie ganzen Nüssen oder tiefgefrohrenen Beeren bis zu 40%"
         ]
@@ -3145,7 +3146,7 @@ const products = [
     "applications": [
       {
         "title": "Tafeln & Riegel",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Entlüftung und Austreiben feinster Luftbläschen",
           "Porenfreie Bruchkanten und makellose Oberfläche"
@@ -3153,7 +3154,7 @@ const products = [
       },
       {
         "title": "Nüsse & Früchte",
-        "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+        "image": "assets/img/Applikationen/ds/ds-nuts-fruits.jpg",
         "items": [
           "Homogene Einbettung stückiger Zutaten",
           "Gleichmässiges Nivellieren in den Formkavitäten"
@@ -3161,7 +3162,7 @@ const products = [
       },
       {
         "title": "Schalen & Feinguss",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ds/ds-coldpress-shells.jpg",
         "items": [
           "Vollständiges Ausfüllen spitzer Kanten und Reliefs",
           "Optimale Masseverteilung bei Kaltstempeln & Giessen"
@@ -3534,7 +3535,7 @@ const products = [
     "applications": [
       {
         "title": "Pralinenschalen",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ds/ds-coldpress-shells.jpg",
         "items": [
           "Pralinenschalen mit Schmelzrand",
           "Extrem gleichmässige Wandstärken",
@@ -3551,7 +3552,7 @@ const products = [
       },
       {
         "title": "Riegelschalen & Halbkugeln",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/Hohlformen.png",
         "items": [
           "Riegelschalen & Hohlkugelhälften",
           "Hauchdünne Wandstärken"
@@ -3751,27 +3752,35 @@ const products = [
     ],
     "applications": [
       {
-        "title": "Hohlfiguren aller Art",
-        "image": "assets/img/Applikationen/Hohlformen.png",
+        "title": "Hohlkugeln & Eier",
+        "image": "assets/img/Applikationen/ds/ds-hollow-egg.jpg",
         "items": [
-          "Osterhasen, Nikoläuse und Saisonfiguren",
-          "Hohlkugeln, Eier und Sonderformen"
+          "Porenfreie, glänzende Oberflächen",
+          "Kugeln, Eier und Spezialformen"
         ]
       },
       {
-        "title": "Homogene Wandstärken",
-        "image": "assets/img/Applikationen/Hohlformen.png",
+        "title": "Tier- & Spezialfiguren",
+        "image": "assets/img/Applikationen/ds/ds-hollow-pig.jpg",
         "items": [
-          "2 rotierende Trommeln mit 12 Drehelementen",
-          "Bis zu 24 Formenrahmen simultan"
+          "Kontaktlose elektromagnetische Vibration",
+          "Lunkerfreie Ausformung ohne Lufteinschlüsse"
         ]
       },
       {
-        "title": "Lunkerfreie Oberflächen",
-        "image": "assets/img/Applikationen/Hohlformen.png",
+        "title": "Osterhasen & Saisonfiguren",
+        "image": "assets/img/Applikationen/ds/ds-hollow-bunny.jpg",
         "items": [
-          "Berührungslose elektromagnetische Vibration",
-          "Keine Luftblasen für perfekten Glanz"
+          "Osterhasen und saisonale Hohlfiguren",
+          "Magnetische Aufnahmen für bis zu 24 Formenrahmen"
+        ]
+      },
+      {
+        "title": "Nikoläuse & Homogene Wandstärken",
+        "image": "assets/img/Applikationen/ds/ds-hollow-santa.jpg",
+        "items": [
+          "2 drehende Trommeln mit 12 Drehkörpern",
+          "Stufenlos einstellbare Rotor- und Drehkörperdrehzahl"
         ]
       }
     ]
@@ -4060,8 +4069,8 @@ const products = [
     ],
     "applications": [
       {
-        "title": "Tafeln",
-        "image": "assets/img/Applikationen/Solid.png",
+        "title": "Schokoladentafeln",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tafeln ohne Füllung",
           "Tafeln mit kleinen Inklusionen bis 3 mm",
@@ -4070,7 +4079,7 @@ const products = [
       },
       {
         "title": "Pralinen & Riegel",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Pralinen 2-farbig gefüllt (One Shot)",
           "Schokoriegel 2-farbig gefüllt (One Shot)",
@@ -4080,23 +4089,23 @@ const products = [
         ]
       },
       {
-        "title": "Füllungen",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "title": "Macarons",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Füllungen für Macarons",
           "Füllungen für Alfajores"
         ]
       },
       {
-        "title": "Nuts & Fruits",
-        "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+        "title": "Nüsse & Früchte",
+        "image": "assets/img/Applikationen/ds/ds-nuts-fruits.jpg",
         "items": [
           "Hoher Anteil an Einlagen wie ganze Nüsse oder gefrorene Früchte – bis zu 40 %"
         ]
       },
       {
         "title": "Dekorationen",
-        "image": "assets/img/Applikationen/Dekorieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-hollow-group.jpg",
         "items": [
           "Dekorationen klein 0.1g (Auge)",
           "Dekorationen gross (Körper)"
@@ -4322,7 +4331,7 @@ const products = [
     "applications": [
       {
         "title": "Randschneiden & Abstreifen",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ds/ds-handling-trimmer.jpg",
         "items": [
           "Sauberes Abtrennen von ColdPress-Überständen",
           "Bodenabstreifer für plane Formunterseiten"
@@ -4330,7 +4339,7 @@ const products = [
       },
       {
         "title": "Form-Wenden",
-        "image": "assets/img/Produkte/peripheriegeraete.png",
+        "image": "assets/img/Applikationen/ds/ds-handling-turner.jpg",
         "items": [
           "Automatisches 180° Wenden mit und ohne Plaque",
           "Schonendes Entformen auf Unterlagen"
@@ -4338,7 +4347,7 @@ const products = [
       },
       {
         "title": "Formöffner",
-        "image": "assets/img/Applikationen/Hohlformen.png",
+        "image": "assets/img/Applikationen/ds/ds-handling-opener.jpg",
         "items": [
           "Öffnen von zweiteiligen Formen (One-Shot Kugeln)",
           "Öffnen von Bookmould-Formen (Hohleier & Figuren)"
@@ -4346,7 +4355,7 @@ const products = [
       },
       {
         "title": "Pick’n’Place & Spreizen",
-        "image": "assets/img/Applikationen/Biscuits.jpg",
+        "image": "assets/img/Applikationen/ds/ds-handling-spreader.jpg",
         "items": [
           "Entnahme und formatgenaues Aufspreizen",
           "Direktes Einsetzen in Blister und Trays"
@@ -4559,7 +4568,7 @@ const products = [
       },
       {
         "title": "RFID Fehlformerkennung",
-        "image": "assets/img/Produkte/Vision-control-diagram.png",
+        "image": "assets/img/Applikationen/ds/ds-hollow-group.jpg",
         "items": [
           "Automatischer 25er Formenspeicher",
           "Verhindert das Einfahren falscher Formtypen"
@@ -4567,7 +4576,7 @@ const products = [
       },
       {
         "title": "Mehrfarbenkontrolle",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Überwachung von Farbverlauf und Marmorierung",
           "Erkennung von Füllungsaustritt bei One-Shot"
@@ -4692,7 +4701,7 @@ const products = [
     "applications": [
       {
         "title": "Kühl- und Heizzellen",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Automatisches Be- und Entladen von Kühl- und Heizzellen",
           "Synchronisierte Taktung mit kontinuierlichen Produktionsstrassen"
@@ -4700,7 +4709,7 @@ const products = [
       },
       {
         "title": "Formenhandling & Wechselstation",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ds/ds-handling-turner.jpg",
         "items": [
           "Schneller automatischer Formwechsel und präzise Zuführung",
           "Hohe Traglast für Werkzeuge von 3 bis 100 kg"
@@ -4708,7 +4717,7 @@ const products = [
       },
       {
         "title": "Boden- und Randabschneider",
-        "image": "assets/img/Applikationen/Biscuits.jpg",
+        "image": "assets/img/Applikationen/ds/ds-handling-trimmer.jpg",
         "items": [
           "Präzises Entgraten und Randabstreifen von Schokoladenformen",
           "Food-Grade Design mit Reinraum-Zulassung"
@@ -4716,142 +4725,12 @@ const products = [
       },
       {
         "title": "Pick & Place Endverpackung",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/Biscuits.jpg",
         "items": [
           "Schonendes Einlegen empfindlicher Artikel in Blister und Schachteln",
           "Hohe Geschwindigkeit bis zu 24 Zyklen/min"
         ]
       }
     ]
-  },
-  {
-    "id": "gesamtanlagen",
-    "name": "Gesamtanlagen & Engineering",
-    "kicker": "Schlüsselfertige Produktionslinien",
-    "category": "Gesamtanlagen",
-    "image": "assets/img/Produkte/Alpha_CAD-clean.png",
-    "cutoutImage": "assets/img/Produkte/Alpha_CAD-clean.png",
-    "pdf": "/assets/pdf/Trikno_Imagebrochure_2026-08_EN_V5.pdf",
-    "video": "assets/media/products/cad panda sep 22 trikno .mp4",
-    "lead": "Vollautomatisierte industrielle Gesamtanlagen von der Schokoladenzufuhr bis zur Endverpackung.",
-    "description": "TRIKNO plant, konstruiert und realisiert komplette, schlüsselfertige Schokoladen- und Süsswarenlinien für führende Hersteller weltweit.",
-    "variantsTitle": "Modulares Linienkonzept",
-    "variantsText": "Nahtlose Verkettung von Giessmaschinen, ColdPress-Stationen, Kühltürmen, Rüttelstrecken und Robotik nach Industrie 4.0 Standards.",
-    "characteristics": [
-      "Individuelles Schweizer Engineering nach Mass",
-      "Vollautomatische Steuerung mit zentraler Leitstand-Anbindung",
-      "Höchste Gesamtanlageneffektivität (OEE)",
-      "Weltweiter 24/7 Fernwartungs- und Ersatzteilservice"
-    ],
-    "specs": [
-      {
-        "label": "Kapazität",
-        "value": "Bis zu mehreren Tonnen / Schicht"
-      },
-      {
-        "label": "Linienbreite",
-        "value": "Individuell bis 1200 mm"
-      },
-      {
-        "label": "Automationsgrad",
-        "value": "Vollautomatisch mit SCADA Anbindung"
-      }
-    ],
-    "variantsDetail": [
-      {
-        "name": "Turnkey Pralinenlinie",
-        "desc": "Schale, Füllung, Deckeln und Kühlen in einem kontinuierlichen Durchlauf."
-      },
-      {
-        "name": "Tafellinie High-Output",
-        "desc": "Kontinuierliches Giessen und Verpacken von Schokoladentafeln."
-      }
-    ],
-    "options": [
-      "Zentrale Masseaufbereitung und Ringleitungssteuerung",
-      "Integrierte Röntgen- und Metalldetektoren",
-      "Energie-Rückgewinnungssysteme für Kühlstrecken"
-    ],
-    "applications": [
-      {
-        "title": "Turnkey Pralinen- und Tafellinien",
-        "image": "assets/img/Applikationen/Gesamtsortiment.jpg",
-        "items": [
-          "Vollintegrierte Strassen vom Formenwärmen bis Verpacken",
-          "Perfekte Abstimmung aller Trikno-Module"
-        ]
-      },
-      {
-        "title": "Kundenspezifisches Engineering",
-        "image": "assets/img/Applikationen/Gesamtsortiment.jpg",
-        "items": [
-          "Schweizer Gesamtanlagen für 24/7 Dauerbetrieb"
-        ]
-      }
-    ]
   }
 ];
-
-function insertStandaloneNussProducts(list) {
-  function buildFrom(base, overrides) {
-    const nuss = (base.subModes || []).find((m) => m.key === "nuss");
-    if (!nuss) return null;
-    return {
-      ...base,
-      ...overrides,
-      pdf: nuss.pdf || base.pdf,
-      video: nuss.video || base.video,
-      diagramImage: nuss.diagramImage || base.diagramImage,
-      diagramTitleUSP: nuss.diagramTitleUSP,
-      diagramTitleVariants: nuss.diagramTitleVariants,
-      usps: nuss.usps,
-      variantsCustom: nuss.variantsCustom,
-      optionsCustom: nuss.optionsCustom,
-      applicationCustom: nuss.applicationCustom,
-      subModes: undefined
-    };
-  }
-
-  const additions = [
-    {
-      afterId: "alpha",
-      overrides: {
-        id: "alpha-nuss",
-        name: "Alpha Nuss",
-        fullName: "TCM Alpha Nuss",
-        kicker: "Gut für Inklusionen geeignet",
-        lead: "Speziell für Massen mit grossen Inklusionen bis zu 40 % Anteil – als reine Nussmaschine oder Hybrid-Variante.",
-        description: "Die TCM Alpha Nuss kombiniert höchste Dosierpräzision mit bis zu Ø70 mm Kolben für stückige Massen, ganze Nüsse und anspruchsvolle Hybrid-Anwendungen bis 650 mm Formbreite."
-      }
-    },
-    {
-      afterId: "eta",
-      overrides: {
-        id: "eta-nuss",
-        name: "ETA Nuss",
-        fullName: "TCM Eta Nuss",
-        kicker: "Konzipiert für Drittanbieter-Anlagen (>650 mm)",
-        lead: "Kompakte Retrofit- und Hochleistungsmaschine für Inklusionen bis zu 40 % Anteil und Formbreiten bis 1200 mm.",
-        description: "Die TCM Eta Nuss eignet sich ideal für die Integration in bestehende Linien oder breite Formen >650 mm – wahlweise mit Sicherheitsverschalung oder als offenes Retrofit-Modul."
-      }
-    }
-  ];
-
-  additions.forEach(({ afterId, overrides }) => {
-    if (list.some((p) => p.id === overrides.id)) return;
-    const idx = list.findIndex((p) => p.id === afterId);
-    if (idx === -1) return;
-    const built = buildFrom(list[idx], overrides);
-    if (built) list.splice(idx + 1, 0, built);
-  });
-}
-
-insertStandaloneNussProducts(products);
-
-if (typeof window !== 'undefined') {
-  window.TRIKNO_PRODUCTS = products;
-}
-if (typeof module !== 'undefined') {
-  module.exports = products;
-}
-

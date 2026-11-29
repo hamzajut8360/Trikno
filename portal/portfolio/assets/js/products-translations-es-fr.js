@@ -200,7 +200,7 @@ window.TRIKNO_PRODUCTS_ES = {
     "applications": [
       {
         "title": "tabletas",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tabletas sin relleno",
           "Tabletas con pequeñas inclusiones de hasta 3 mm."
@@ -208,7 +208,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Bombones y barras",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Bombones rellenos de 2 colores (One Shot)",
           "Barras de chocolate rellenas de 2 colores (One Shot)",
@@ -218,7 +218,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "macarrones",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Rellenos para macarrones",
           "Rellenos para alfajores"
@@ -398,7 +398,7 @@ window.TRIKNO_PRODUCTS_ES = {
     "applications": [
       {
         "title": "tabletas",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tabletas sin relleno",
           "Tabletas con pequeñas inclusiones de hasta 3 mm."
@@ -406,7 +406,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Bombones y barras",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Bombones rellenos de 2 colores (One Shot)",
           "Barras de chocolate rellenas de 2 colores (One Shot)",
@@ -416,7 +416,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "macarrones",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Rellenos para macarrones",
           "Rellenos para alfajores"
@@ -615,7 +615,7 @@ window.TRIKNO_PRODUCTS_ES = {
     "applications": [
       {
         "title": "Bombones y barras",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Bombones rellenos de 2 colores (One Shot)",
           "Barras de chocolate rellenas de 2 colores (One Shot)",
@@ -625,7 +625,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "macarrones",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Rellenos para macarrones",
           "Rellenos para alfajores"
@@ -633,7 +633,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "tabletas",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tabletas sin relleno",
           "Tabletas con pequeñas inclusiones de hasta 3 mm."
@@ -802,7 +802,7 @@ window.TRIKNO_PRODUCTS_ES = {
         "applications": [
           {
             "title": "Tabletas y barras de chocolate",
-            "image": "assets/img/Applikationen/Solid.png",
+            "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
             "items": [
               "Tabletas sin relleno",
               "Tabletas con pequeñas inclusiones de hasta 3 mm.",
@@ -811,7 +811,7 @@ window.TRIKNO_PRODUCTS_ES = {
           },
           {
             "title": "Bombones y barras",
-            "image": "assets/img/Applikationen/One-Shot.jpg",
+            "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
             "items": [
               "Bombones de 2 colores (One Shot)",
               "Barras de chocolate de 2 colores (One Shot)",
@@ -822,7 +822,7 @@ window.TRIKNO_PRODUCTS_ES = {
           },
           {
             "title": "Depósito de forma libre",
-            "image": "assets/img/Applikationen/Freidressieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
             "items": [
               "Formas libres sin relleno",
               "Formas libres con relleno.",
@@ -831,7 +831,7 @@ window.TRIKNO_PRODUCTS_ES = {
           },
           {
             "title": "macarrones",
-            "image": "assets/img/Applikationen/Sandwich.jpg",
+            "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
             "items": [
               "Conchas y rellenos para macarons",
               "Rellenos para alfajores"
@@ -839,7 +839,7 @@ window.TRIKNO_PRODUCTS_ES = {
           },
           {
             "title": "Decoraciones",
-            "image": "assets/img/Applikationen/Dekorieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-decorations.jpg",
             "items": [
               "Pequeñas decoraciones 0,1 g (por ejemplo, ojo)",
               "Grandes decoraciones (por ejemplo, cuerpo)"
@@ -989,7 +989,7 @@ window.TRIKNO_PRODUCTS_ES = {
         "applications": [
           {
             "title": "Tabletas y barras de chocolate",
-            "image": "assets/img/Applikationen/Solid.png",
+            "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
             "items": [
               "Tabletas sin relleno",
               "Tabletas con pequeñas inclusiones de hasta 3 mm.",
@@ -998,7 +998,7 @@ window.TRIKNO_PRODUCTS_ES = {
           },
           {
             "title": "Bombones y barras",
-            "image": "assets/img/Applikationen/One-Shot.jpg",
+            "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
             "items": [
               "Bombones rellenos de 2 colores (One Shot)",
               "Barras de chocolate rellenas de 2 colores (One Shot)",
@@ -1009,7 +1009,7 @@ window.TRIKNO_PRODUCTS_ES = {
           },
           {
             "title": "Depósito de forma libre",
-            "image": "assets/img/Applikationen/Freidressieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
             "items": [
               "Formas libres sin relleno",
               "Formas libres con relleno.",
@@ -1018,7 +1018,7 @@ window.TRIKNO_PRODUCTS_ES = {
           },
           {
             "title": "macarrones",
-            "image": "assets/img/Applikationen/Sandwich.jpg",
+            "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
             "items": [
               "Rellenos para macarrones",
               "Rellenos para alfajores"
@@ -1026,7 +1026,7 @@ window.TRIKNO_PRODUCTS_ES = {
           },
           {
             "title": "Nueces y frutas",
-            "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+            "image": "assets/img/Applikationen/ds/ds-decorations.jpg",
             "items": [
               "Alta proporción de inclusiones grandes, como nueces enteras o bayas congeladas, hasta un 40 %"
             ]
@@ -1072,7 +1072,7 @@ window.TRIKNO_PRODUCTS_ES = {
     "applications": [
       {
         "title": "Tabletas y barras de chocolate",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tabletas sin relleno",
           "Tabletas con pequeñas inclusiones de hasta 3 mm.",
@@ -1081,7 +1081,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Bombones y barras",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Bombones de 2 colores (One Shot)",
           "Barras de chocolate de 2 colores (One Shot)",
@@ -1092,7 +1092,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Depósito de forma libre",
-        "image": "assets/img/Applikationen/Freidressieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
         "items": [
           "Formas libres sin relleno",
           "Formas libres con relleno.",
@@ -1101,7 +1101,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "macarrones",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Conchas y rellenos para macarons",
           "Rellenos para alfajores"
@@ -1109,7 +1109,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Decoraciones",
-        "image": "assets/img/Applikationen/Dekorieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-decorations.jpg",
         "items": [
           "Pequeñas decoraciones 0,1 g (por ejemplo, ojo)",
           "Grandes decoraciones (por ejemplo, cuerpo)"
@@ -1289,7 +1289,7 @@ window.TRIKNO_PRODUCTS_ES = {
         "applications": [
           {
             "title": "Tabletas y barras de chocolate",
-            "image": "assets/img/Applikationen/Solid.png",
+            "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
             "items": [
               "Tabletas sin relleno",
               "Tabletas con pequeñas inclusiones de hasta 3 mm.",
@@ -1298,7 +1298,7 @@ window.TRIKNO_PRODUCTS_ES = {
           },
           {
             "title": "Bombones y barras",
-            "image": "assets/img/Applikationen/One-Shot.jpg",
+            "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
             "items": [
               "Bombones rellenos de 2 colores (One Shot)",
               "Barras de chocolate rellenas de 2 colores (One Shot)",
@@ -1309,7 +1309,7 @@ window.TRIKNO_PRODUCTS_ES = {
           },
           {
             "title": "Depósito de forma libre",
-            "image": "assets/img/Applikationen/Freidressieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
             "items": [
               "Formas libres sin relleno",
               "Formas libres con relleno.",
@@ -1318,7 +1318,7 @@ window.TRIKNO_PRODUCTS_ES = {
           },
           {
             "title": "macarrones",
-            "image": "assets/img/Applikationen/Sandwich.jpg",
+            "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
             "items": [
               "Rellenos para macarrones",
               "Rellenos para alfajores"
@@ -1326,7 +1326,7 @@ window.TRIKNO_PRODUCTS_ES = {
           },
           {
             "title": "Decoraciones",
-            "image": "assets/img/Applikationen/Dekorieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-hollow-group.jpg",
             "items": [
               "Pequeñas decoraciones 0,1 g (por ejemplo, ojo)",
               "Grandes decoraciones (por ejemplo, cuerpo)"
@@ -1487,7 +1487,7 @@ window.TRIKNO_PRODUCTS_ES = {
         "applications": [
           {
             "title": "Tabletas y barras de chocolate",
-            "image": "assets/img/Applikationen/Solid.png",
+            "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
             "items": [
               "Tabletas sin relleno",
               "Tabletas con pequeñas inclusiones de hasta 3 mm.",
@@ -1496,7 +1496,7 @@ window.TRIKNO_PRODUCTS_ES = {
           },
           {
             "title": "Bombones y barras",
-            "image": "assets/img/Applikationen/One-Shot.jpg",
+            "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
             "items": [
               "Bombones rellenos de 2 colores (One Shot)",
               "Barras de chocolate rellenas de 2 colores (One Shot)",
@@ -1507,7 +1507,7 @@ window.TRIKNO_PRODUCTS_ES = {
           },
           {
             "title": "Depósito de forma libre",
-            "image": "assets/img/Applikationen/Freidressieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
             "items": [
               "Formas libres sin relleno",
               "Formas libres con relleno.",
@@ -1516,7 +1516,7 @@ window.TRIKNO_PRODUCTS_ES = {
           },
           {
             "title": "macarrones",
-            "image": "assets/img/Applikationen/Sandwich.jpg",
+            "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
             "items": [
               "Rellenos para macarrones",
               "Rellenos para alfajores"
@@ -1524,7 +1524,7 @@ window.TRIKNO_PRODUCTS_ES = {
           },
           {
             "title": "Nueces y frutas",
-            "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+            "image": "assets/img/Applikationen/ds/ds-hollow-group.jpg",
             "items": [
               "Alta proporción de grandes inclusiones hasta el 40%"
             ]
@@ -1570,7 +1570,7 @@ window.TRIKNO_PRODUCTS_ES = {
     "applications": [
       {
         "title": "Tabletas y barras de chocolate",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tabletas sin relleno",
           "Tabletas con pequeñas inclusiones de hasta 3 mm.",
@@ -1579,7 +1579,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Bombones y barras",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Bombones rellenos de 2 colores (One Shot)",
           "Barras de chocolate rellenas de 2 colores (One Shot)",
@@ -1590,7 +1590,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Depósito de forma libre",
-        "image": "assets/img/Applikationen/Freidressieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
         "items": [
           "Formas libres sin relleno",
           "Formas libres con relleno.",
@@ -1599,7 +1599,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "macarrones",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Rellenos para macarrones",
           "Rellenos para alfajores"
@@ -1607,7 +1607,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Decoraciones",
-        "image": "assets/img/Applikationen/Dekorieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-hollow-group.jpg",
         "items": [
           "Pequeñas decoraciones 0,1 g (por ejemplo, ojo)",
           "Grandes decoraciones (por ejemplo, cuerpo)"
@@ -1769,7 +1769,7 @@ window.TRIKNO_PRODUCTS_ES = {
     "applications": [
       {
         "title": "Tabletas y barras",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Desgasificación y eliminación de microburbujas de aire.",
           "Broche sin poros y superficie impecable"
@@ -1777,7 +1777,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Nueces y frutas",
-        "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+        "image": "assets/img/Applikationen/ds/ds-nuts-fruits.jpg",
         "items": [
           "Incorporación homogénea de ingredientes en trozos.",
           "Nivelación uniforme en las cavidades del molde"
@@ -1785,7 +1785,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Conchas y piezas fundidas finas",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ds/ds-coldpress-shells.jpg",
         "items": [
           "Relleno completo de esquinas vivas y detalles en relieve.",
           "Óptima distribución masiva para estampación y depósito."
@@ -2029,7 +2029,7 @@ window.TRIKNO_PRODUCTS_ES = {
     "applications": [
       {
         "title": "Conchas de praliné",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ds/ds-coldpress-shells.jpg",
         "items": [
           "Conchas de praliné con borde fundente",
           "Espesor de pared extremadamente uniforme",
@@ -2046,7 +2046,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Conchas y mitades de barra",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/Hohlformen.png",
         "items": [
           "Conchas de barra y mitades de esfera hueca",
           "Grosor de pared ultrafino"
@@ -2195,27 +2195,35 @@ window.TRIKNO_PRODUCTS_ES = {
     ],
     "applications": [
       {
-        "title": "Figuras huecas de todo tipo",
-        "image": "assets/img/Applikationen/Hohlformen.png",
+        "title": "Esferas y Huevos Huecos",
+        "image": "assets/img/Applikationen/ds/ds-hollow-egg.jpg",
         "items": [
-          "Conejitos de Pascua, Papá Noel y figuras de temporada.",
-          "Esferas huecas, huevos y formas especiales."
+          "Superficies brillantes sin poros",
+          "Esferas, huevos y formas especiales"
         ]
       },
       {
-        "title": "Espesor de pared homogéneo",
-        "image": "assets/img/Applikationen/Hohlformen.png",
-        "items": [
-          "2 tambores giratorios con 12 elementos giratorios",
-          "Hasta 24 marcos de molde simultáneamente"
-        ]
-      },
-      {
-        "title": "Superficies sin burbujas",
-        "image": "assets/img/Applikationen/Hohlformen.png",
+        "title": "Figuras de Animales y Especiales",
+        "image": "assets/img/Applikationen/ds/ds-hollow-pig.jpg",
         "items": [
           "Vibración electromagnética sin contacto",
-          "Cero burbujas de aire para un brillo superficial brillante"
+          "Sin burbujas de aire para un desmoldeo limpio"
+        ]
+      },
+      {
+        "title": "Conejos de Pascua y Temporada",
+        "image": "assets/img/Applikationen/ds/ds-hollow-bunny.jpg",
+        "items": [
+          "Conejos de Pascua y figuras huecas de temporada",
+          "Soportes magnéticos para hasta 24 marcos de moldes"
+        ]
+      },
+      {
+        "title": "Papá Noel y Espesor Homogéneo",
+        "image": "assets/img/Applikationen/ds/ds-hollow-santa.jpg",
+        "items": [
+          "2 tambores giratorios con 12 elementos rotativos",
+          "Velocidad de rotor y elementos regulable"
         ]
       }
     ]
@@ -2408,8 +2416,8 @@ window.TRIKNO_PRODUCTS_ES = {
     ],
     "applications": [
       {
-        "title": "tabletas",
-        "image": "assets/img/Applikationen/Solid.png",
+        "title": "Tabletas de chocolate",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tabletas sin relleno",
           "Tabletas con pequeñas inclusiones de hasta 3 mm.",
@@ -2418,7 +2426,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Bombones y barras",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Bombones rellenos de 2 colores (One Shot)",
           "Barras de chocolate rellenas de 2 colores (One Shot)",
@@ -2428,8 +2436,8 @@ window.TRIKNO_PRODUCTS_ES = {
         ]
       },
       {
-        "title": "Rellenos",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "title": "Macarons",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Rellenos para macarrones",
           "Rellenos para alfajores"
@@ -2437,14 +2445,14 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Nueces y frutas",
-        "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+        "image": "assets/img/Applikationen/ds/ds-nuts-fruits.jpg",
         "items": [
           "Alta proporción de inclusiones como nueces enteras o frutas congeladas: hasta un 40 %"
         ]
       },
       {
         "title": "Decoraciones",
-        "image": "assets/img/Applikationen/Dekorieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-hollow-group.jpg",
         "items": [
           "Pequeñas decoraciones 0,1g (ojo)",
           "Grandes decoraciones (cuerpo)"
@@ -2608,7 +2616,7 @@ window.TRIKNO_PRODUCTS_ES = {
     "applications": [
       {
         "title": "Recortar y raspar",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ds/ds-handling-trimmer.jpg",
         "items": [
           "Recorte limpio del exceso de material ColdPress",
           "Raspado de fondo para partes inferiores de moldes planos"
@@ -2616,7 +2624,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Torneado de moldes",
-        "image": "assets/img/Produkte/peripheriegeraete.png",
+        "image": "assets/img/Applikationen/ds/ds-handling-turner.jpg",
         "items": [
           "Inversión automática de 180° con/sin placa",
           "Desmoldeo cuidadoso sobre placas de soporte"
@@ -2624,7 +2632,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Abridores de moldes",
-        "image": "assets/img/Applikationen/Hohlformen.png",
+        "image": "assets/img/Applikationen/ds/ds-handling-opener.jpg",
         "items": [
           "Apertura de moldes de dos partes (Esferas One-Shot)",
           "Moldes para libros que se abren (huevos huecos y figuras)"
@@ -2632,7 +2640,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Pick'n'Place y difusión",
-        "image": "assets/img/Applikationen/Biscuits.jpg",
+        "image": "assets/img/Applikationen/ds/ds-handling-spreader.jpg",
         "items": [
           "Desmoldeado y esparcido con precisión de formato",
           "Inserción directa en ampollas y cubetas."
@@ -2784,7 +2792,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Detección de moho defectuosa por RFID",
-        "image": "assets/img/Produkte/Vision-control-diagram.png",
+        "image": "assets/img/Applikationen/ds/ds-hollow-group.jpg",
         "items": [
           "Memoria automática de 25 moldes",
           "Evita que tipos de moldes incorrectos entren en la línea"
@@ -2792,7 +2800,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Inspección multicolor",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Monitoreo del veteado y la consistencia del color",
           "Detección de fugas de núcleo en productos One-Shot"
@@ -2833,7 +2841,10 @@ window.TRIKNO_PRODUCTS_ES = {
       }
     ],
     "cutoutImage": "assets/img/Produkte/Elevator.jpg",
-    "pdf": "/assets/pdf/Trikno_company_presentation_spanish_01-26.pdf"
+    "pdf": "/assets/pdf/Trikno_company_presentation_spanish_01-26.pdf",
+    "description": "El paternóster vertical supera las diferencias de altura sin esfuerzo y sirve como búfer activo o torre de enfriamiento vertical en la línea de producción.",
+    "variantsTitle": "Variantes de diseño",
+    "variantsText": "Disponible como elevador de elevación puro o como torre aislada con refrigeración activa."
   },
   "roboter": {
     "name": "Robótica",
@@ -2843,7 +2854,7 @@ window.TRIKNO_PRODUCTS_ES = {
     "applications": [
       {
         "title": "Celdas de refrigeración y calefacción",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Carga y descarga automatizada de células de refrigeración y calefacción.",
           "Ciclo sincronizado con líneas de producción continua."
@@ -2851,7 +2862,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Estación de manipulación y cambio de moldes",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ds/ds-handling-turner.jpg",
         "items": [
           "Cambio automático rápido de molde y alimentación de precisión",
           "Alta capacidad de carga útil para herramientas de 3 a 100 kg"
@@ -2859,7 +2870,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Pelacables de fondo y bordes",
-        "image": "assets/img/Applikationen/Biscuits.jpg",
+        "image": "assets/img/Applikationen/ds/ds-handling-trimmer.jpg",
         "items": [
           "Raspado y recorte de precisión de moldes de chocolate.",
           "Diseño higiénico apto para uso alimentario aprobado para la producción de chocolate."
@@ -2867,7 +2878,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Embalaje de recogida y colocación",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/Biscuits.jpg",
         "items": [
           "Inserción cuidadosa de dulces delicados en ampollas y cajas.",
           "Operación de alta velocidad hasta 24 ciclos/min."
@@ -2875,7 +2886,10 @@ window.TRIKNO_PRODUCTS_ES = {
       }
     ],
     "cutoutImage": "assets/img/Produkte/Roboter.jpg",
-    "pdf": "/assets/pdf/THS-Handling System_Technical DataSheet_EN.pdf"
+    "pdf": "/assets/pdf/THS-Handling System_Technical DataSheet_EN.pdf",
+    "description": "Las células robóticas TRIKNO automatizan la carga, el cambio de moldes, el envasado en blíster y el paletizado con la máxima precisión.",
+    "variantsTitle": "Variantes de diseño",
+    "variantsText": "Robots SCARA de 4 ejes y de brazo articulado de 6 ejes con tecnología de pinzas diseñada a medida."
   },
   "gesamtanlagen": {
     "name": "Plantas llave en mano",
@@ -2893,12 +2907,15 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Ingeniería personalizada",
-        "image": "assets/img/Applikationen/Gesamtsortiment.jpg",
+        "image": "assets/img/Applikationen/ds/ds-decorations.jpg",
         "items": [
           "Plantas suizas llave en mano para producción continua 24 horas al día, 7 días a la semana"
         ]
       }
-    ]
+    ],
+    "description": "TRIKNO planifica, diseña y realiza líneas completas llave en mano de chocolate y confitería para fabricantes líderes en todo el mundo.",
+    "variantsTitle": "Concepto de línea modular",
+    "variantsText": "Integración fluida de máquinas depositadoras, estaciones ColdPress, torres de enfriamiento, líneas de vibración y robótica según estándares Industria 4.0."
   },
   "alpha-nuss": {
     "name": "Alfa Nuez",
@@ -2945,7 +2962,7 @@ window.TRIKNO_PRODUCTS_ES = {
     "applications": [
       {
         "title": "Tabletas y barras de chocolate",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tabletas sin relleno",
           "Tabletas con pequeñas inclusiones de hasta 3 mm.",
@@ -2954,7 +2971,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Bombones y barras",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Bombones rellenos de 2 colores (One Shot)",
           "Barras de chocolate rellenas de 2 colores (One Shot)",
@@ -2965,7 +2982,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Depósito de forma libre",
-        "image": "assets/img/Applikationen/Freidressieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
         "items": [
           "Formas libres sin relleno",
           "Formas libres con relleno.",
@@ -2974,7 +2991,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "macarrones",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Rellenos para macarrones",
           "Rellenos para alfajores"
@@ -2982,7 +2999,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Nueces y frutas",
-        "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+        "image": "assets/img/Applikationen/ds/ds-nuts-fruits.jpg",
         "items": [
           "Alta proporción de inclusiones grandes, como nueces enteras o bayas congeladas, hasta un 40 %"
         ]
@@ -3170,7 +3187,7 @@ window.TRIKNO_PRODUCTS_ES = {
     "applications": [
       {
         "title": "Tabletas y barras de chocolate",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Tabletas sin relleno",
           "Tabletas con pequeñas inclusiones de hasta 3 mm.",
@@ -3179,7 +3196,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Bombones y barras",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Bombones rellenos de 2 colores (One Shot)",
           "Barras de chocolate rellenas de 2 colores (One Shot)",
@@ -3190,7 +3207,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Depósito de forma libre",
-        "image": "assets/img/Applikationen/Freidressieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
         "items": [
           "Formas libres sin relleno",
           "Formas libres con relleno.",
@@ -3199,7 +3216,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "macarrones",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Rellenos para macarrones",
           "Rellenos para alfajores"
@@ -3207,7 +3224,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Nueces y frutas",
-        "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+        "image": "assets/img/Applikationen/ds/ds-nuts-fruits.jpg",
         "items": [
           "Alta proporción de grandes inclusiones hasta el 40%"
         ]
@@ -3564,7 +3581,7 @@ window.TRIKNO_PRODUCTS_FR = {
     "applications": [
       {
         "title": "Comprimés",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Comprimés sans remplissage",
           "Comprimés avec petites inclusions jusqu'à 3 mm"
@@ -3572,7 +3589,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Pralines et barres",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Pralines fourrées bicolores (One Shot)",
           "Barres de chocolat fourrées bicolores (One Shot)",
@@ -3582,7 +3599,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Macarons",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Garnitures pour macarons",
           "Garnitures pour alfajores"
@@ -3762,7 +3779,7 @@ window.TRIKNO_PRODUCTS_FR = {
     "applications": [
       {
         "title": "Comprimés",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Comprimés sans remplissage",
           "Comprimés avec petites inclusions jusqu'à 3 mm"
@@ -3770,7 +3787,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Pralines et barres",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Pralines fourrées bicolores (One Shot)",
           "Barres de chocolat fourrées bicolores (One Shot)",
@@ -3780,7 +3797,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Macarons",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Garnitures pour macarons",
           "Garnitures pour alfajores"
@@ -3979,7 +3996,7 @@ window.TRIKNO_PRODUCTS_FR = {
     "applications": [
       {
         "title": "Pralines et barres",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Pralines fourrées bicolores (One Shot)",
           "Barres de chocolat fourrées bicolores (One Shot)",
@@ -3989,7 +4006,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Macarons",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Garnitures pour macarons",
           "Garnitures pour alfajores"
@@ -3997,7 +4014,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Comprimés",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Comprimés sans remplissage",
           "Comprimés avec petites inclusions jusqu'à 3 mm"
@@ -4166,7 +4183,7 @@ window.TRIKNO_PRODUCTS_FR = {
         "applications": [
           {
             "title": "Tablettes et barres de chocolat",
-            "image": "assets/img/Applikationen/Solid.png",
+            "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
             "items": [
               "Comprimés sans remplissage",
               "Comprimés avec petites inclusions jusqu'à 3 mm",
@@ -4175,7 +4192,7 @@ window.TRIKNO_PRODUCTS_FR = {
           },
           {
             "title": "Pralines et barres",
-            "image": "assets/img/Applikationen/One-Shot.jpg",
+            "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
             "items": [
               "Pralines bicolores (One Shot)",
               "Tablettes de chocolat bicolores (One Shot)",
@@ -4186,7 +4203,7 @@ window.TRIKNO_PRODUCTS_FR = {
           },
           {
             "title": "Dépôt de forme libre",
-            "image": "assets/img/Applikationen/Freidressieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
             "items": [
               "Formes libres sans remplissage",
               "Formes libres avec remplissage",
@@ -4195,7 +4212,7 @@ window.TRIKNO_PRODUCTS_FR = {
           },
           {
             "title": "Macarons",
-            "image": "assets/img/Applikationen/Sandwich.jpg",
+            "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
             "items": [
               "Coquilles et garnitures pour macarons",
               "Garnitures pour alfajores"
@@ -4203,7 +4220,7 @@ window.TRIKNO_PRODUCTS_FR = {
           },
           {
             "title": "Décorations",
-            "image": "assets/img/Applikationen/Dekorieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-decorations.jpg",
             "items": [
               "Petites décorations 0,1g (ex. oeil)",
               "Grandes décorations (par exemple corps)"
@@ -4353,7 +4370,7 @@ window.TRIKNO_PRODUCTS_FR = {
         "applications": [
           {
             "title": "Tablettes et barres de chocolat",
-            "image": "assets/img/Applikationen/Solid.png",
+            "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
             "items": [
               "Comprimés sans remplissage",
               "Comprimés avec petites inclusions jusqu'à 3 mm",
@@ -4362,7 +4379,7 @@ window.TRIKNO_PRODUCTS_FR = {
           },
           {
             "title": "Pralines et barres",
-            "image": "assets/img/Applikationen/One-Shot.jpg",
+            "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
             "items": [
               "Pralines fourrées bicolores (One Shot)",
               "Barres de chocolat fourrées bicolores (One Shot)",
@@ -4373,7 +4390,7 @@ window.TRIKNO_PRODUCTS_FR = {
           },
           {
             "title": "Dépôt de forme libre",
-            "image": "assets/img/Applikationen/Freidressieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
             "items": [
               "Formes libres sans remplissage",
               "Formes libres avec remplissage",
@@ -4382,7 +4399,7 @@ window.TRIKNO_PRODUCTS_FR = {
           },
           {
             "title": "Macarons",
-            "image": "assets/img/Applikationen/Sandwich.jpg",
+            "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
             "items": [
               "Garnitures pour macarons",
               "Garnitures pour alfajores"
@@ -4390,7 +4407,7 @@ window.TRIKNO_PRODUCTS_FR = {
           },
           {
             "title": "Noix et fruits",
-            "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+            "image": "assets/img/Applikationen/ds/ds-decorations.jpg",
             "items": [
               "Proportion élevée de grosses inclusions telles que des noix entières ou des baies congelées jusqu'à 40 %"
             ]
@@ -4436,7 +4453,7 @@ window.TRIKNO_PRODUCTS_FR = {
     "applications": [
       {
         "title": "Tablettes et barres de chocolat",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Comprimés sans remplissage",
           "Comprimés avec petites inclusions jusqu'à 3 mm",
@@ -4445,7 +4462,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Pralines et barres",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Pralines bicolores (One Shot)",
           "Tablettes de chocolat bicolores (One Shot)",
@@ -4456,7 +4473,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Dépôt de forme libre",
-        "image": "assets/img/Applikationen/Freidressieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
         "items": [
           "Formes libres sans remplissage",
           "Formes libres avec remplissage",
@@ -4465,7 +4482,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Macarons",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Coquilles et garnitures pour macarons",
           "Garnitures pour alfajores"
@@ -4473,7 +4490,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Décorations",
-        "image": "assets/img/Applikationen/Dekorieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-decorations.jpg",
         "items": [
           "Petites décorations 0,1g (ex. oeil)",
           "Grandes décorations (par exemple corps)"
@@ -4653,7 +4670,7 @@ window.TRIKNO_PRODUCTS_FR = {
         "applications": [
           {
             "title": "Tablettes et barres de chocolat",
-            "image": "assets/img/Applikationen/Solid.png",
+            "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
             "items": [
               "Comprimés sans remplissage",
               "Comprimés avec petites inclusions jusqu'à 3 mm",
@@ -4662,7 +4679,7 @@ window.TRIKNO_PRODUCTS_FR = {
           },
           {
             "title": "Pralines et barres",
-            "image": "assets/img/Applikationen/One-Shot.jpg",
+            "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
             "items": [
               "Pralines fourrées bicolores (One Shot)",
               "Barres de chocolat fourrées bicolores (One Shot)",
@@ -4673,7 +4690,7 @@ window.TRIKNO_PRODUCTS_FR = {
           },
           {
             "title": "Dépôt de forme libre",
-            "image": "assets/img/Applikationen/Freidressieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
             "items": [
               "Formes libres sans remplissage",
               "Formes libres avec remplissage",
@@ -4682,7 +4699,7 @@ window.TRIKNO_PRODUCTS_FR = {
           },
           {
             "title": "Macarons",
-            "image": "assets/img/Applikationen/Sandwich.jpg",
+            "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
             "items": [
               "Garnitures pour macarons",
               "Garnitures pour alfajores"
@@ -4690,7 +4707,7 @@ window.TRIKNO_PRODUCTS_FR = {
           },
           {
             "title": "Décorations",
-            "image": "assets/img/Applikationen/Dekorieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-hollow-group.jpg",
             "items": [
               "Petites décorations 0,1g (ex. oeil)",
               "Grandes décorations (par exemple corps)"
@@ -4851,7 +4868,7 @@ window.TRIKNO_PRODUCTS_FR = {
         "applications": [
           {
             "title": "Tablettes et barres de chocolat",
-            "image": "assets/img/Applikationen/Solid.png",
+            "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
             "items": [
               "Comprimés sans remplissage",
               "Comprimés avec petites inclusions jusqu'à 3 mm",
@@ -4860,7 +4877,7 @@ window.TRIKNO_PRODUCTS_FR = {
           },
           {
             "title": "Pralines et barres",
-            "image": "assets/img/Applikationen/One-Shot.jpg",
+            "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
             "items": [
               "Pralines fourrées bicolores (One Shot)",
               "Barres de chocolat fourrées bicolores (One Shot)",
@@ -4871,7 +4888,7 @@ window.TRIKNO_PRODUCTS_FR = {
           },
           {
             "title": "Dépôt de forme libre",
-            "image": "assets/img/Applikationen/Freidressieren.jpg",
+            "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
             "items": [
               "Formes libres sans remplissage",
               "Formes libres avec remplissage",
@@ -4880,7 +4897,7 @@ window.TRIKNO_PRODUCTS_FR = {
           },
           {
             "title": "Macarons",
-            "image": "assets/img/Applikationen/Sandwich.jpg",
+            "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
             "items": [
               "Garnitures pour macarons",
               "Garnitures pour alfajores"
@@ -4888,7 +4905,7 @@ window.TRIKNO_PRODUCTS_FR = {
           },
           {
             "title": "Noix et fruits",
-            "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+            "image": "assets/img/Applikationen/ds/ds-hollow-group.jpg",
             "items": [
               "Proportion élevée de grosses inclusions jusqu'à 40 %"
             ]
@@ -4934,7 +4951,7 @@ window.TRIKNO_PRODUCTS_FR = {
     "applications": [
       {
         "title": "Tablettes et barres de chocolat",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Comprimés sans remplissage",
           "Comprimés avec petites inclusions jusqu'à 3 mm",
@@ -4943,7 +4960,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Pralines et barres",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Pralines fourrées bicolores (One Shot)",
           "Barres de chocolat fourrées bicolores (One Shot)",
@@ -4954,7 +4971,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Dépôt de forme libre",
-        "image": "assets/img/Applikationen/Freidressieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
         "items": [
           "Formes libres sans remplissage",
           "Formes libres avec remplissage",
@@ -4963,7 +4980,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Macarons",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Garnitures pour macarons",
           "Garnitures pour alfajores"
@@ -4971,7 +4988,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Décorations",
-        "image": "assets/img/Applikationen/Dekorieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-hollow-group.jpg",
         "items": [
           "Petites décorations 0,1g (ex. oeil)",
           "Grandes décorations (par exemple corps)"
@@ -5133,7 +5150,7 @@ window.TRIKNO_PRODUCTS_FR = {
     "applications": [
       {
         "title": "Comprimés et barres",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Dégazage et élimination des microbulles d'air",
           "Snap sans pores et surface impeccable"
@@ -5141,7 +5158,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Noix et fruits",
-        "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+        "image": "assets/img/Applikationen/ds/ds-nuts-fruits.jpg",
         "items": [
           "Incorporation homogène d'ingrédients en gros morceaux",
           "Nivellement uniforme dans les cavités du moule"
@@ -5149,7 +5166,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Coquilles et moulages fins",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ds/ds-coldpress-shells.jpg",
         "items": [
           "Remplissage complet des angles vifs et des détails en relief",
           "Répartition optimale des masses pour l'emboutissage et le dépôt"
@@ -5393,7 +5410,7 @@ window.TRIKNO_PRODUCTS_FR = {
     "applications": [
       {
         "title": "Coquilles pralinées",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ds/ds-coldpress-shells.jpg",
         "items": [
           "Coques pralinées au bord fondant",
           "Épaisseur de paroi extrêmement uniforme",
@@ -5410,7 +5427,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Coquilles et moitiés de barres",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/Hohlformen.png",
         "items": [
           "Coquilles de barre et moitiés de sphère creuse",
           "Épaisseur de paroi ultra fine"
@@ -5559,27 +5576,35 @@ window.TRIKNO_PRODUCTS_FR = {
     ],
     "applications": [
       {
-        "title": "Figures creuses de toutes sortes",
-        "image": "assets/img/Applikationen/Hohlformen.png",
+        "title": "Sphères et Œufs Creux",
+        "image": "assets/img/Applikationen/ds/ds-hollow-egg.jpg",
         "items": [
-          "Lapins de Pâques, Pères Noël et personnages saisonniers",
-          "Sphères creuses, œufs et formes spéciales"
+          "Surfaces brillantes sans pores",
+          "Sphères, œufs et formes spéciales"
         ]
       },
       {
-        "title": "Épaisseur de paroi homogène",
-        "image": "assets/img/Applikationen/Hohlformen.png",
-        "items": [
-          "2 tambours rotatifs avec 12 éléments rotatifs",
-          "Jusqu'à 24 cadres de moule simultanément"
-        ]
-      },
-      {
-        "title": "Surfaces sans bulles",
-        "image": "assets/img/Applikationen/Hohlformen.png",
+        "title": "Figurines d'Animaux et Spéciales",
+        "image": "assets/img/Applikationen/ds/ds-hollow-pig.jpg",
         "items": [
           "Vibration électromagnétique sans contact",
-          "Zéro bulle d'air pour une surface brillante"
+          "Sans bulles d'air pour un démoulage net"
+        ]
+      },
+      {
+        "title": "Lapins de Pâques et Saisonniers",
+        "image": "assets/img/Applikationen/ds/ds-hollow-bunny.jpg",
+        "items": [
+          "Lapins de Pâques et sujets creux saisonniers",
+          "Fixation magnétique jusqu'à 24 châssis de moules"
+        ]
+      },
+      {
+        "title": "Pères Noël et Épaisseur Homogène",
+        "image": "assets/img/Applikationen/ds/ds-hollow-santa.jpg",
+        "items": [
+          "2 tambours rotatifs avec 12 éléments tournants",
+          "Vitesse réglable en continu"
         ]
       }
     ]
@@ -5772,8 +5797,8 @@ window.TRIKNO_PRODUCTS_FR = {
     ],
     "applications": [
       {
-        "title": "Comprimés",
-        "image": "assets/img/Applikationen/Solid.png",
+        "title": "Tablettes de chocolat",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Comprimés sans remplissage",
           "Comprimés avec petites inclusions jusqu'à 3 mm",
@@ -5782,7 +5807,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Pralines et barres",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Pralines fourrées bicolores (One Shot)",
           "Barres de chocolat fourrées bicolores (One Shot)",
@@ -5792,8 +5817,8 @@ window.TRIKNO_PRODUCTS_FR = {
         ]
       },
       {
-        "title": "Garnitures",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "title": "Macarons",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Garnitures pour macarons",
           "Garnitures pour alfajores"
@@ -5801,14 +5826,14 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Noix et fruits",
-        "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+        "image": "assets/img/Applikationen/ds/ds-nuts-fruits.jpg",
         "items": [
           "Proportion élevée d'inclusions telles que des noix entières ou des fruits surgelés – jusqu'à 40 %"
         ]
       },
       {
         "title": "Décorations",
-        "image": "assets/img/Applikationen/Dekorieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-hollow-group.jpg",
         "items": [
           "Petites décorations 0,1g (oeil)",
           "Grandes décorations (corps)"
@@ -5972,7 +5997,7 @@ window.TRIKNO_PRODUCTS_FR = {
     "applications": [
       {
         "title": "Taille et grattage",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ds/ds-handling-trimmer.jpg",
         "items": [
           "Coupe propre de l'excédent de matériau ColdPress",
           "Raclage de fond pour dessous de moules plats"
@@ -5980,7 +6005,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Tournage de moules",
-        "image": "assets/img/Produkte/peripheriegeraete.png",
+        "image": "assets/img/Applikationen/ds/ds-handling-turner.jpg",
         "items": [
           "Inversion automatique à 180° avec/sans plaque",
           "Démoulage en douceur sur plaques porteuses"
@@ -5988,7 +6013,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Ouvre-moules",
-        "image": "assets/img/Applikationen/Hohlformen.png",
+        "image": "assets/img/Applikationen/ds/ds-handling-opener.jpg",
         "items": [
           "Ouverture de moules en deux parties (sphères One-Shot)",
           "Moules à livres ouvrants (œufs creux et figurines)"
@@ -5996,7 +6021,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Pick'n'Place et diffusion",
-        "image": "assets/img/Applikationen/Biscuits.jpg",
+        "image": "assets/img/Applikationen/ds/ds-handling-spreader.jpg",
         "items": [
           "Démoulage et épandage au format précis",
           "Insertion directe dans les blisters et les plateaux"
@@ -6148,7 +6173,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Détection de moules défectueux RFID",
-        "image": "assets/img/Produkte/Vision-control-diagram.png",
+        "image": "assets/img/Applikationen/ds/ds-hollow-group.jpg",
         "items": [
           "Mémoire automatique de 25 moules",
           "Empêche les types de moules incorrects d'entrer dans la ligne"
@@ -6156,7 +6181,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Inspection multicolore",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Surveillance du marbrage et de la cohérence des couleurs",
           "Détection de fuite de noyau dans les produits One-Shot"
@@ -6197,7 +6222,10 @@ window.TRIKNO_PRODUCTS_FR = {
       }
     ],
     "cutoutImage": "assets/img/Produkte/Elevator.jpg",
-    "pdf": "/assets/pdf/Trikno_company_presentation_spanish_01-26.pdf"
+    "pdf": "/assets/pdf/Trikno_company_presentation_spanish_01-26.pdf",
+    "description": "Le paternoster vertical franchit les différences de hauteur sans effort et sert de tampon actif ou de tour de refroidissement verticale dans la ligne de production.",
+    "variantsTitle": "Variantes de conception",
+    "variantsText": "Disponible en élévateur simple ou en tour isolée à refroidissement actif."
   },
   "roboter": {
     "name": "Robotique",
@@ -6207,7 +6235,7 @@ window.TRIKNO_PRODUCTS_FR = {
     "applications": [
       {
         "title": "Cellules de refroidissement et de chauffage",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Chargement et déchargement automatisés des cellules de refroidissement et de chauffage",
           "Cycle synchronisé avec lignes de production continues"
@@ -6215,7 +6243,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Station de manutention et de changement de moules",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ds/ds-handling-turner.jpg",
         "items": [
           "Changement de moule automatique rapide et alimentation précise",
           "Capacité de charge utile élevée pour des outils de 3 à 100 kg"
@@ -6223,7 +6251,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Décapant de fond et de bord",
-        "image": "assets/img/Applikationen/Biscuits.jpg",
+        "image": "assets/img/Applikationen/ds/ds-handling-trimmer.jpg",
         "items": [
           "Grattage et découpe de précision des moules à chocolat",
           "Conception hygiénique de qualité alimentaire approuvée pour la production de chocolat"
@@ -6231,7 +6259,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Emballage Pick & Place",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/Biscuits.jpg",
         "items": [
           "Insertion en douceur de confiseries délicates dans des blisters et des boîtes",
           "Fonctionnement à grande vitesse jusqu'à 24 cycles/min"
@@ -6239,7 +6267,10 @@ window.TRIKNO_PRODUCTS_FR = {
       }
     ],
     "cutoutImage": "assets/img/Produkte/Roboter.jpg",
-    "pdf": "/assets/pdf/THS-Handling System_Technical DataSheet_EN.pdf"
+    "pdf": "/assets/pdf/THS-Handling System_Technical DataSheet_EN.pdf",
+    "description": "Les cellules robotisées TRIKNO automatisent le chargement, le changement de moules, le conditionnement sous blister et la palettisation avec une précision maximale.",
+    "variantsTitle": "Variantes de conception",
+    "variantsText": "Robots SCARA 4 axes et bras articulés 6 axes dotés de préhenseurs sur mesure."
   },
   "gesamtanlagen": {
     "name": "Usines clé en main",
@@ -6257,12 +6288,15 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Ingénierie personnalisée",
-        "image": "assets/img/Applikationen/Gesamtsortiment.jpg",
+        "image": "assets/img/Applikationen/ds/ds-decorations.jpg",
         "items": [
           "Des installations suisses clé en main pour une production continue 24h/24 et 7j/7"
         ]
       }
-    ]
+    ],
+    "description": "TRIKNO planifie, conçoit et réalise des lignes complètes clé en main pour le chocolat et la confiserie pour des fabricants leaders dans le monde entier.",
+    "variantsTitle": "Concept de ligne modulaire",
+    "variantsText": "Intégration fluide des déposeuses, stations ColdPress, tours de refroidissement, lignes de vibration et robotique selon les normes Industrie 4.0."
   },
   "alpha-nuss": {
     "name": "Noix Alpha",
@@ -6309,7 +6343,7 @@ window.TRIKNO_PRODUCTS_FR = {
     "applications": [
       {
         "title": "Tablettes et barres de chocolat",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Comprimés sans remplissage",
           "Comprimés avec petites inclusions jusqu'à 3 mm",
@@ -6318,7 +6352,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Pralines et barres",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Pralines fourrées bicolores (One Shot)",
           "Barres de chocolat fourrées bicolores (One Shot)",
@@ -6329,7 +6363,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Dépôt de forme libre",
-        "image": "assets/img/Applikationen/Freidressieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
         "items": [
           "Formes libres sans remplissage",
           "Formes libres avec remplissage",
@@ -6338,7 +6372,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Macarons",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Garnitures pour macarons",
           "Garnitures pour alfajores"
@@ -6346,7 +6380,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Noix et fruits",
-        "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+        "image": "assets/img/Applikationen/ds/ds-nuts-fruits.jpg",
         "items": [
           "Proportion élevée de grosses inclusions telles que des noix entières ou des baies congelées jusqu'à 40 %"
         ]
@@ -6534,7 +6568,7 @@ window.TRIKNO_PRODUCTS_FR = {
     "applications": [
       {
         "title": "Tablettes et barres de chocolat",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/ds/ds-tablets.jpg",
         "items": [
           "Comprimés sans remplissage",
           "Comprimés avec petites inclusions jusqu'à 3 mm",
@@ -6543,7 +6577,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Pralines et barres",
-        "image": "assets/img/Applikationen/One-Shot.jpg",
+        "image": "assets/img/Applikationen/ds/ds-pralines.jpg",
         "items": [
           "Pralines fourrées bicolores (One Shot)",
           "Barres de chocolat fourrées bicolores (One Shot)",
@@ -6554,7 +6588,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Dépôt de forme libre",
-        "image": "assets/img/Applikationen/Freidressieren.jpg",
+        "image": "assets/img/Applikationen/ds/ds-freeform.jpg",
         "items": [
           "Formes libres sans remplissage",
           "Formes libres avec remplissage",
@@ -6563,7 +6597,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Macarons",
-        "image": "assets/img/Applikationen/Sandwich.jpg",
+        "image": "assets/img/Applikationen/ds/ds-macarons.jpg",
         "items": [
           "Garnitures pour macarons",
           "Garnitures pour alfajores"
@@ -6571,7 +6605,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Noix et fruits",
-        "image": "assets/img/Applikationen/Nusse_Fruechte.jpg",
+        "image": "assets/img/Applikationen/ds/ds-nuts-fruits.jpg",
         "items": [
           "Proportion élevée de grosses inclusions jusqu'à 40 %"
         ]

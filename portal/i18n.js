@@ -385,12 +385,12 @@
       const url = new URL(window.location.href);
       url.searchParams.set('lang', lang);
       window.history.replaceState({}, '', url.toString());
-    } catch (e) {}
+    } catch (e) { }
     applyTranslations(lang);
     updateLangSwitchUI(lang);
     try {
       window.dispatchEvent(new CustomEvent('trikno-lang-change', { detail: { lang } }));
-    } catch (e) {}
+    } catch (e) { }
   }
 
   function t(key, lang) {

@@ -432,9 +432,9 @@
     $container.empty();
 
     // Separate into:
-    // Left: Giessmaschinen (and Gesamtanlagen)
+    // Left: Giessmaschinen
     var giessmaschinen = products.filter(function(p) {
-      return p.category === 'Giessmaschinen' || p.category === 'Gesamtanlagen';
+      return p.category === 'Giessmaschinen';
     });
 
     // Right: Peripheriegeräte (in exact sequence of Screenshot 3)
