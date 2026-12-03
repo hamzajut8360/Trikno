@@ -663,11 +663,18 @@
     $('#machine-subtext').text(variantsText);
 
     // Datasheet PDF (dynamic by language: German -> German datasheet; English/Spanish/French -> English datasheet)
-    var rawPdf = modeData.pdf || product.pdf || 'assets/pdf/Trikno_Imagebrochure_2026-08_EN_V5.pdf';
-    var pdfHref = resolveProductPdf(rawPdf);
-    var datasheetLabel = (currentLang === 'de') ? 'Technisches Datenblatt' : (currentLang === 'es' ? 'Ficha técnica' : (currentLang === 'fr' ? 'Fiche technique' : 'Technical Datasheet'));
-    $('#btn-machine-datasheet').attr('href', pdfHref).show();
-    $('#btn-machine-datasheet-text').text(datasheetLabel);
+    var $dsBtn = $('#btn-machine-datasheet');
+    if (product.pdfPending) {
+      var soonLabel = (currentLang === 'de') ? 'Technisches Datenblatt: Folgt in Kürze' : (currentLang === 'es' ? 'Ficha técnica: Disponible próximamente' : (currentLang === 'fr' ? 'Fiche technique : Bientôt disponible' : 'Technical Datasheet: Will provide soon'));
+      $dsBtn.attr('href', '#').removeAttr('target').css({ opacity: '0.68', cursor: 'default', pointerEvents: 'none' }).show();
+      $('#btn-machine-datasheet-text').text(soonLabel);
+    } else {
+      var rawPdf = modeData.pdf || product.pdf || 'assets/pdf/Trikno_Imagebrochure_2026-08_EN_V5.pdf';
+      var pdfHref = resolveProductPdf(rawPdf);
+      var datasheetLabel = (currentLang === 'de') ? 'Technisches Datenblatt' : (currentLang === 'es' ? 'Ficha técnica' : (currentLang === 'fr' ? 'Fiche technique' : 'Technical Datasheet'));
+      $dsBtn.attr('href', pdfHref).attr('target', '_blank').css({ opacity: '', cursor: '', pointerEvents: '' }).show();
+      $('#btn-machine-datasheet-text').text(datasheetLabel);
+    }
 
     // Machine Video Button
     var videoSrc = modeData.video || product.video;
@@ -687,7 +694,7 @@
         .data('video-title', videoTitle)
         .data('youtube-videos', null)
         .data('youtube-playlist', null)
-        .show();
+        .hide();
     }
 
     // --- TAB 03: Characteristics / Eigenschaften ---

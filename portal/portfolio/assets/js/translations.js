@@ -1500,12 +1500,12 @@ window.TRIKNO_PRODUCTS_EN = {
     ]
   },
   "eta": {
-    "name": "Eta",
-    "kicker": "Industrial Ultra-Speed Depositing",
-    "lead": "The high-capacity powerhouse for demanding automated production environments.",
-    "description": "Engineered for 24/7 heavy industrial lines, delivering maximum output with surgical accuracy and minimal changeover times.",
+    "name": "ETA",
+    "kicker": "Designed for third-party lines",
+    "lead": "Small and ultra-compact – as an ideal replacement for old depositing machines in the tightest spaces.",
+    "description": "The ETA was specifically developed to be integrated into existing third-party lines and transport chains without having to rebuild the entire line.",
     "variantsTitle": "Design Variants",
-    "variantsText": "Multi-head tandem configurations for complex triple-shot products and high-volume industrial tablet production.",
+    "variantsText": "Universally adaptable frame suspensions and flexible control interfaces for perfect harmonization with existing drives.",
     "subModes": [
       {
         "key": "standard",
@@ -1945,9 +1945,8 @@ window.TRIKNO_PRODUCTS_EN = {
       }
     ],
     "options": [
-      "Automatic viscosity compensation",
-      "Inline vision inspection integration",
-      "Heated return flow system"
+      "Special adapter plates for third-party conveyors",
+      "Mobile frame for quick insertion and removal of the dosing unit"
     ],
     "applications": [
       {
@@ -2001,9 +2000,9 @@ window.TRIKNO_PRODUCTS_EN = {
     "name": "Vibration Table",
     "kicker": "Quiet & Highly Effective",
     "lead": "Highly efficient vibrating table with specially developed low-noise oscillating plate.",
-    "description": "The TRIKNO vibrating table de-aerates deposited chocolate reliably, ensuring mirror-smooth surfaces without air bubbles.",
+    "description": "The TRIKNO vibrating table reliably deaerates the deposited chocolate and ensures mirror-smooth surfaces without disturbing air bubbles.",
     "variantsTitle": "Design Variants",
-    "variantsText": "Horizontal, vertical, and multidirectional frequency tuning suited to the specific viscosity of the chocolate mass.",
+    "variantsText": "Horizontal, vertical, and multi-directional frequency tuning matched to the respective viscosity of the chocolate mass.",
     "diagramTitleUSP": "TVT Vibration Table USP's",
     "diagramTitleVariants": "TVT Vibration Table Variants",
     "usps": [
@@ -2121,15 +2120,11 @@ window.TRIKNO_PRODUCTS_EN = {
     ],
     "specs": [
       {
-        "label": "Operating Frequency",
-        "value": "10 to 60 Hz adjustable"
+        "label": "Frequency range",
+        "value": "20 to 100 Hz stepless"
       },
       {
-        "label": "Noise Level",
-        "value": "< 65 dB(A)"
-      },
-      {
-        "label": "Construction",
+        "label": "Material",
         "value": "Stainless steel 1.4301 / AISI 304"
       }
     ],
@@ -2144,9 +2139,8 @@ window.TRIKNO_PRODUCTS_EN = {
       }
     ],
     "options": [
-      "Pneumatic mold clamping",
-      "Variable frequency drive with digital display",
-      "Integrated heating elements for mold bases"
+      "Magnetic mold fixation",
+      "Zone vibration for multi-phase dosing"
     ],
     "applications": [
       {
@@ -2404,9 +2398,8 @@ window.TRIKNO_PRODUCTS_EN = {
       }
     ],
     "options": [
-      "Chiller unit with closed loop glycol cooling",
-      "De-icing air curtain to prevent condensation",
-      "Quick-lock stamp mounting mechanism"
+      "Automatic tool quick-change system",
+      "Closed cooling loop with energy recovery"
     ],
     "applications": [
       {
@@ -2446,11 +2439,11 @@ window.TRIKNO_PRODUCTS_EN = {
   },
   "spinner": {
     "name": "Spinning machine",
-    "kicker": "Biaxial Hollow Figure Spinning",
-    "lead": "Biaxial rotation machine for uniform wall thickness in hollow chocolate figures.",
-    "description": "Gentle 3D biaxial rotation distributes liquid chocolate evenly across complex 3D hollow molds (Easter bunnies, Santas, spheres).",
+    "kicker": "Compact Spinner",
+    "lead": "Compact spinner for homogeneous chocolate distribution of up to 24 hollow molds.",
+    "description": "The Spinner rotates filled hollow molds in multiple rotation axes so that the chocolate is distributed completely evenly on the inner mold wall.",
     "variantsTitle": "Design Variants",
-    "variantsText": "Available from compact 2-arm artisan models to multi-arm automated carousels with magnetic mold holders.",
+    "variantsText": "Available as double or multiple spinner with electromagnetic quick-release mold clamps.",
     "diagramTitleUSP": "TSM Spinning Machine USP's",
     "diagramTitleVariants": "TSM Spinning Machine Variants",
     "usps": [
@@ -2541,39 +2534,30 @@ window.TRIKNO_PRODUCTS_EN = {
       ]
     },
     "characteristics": [
-      "Independent speed regulation on both rotation axes",
-      "Strong magnetic or mechanical mold clamping",
-      "Smooth gentle acceleration curves",
-      "Sturdy vibration-damped construction"
+      "Biaxially rotating planetary motion for uniform wall thicknesses",
+      "Adjustable speed for each rotation axis",
+      "Compact design with safety interlock",
+      "Vibration-free operation thanks to balanced magnetic carriers"
     ],
     "specs": [
       {
-        "label": "Number of Arms",
-        "value": "2 to 8 arms"
+        "label": "Capacity",
+        "value": "Up to 24 molds simultaneously"
       },
       {
-        "label": "Speed Range",
-        "value": "2 to 25 RPM biaxial"
-      },
-      {
-        "label": "Max Mold Weight",
-        "value": "Up to 15 kg per arm"
+        "label": "Rotation",
+        "value": "2-axis planetary adjustable"
       }
     ],
     "variantsDetail": [
       {
-        "name": "Spin Artisan",
-        "desc": "2-arm benchtop spinner for seasonal artisan production."
-      },
-      {
-        "name": "Spin Industrial Carousel",
-        "desc": "Multi-station automatic spinner with integrated cooling tunnel."
+        "name": "Spinner Duo",
+        "desc": "Compact double-arm spinner for confectioneries."
       }
     ],
     "options": [
-      "Variable airflow cooling blowers",
-      "Quick-release magnetic mold frames",
-      "Programmable spinning motion cycles"
+      "Cooling air blower to accelerate solidification during rotation",
+      "Special clamps for special sizes of Easter bunnies and Santas"
     ],
     "applications": [
       {
@@ -2612,11 +2596,11 @@ window.TRIKNO_PRODUCTS_EN = {
   },
   "spirale": {
     "name": "Spiral",
-    "kicker": "Space-Saving Spiral Cooling",
-    "lead": "Vertical spiral cooling tower for maximum retention time in minimal floor space.",
-    "description": "Provides gentle, controlled cooling of chocolate molds using upward vertical spiral travel, saving up to 80% floor footprint.",
+    "kicker": "The Ideal Transport System",
+    "lead": "Conditioning spiral for molds of the most diverse sizes in minimal space.",
+    "description": "The cooling air and conditioning spiral makes optimal use of room height and cools chocolate products gently and evenly.",
     "variantsTitle": "Design Variants",
-    "variantsText": "Configurable belt widths, tier heights, and active cooling zones from +5°C to +18°C.",
+    "variantsText": "Available as a single-tower or double-tower cooling system with variable belt length from 30 to 150 meters.",
     "diagramTitleUSP": "TCS Conditioning Spiral USP's",
     "diagramTitleVariants": "TCS Conditioning Spiral Variants",
     "usps": [
@@ -2762,39 +2746,30 @@ window.TRIKNO_PRODUCTS_EN = {
       }
     },
     "characteristics": [
-      "Saves up to 80% floor area compared to straight cooling tunnels",
-      "Laminar airflow prevents chocolate blooming and thermal shock",
-      "Hygienic stainless steel open design for easy inspection",
-      "Direct drive low-friction belt system"
+      "Maximum buffer time on minimal footprint",
+      "Controlled laminar cold air guidance",
+      "No tilting or tipping over of tall hollow figures",
+      "Low-maintenance Swiss drive technology"
     ],
     "specs": [
       {
-        "label": "Cooling Temperature",
-        "value": "+5°C to +18°C controlled"
+        "label": "Belt length",
+        "value": "30 to 150 m"
       },
       {
-        "label": "Belt Width",
-        "value": "300 to 1000 mm"
-      },
-      {
-        "label": "Residence Time",
-        "value": "10 to 60 minutes"
+        "label": "Cooling temperature",
+        "value": "+8°C to +18°C adjustable"
       }
     ],
     "variantsDetail": [
       {
-        "name": "Spiral Compact",
-        "desc": "Single-tower spiral for medium confectioneries."
-      },
-      {
-        "name": "Spiral Double Tower",
-        "desc": "Ascending and descending twin-tower system for maximum capacity."
+        "name": "Spirale Up/Down",
+        "desc": "Upward and downward conveying with integrated cooling."
       }
     ],
     "options": [
-      "Dehumidification unit against sugar bloom",
-      "Insulated stainless steel enclosure panels",
-      "Automatic belt washing and drying station"
+      "Integrated dehumidification station",
+      "Automatic belt washing system"
     ],
     "applications": [
       {
@@ -2844,11 +2819,11 @@ window.TRIKNO_PRODUCTS_EN = {
   },
   "handlingsystem": {
     "name": "Handling system",
-    "kicker": "Automated Mold Transfer & Demolding",
-    "lead": "Turnkey mold handling, robotic demolding, and blister tray loading.",
-    "description": "High-precision transfer systems for gentle mold destacking, turning, demolding, and feeding to packaging machines.",
+    "kicker": "Gearless Linear Servo Robot System",
+    "lead": "Gearless linear servo robot system with a precision better than 0.1 mm.",
+    "description": "The Hi-Flex Handling System handles fully automatic inserting, transferring, turning, and demolding of pralines and tablets with maximum dynamics.",
     "variantsTitle": "Design Variants",
-    "variantsText": "Pick-and-place gantry robots or delta robot cells with soft vacuum suction grippers.",
+    "variantsText": "2-axis to 4-axis high-speed linear gantries with vacuum grippers or mechanical gripper arms.",
     "diagramTitleUSP": "THS Handling System USP's",
     "diagramTitleVariants": "THS Handling System Variants",
     "usps": [
@@ -2961,39 +2936,30 @@ window.TRIKNO_PRODUCTS_EN = {
       ]
     },
     "characteristics": [
-      "Gentle handling prevents scuffing or breaking glossy chocolates",
-      "High speeds up to 120 products/min per robot cell",
-      "Rapid format changeover with recipe recall",
-      "Cleanroom sanitary grade construction"
+      "Direct-drive linear motors with zero backlash",
+      "Precision < 0.1 mm for the most delicate chocolate products",
+      "Extremely high acceleration values for reduced cycle times",
+      "Recipe-controlled gripper changeover in minutes"
     ],
     "specs": [
       {
-        "label": "Cycle Speed",
-        "value": "Up to 120 cycles/min"
+        "label": "Repeatability",
+        "value": "< 0.05 mm"
       },
       {
-        "label": "Gripper Type",
-        "value": "Soft silicone vacuum cups"
-      },
-      {
-        "label": "Control",
-        "value": "Integrated PLC & Vision guidance"
+        "label": "Speed",
+        "value": "Up to 4 m/s"
       }
     ],
     "variantsDetail": [
       {
-        "name": "Demolder Unit",
-        "desc": "Pneumatic/servo mold inversion and twist demolding."
-      },
-      {
-        "name": "Robotic Pick & Pack",
-        "desc": "Delta robot cell for placing pralines directly into blister trays."
+        "name": "Hi-Flex Portal",
+        "desc": "Overhead mounting for space-saving feeding of cooling lines."
       }
     ],
     "options": [
-      "Vision camera alignment for random orientation",
-      "Quick-change gripper heads",
-      "Reject gate for out-of-spec products"
+      "Special vacuum suction bars made of food-grade silicone",
+      "Integrated camera system for position detection"
     ],
     "applications": [
       {
@@ -3032,11 +2998,11 @@ window.TRIKNO_PRODUCTS_EN = {
   },
   "vision-control": {
     "name": "Vision control",
-    "kicker": "AI-Powered Optical Quality Inspection",
-    "lead": "High-resolution 3D optical inspection for 100% surface, contour, and color quality verification.",
-    "description": "Inline multi-camera vision inspection detects minor defects, flashes, air bubbles, or shape distortions in real time.",
+    "kicker": "Optical Quality Testing & Inspection",
+    "lead": "Vision Control with automatic empty mold inspection and stacker/destacker.",
+    "description": "The optical inspection system guarantees that only clean, undamaged molds enter the depositing cycle and no defective products leave the line.",
     "variantsTitle": "Design Variants",
-    "variantsText": "Top-down 2D camera modules, multi-angle 3D laser profilers, and thermal imaging cameras.",
+    "variantsText": "High-resolution 2D and 3D camera systems with AI-assisted defect detection and reject diverter.",
     "diagramTitleUSP": "TVC Vision Control USP's",
     "diagramTitleVariants": "TVC Vision Control Variants",
     "usps": [
@@ -3129,39 +3095,34 @@ window.TRIKNO_PRODUCTS_EN = {
       ]
     },
     "characteristics": [
-      "100% inline quality control at full line speed",
-      "Deep learning defect detection (cracks, bubbles, incorrect weight)",
-      "Automated pneumatic reject gate for defective products",
-      "Detailed statistical quality logging and analytics"
+      "100% seamless quality control at full line speed",
+      "Detects chocolate residues, cracks, contamination, and foreign objects",
+      "Automatic reject diverter for defective molds",
+      "Detailed statistical logging"
     ],
     "specs": [
       {
-        "label": "Camera Resolution",
-        "value": "4K High-Speed CMOS"
+        "label": "Inspection rate",
+        "value": "Up to 60 molds/min."
       },
       {
-        "label": "Inspection Speed",
-        "value": "Up to 300 pieces/min"
-      },
-      {
-        "label": "Detection Accuracy",
-        "value": "Down to 0.1 mm defects"
+        "label": "Camera resolution",
+        "value": "5 Megapixel industrial sensor"
       }
     ],
     "variantsDetail": [
       {
-        "name": "Vision 2D Surface",
-        "desc": "Checks surface gloss, logo stamping, and dimensions."
+        "name": "Vision Control Mold",
+        "desc": "Inspection for mold contamination before depositing."
       },
       {
-        "name": "Vision 3D Profiler",
-        "desc": "Measures volume, height profile, and bottom flatness."
+        "name": "Vision Control Product",
+        "desc": "Inspection for fill level and surface finish."
       }
     ],
     "options": [
-      "Color verification spectrophotometer",
-      "Cloud quality dashboard reporting",
-      "Stainless steel IP69K washdown enclosure"
+      "Color camera for decoration matching",
+      "Cloud reporting for shift reports"
     ],
     "applications": [
       {
@@ -3193,8 +3154,8 @@ window.TRIKNO_PRODUCTS_EN = {
   "elevator": {
     "name": "Elevator",
     "fullName": "TCM Elevator",
-    "kicker": "Space-Saving Vertical Storage",
-    "lead": "High-capacity vertical mold buffer for continuous automation lines.",
+    "kicker": "With and without cooling",
+    "lead": "Mainly used as a buffer or lift for overhead mold return transport.",
     "applications": [
       {
         "title": "Paternoster Mould Buffer",
@@ -3224,15 +3185,45 @@ window.TRIKNO_PRODUCTS_EN = {
     ],
     "cutoutImage": "assets/img/Produkte/Elevator.jpg",
     "pdf": "/assets/pdf/Trikno_company_presentation_english_1-26.pdf",
-    "description": "The vertical paternoster overcomes height differences effortlessly and serves as an active buffer or vertical cooling tower in the production line.",
+    "description": "The vertical paternoster effortlessly overcomes height differences and enables space-saving mold return transport under the ceiling.",
     "variantsTitle": "Design Variants",
-    "variantsText": "Available as a pure lifting elevator or as an insulated, actively cooled tower."
+    "variantsText": "Available as a pure lifting elevator or as an insulated cooling tower with integrated refrigeration technology.",
+    "characteristics": [
+      "Extremely space-saving vertical transport",
+      "Gentle cradle suspension of the molds without tilting",
+      "Integrable cooling units for intermediate cooling",
+      "Precise indexing synchronized with the depositing line"
+    ],
+    "specs": [
+      {
+        "label": "Lifting height",
+        "value": "Up to 6 meters"
+      },
+      {
+        "label": "Load capacity",
+        "value": "Up to 25 kg per carrier"
+      }
+    ],
+    "variantsDetail": [
+      {
+        "name": "Elevator Transport",
+        "desc": "Height bridging to the mold buffer."
+      },
+      {
+        "name": "Elevator Cooling",
+        "desc": "Cooled paternoster for cooling during ascent."
+      }
+    ],
+    "options": [
+      "Insulated housing with viewing windows",
+      "Safety light curtains at infeed and outfeed"
+    ]
   },
   "roboter": {
     "name": "Robotics",
     "fullName": "TRIKNO Robotics",
-    "kicker": "Automated Packaging & Handling",
-    "lead": "High-speed pick and place robotics for blister, tray and carton packaging.",
+    "kicker": "Versatile in use",
+    "lead": "Industrial robots for highly flexible packaging and handling tasks.",
     "applications": [
       {
         "title": "Cooling & Heating Cells",
@@ -3269,38 +3260,42 @@ window.TRIKNO_PRODUCTS_EN = {
     ],
     "cutoutImage": "assets/img/Produkte/Roboter.jpg",
     "pdf": "/assets/pdf/THS-Handling System_Technical DataSheet_EN.pdf",
-    "description": "TRIKNO robotic cells automate loading, mould changing, blister packaging, and palletizing with maximum precision.",
+    "description": "TRIKNO robot cells automate inserting, palletizing, and packaging with maximum precision and gentle gripping behavior for delicate chocolate products.",
     "variantsTitle": "Design Variants",
-    "variantsText": "4-axis SCARA and 6-axis articulated-arm robots with custom-engineered gripper technology."
-  },
-  "gesamtanlagen": {
-    "name": "Turnkey Plants",
-    "fullName": "TRIKNO Turnkey Plants",
-    "kicker": "Industrial Chocolate Lines",
-    "lead": "Complete end-to-end industrial production lines from mass dosing to packaging.",
-    "applications": [
+    "variantsText": "4-axis Scara and 6-axis articulated-arm robots with tailor-made gripper heads and cleanroom protection class.",
+    "characteristics": [
+      "Maximum flexibility for changing products and packing patterns",
+      "Food-grade grippers and lubricant-free joints",
+      "Simple programming via teach pendant",
+      "Seamless integration with flow-wrap and cartoning machines"
+    ],
+    "specs": [
       {
-        "title": "Turnkey Praline & Tablet Lines",
-        "image": "assets/img/Applikationen/Gesamtsortiment.jpg",
-        "items": [
-          "Fully integrated lines from mold warming to packaging",
-          "Perfect orchestration of all Trikno modules"
-        ]
+        "label": "Reach",
+        "value": "800 to 1600 mm"
       },
       {
-        "title": "Customized Engineering",
-        "image": "assets/img/Applikationen/ds/ds-decorations.jpg",
-        "items": [
-          "Swiss turnkey plants for 24/7 continuous output"
-        ]
+        "label": "Cycle rate",
+        "value": "Up to 90 picks/min."
       }
     ],
-    "description": "TRIKNO plans, engineers, and realizes complete, turnkey chocolate and confectionery lines for leading manufacturers worldwide.",
-    "variantsTitle": "Modular Line Concept",
-    "variantsText": "Seamless integration of depositing machines, ColdPress stations, cooling towers, vibration lines, and robotics to Industry 4.0 standards."
+    "variantsDetail": [
+      {
+        "name": "Pick & Place Robot",
+        "desc": "Fast insertion of pralines into trays and blisters."
+      },
+      {
+        "name": "Palletizing Robot",
+        "desc": "Automatic stacking of finished cartons onto Euro pallets."
+      }
+    ],
+    "options": [
+      "3D camera-based conveyor tracking system",
+      "Vacuum, needle, or clamp grippers depending on biscuit or chocolate type"
+    ]
   },
   "alpha-nuss": {
-    "name": "Alpha Nut",
+    "name": "Alpha Nuss",
     "kicker": "Ideal for inclusions",
     "lead": "Engineered for masses with large inclusions up to 40% share — available as a dedicated nut or hybrid machine.",
     "description": "The TCM Alpha Nut combines highest dosing precision with up to Ø70 mm pistons for chunky masses, whole nuts, and demanding hybrid applications up to 650 mm mold width.",
@@ -3525,7 +3520,7 @@ window.TRIKNO_PRODUCTS_EN = {
     }
   },
   "eta-nuss": {
-    "name": "Eta Nut",
+    "name": "ETA Nuss",
     "kicker": "Designed for third-party lines (>650 mm)",
     "lead": "Compact retrofit and high-output machine for inclusions up to 40% share and mold widths up to 1200 mm.",
     "description": "The TCM Eta Nut is built for seamless integration into existing third-party lines or wide molds >650 mm — with or without safety enclosure.",
@@ -3562,9 +3557,8 @@ window.TRIKNO_PRODUCTS_EN = {
       }
     ],
     "options": [
-      "Automatic viscosity compensation",
-      "Inline vision inspection integration",
-      "Heated return flow system"
+      "Special adapter plates for third-party conveyors",
+      "Mobile frame for quick insertion and removal of the dosing unit"
     ],
     "applications": [
       {
@@ -3759,5 +3753,36 @@ window.TRIKNO_PRODUCTS_EN = {
         }
       ]
     }
+  },
+  "stick-feeder": {
+    "name": "Stick feeder",
+    "kicker": "for chocolate lollies",
+    "lead": "For an efficient, labour free inserting of lollie sticks into the moulds without stoppages",
+    "description": "For an efficient, labour free inserting of lollie sticks into the moulds without stoppages",
+    "variantsTitle": "Variants",
+    "variantsText": "Will provide soon",
+    "characteristics": [
+      "Will provide soon"
+    ],
+    "specs": [],
+    "variantsDetail": [
+      {
+        "name": "Will provide soon",
+        "desc": "Details will be provided soon."
+      }
+    ],
+    "options": [
+      "Will provide soon"
+    ],
+    "applications": [
+      {
+        "title": "Decorations",
+        "image": "assets/img/Applikationen/ds/ds-decorations.jpg",
+        "items": [
+          "Chocolate lollies",
+          "Automated inserting of lollie sticks"
+        ]
+      }
+    ]
   }
 };

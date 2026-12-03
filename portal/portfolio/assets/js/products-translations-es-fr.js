@@ -1,7 +1,6 @@
-// Complete Spanish & French product translations for TRIKNO Portfolio
 window.TRIKNO_PRODUCTS_ES = {
   "omega-compact": {
-    "name": "Omega compacto",
+    "name": "Omega Compact",
     "fullName": "TCM Omega compacto",
     "kicker": "Compacto, portátil, móvil",
     "lead": "La herramienta perfecta para el pastelero: ideal para operaciones artesanales con moldes de hasta 405 mm.",
@@ -425,7 +424,7 @@ window.TRIKNO_PRODUCTS_ES = {
     ]
   },
   "alpha-compact": {
-    "name": "Alfa compacto",
+    "name": "Alpha compact",
     "kicker": "Ahorro de espacio y alto rendimiento",
     "lead": "Depositador compacto de alta velocidad: óptimo para especialidades llenas de un solo disparo y espacios de producción reducidos.",
     "description": "El Alpha compact combina tecnología suiza de alto rendimiento con un tamaño compacto, diseñado para productores artesanales exigentes y fábricas de tamaño mediano.",
@@ -642,7 +641,7 @@ window.TRIKNO_PRODUCTS_ES = {
     ]
   },
   "alpha": {
-    "name": "Alfa",
+    "name": "Alpha",
     "kicker": "Depósito flexible de alta gama",
     "lead": "El referente de la industria para los más altos estándares en producción industrial y grandes confiterías.",
     "description": "Alpha es la máquina depositadora insignia. Con una flexibilidad inigualable, domina la decoración compleja y los patrones de depósito de precisión.",
@@ -1119,11 +1118,11 @@ window.TRIKNO_PRODUCTS_ES = {
   },
   "eta": {
     "name": "ETA",
-    "kicker": "Depósito industrial ultrarrápido",
-    "lead": "La potencia de alta capacidad para entornos de producción automatizados exigentes.",
-    "description": "Diseñado para líneas industriales pesadas que funcionan las 24 horas del día, los 7 días de la semana, y ofrece el máximo rendimiento con precisión quirúrgica y tiempos de cambio mínimos.",
+    "kicker": "Diseñado para líneas de terceros",
+    "lead": "Pequeña y ultracompacta: el reemplazo ideal para antiguas máquinas depositadoras en los espacios más reducidos.",
+    "description": "La ETA ha sido desarrollada especialmente para integrarse en líneas y cadenas de transporte existentes de terceros sin necesidad de reconstruir toda la línea.",
     "variantsTitle": "Variantes de diseño",
-    "variantsText": "Configuraciones en tándem de cabezales múltiples para productos complejos de triple disparo y producción de tabletas industriales de gran volumen.",
+    "variantsText": "Suspensiones de bastidor universalmente adaptables e interfaces de control flexibles para una perfecta armonización con los accionamientos existentes.",
     "subModes": [
       {
         "key": "standard",
@@ -1563,9 +1562,8 @@ window.TRIKNO_PRODUCTS_ES = {
       }
     ],
     "options": [
-      "Compensación automática de viscosidad",
-      "Integración de inspección por visión en línea",
-      "Sistema de flujo de retorno calentado"
+      "Placas adaptadoras especiales para transportadores de terceros",
+      "Bastidor móvil para una rápida inserción y extracción de la unidad dosificadora"
     ],
     "applications": [
       {
@@ -1618,10 +1616,10 @@ window.TRIKNO_PRODUCTS_ES = {
   "vibrationstisch": {
     "name": "Vibratorio",
     "kicker": "Silencioso y altamente efectivo",
-    "lead": "Mesa vibratoria de alta eficiencia con placa oscilante silenciosa especialmente desarrollada.",
-    "description": "La mesa vibratoria TRIKNO desairea de forma fiable el chocolate depositado y garantiza superficies perfectamente lisas y sin burbujas de aire.",
+    "lead": "Mesa vibratoria altamente eficiente con placa oscilante de bajo ruido especialmente desarrollada.",
+    "description": "La mesa vibratoria TRIKNO desairea de forma fiable el chocolate depositado y garantiza superficies lisas como un espejo sin burbujas de aire molestas.",
     "variantsTitle": "Variantes de diseño",
-    "variantsText": "Sintonización de frecuencia horizontal, vertical y multidireccional adecuada a la viscosidad específica de la masa de chocolate.",
+    "variantsText": "Ajuste de frecuencia horizontal, vertical y multidireccional adaptado a la viscosidad respectiva de la masa de chocolate.",
     "diagramTitleUSP": "Mesa vibratoria TVT USP",
     "diagramTitleVariants": "Variantes de mesa vibratoria TVT",
     "usps": [
@@ -1739,15 +1737,11 @@ window.TRIKNO_PRODUCTS_ES = {
     ],
     "specs": [
       {
-        "label": "Frecuencia de funcionamiento",
-        "value": "10 a 60 Hz ajustable"
+        "label": "Rango de frecuencia",
+        "value": "20 a 100 Hz continuo"
       },
       {
-        "label": "Nivel de ruido",
-        "value": "< 65dB(A)"
-      },
-      {
-        "label": "Construcción",
+        "label": "Material",
         "value": "Acero inoxidable 1.4301 / AISI 304"
       }
     ],
@@ -1762,9 +1756,8 @@ window.TRIKNO_PRODUCTS_ES = {
       }
     ],
     "options": [
-      "Sujeción neumática del molde",
-      "Variador de frecuencia con pantalla digital",
-      "Elementos calefactores integrados para bases de moldes"
+      "Fijación magnética de moldes",
+      "Vibración por zonas para dosificación multifase"
     ],
     "applications": [
       {
@@ -2022,9 +2015,8 @@ window.TRIKNO_PRODUCTS_ES = {
       }
     ],
     "options": [
-      "Unidad enfriadora con enfriamiento de glicol de circuito cerrado",
-      "Cortina de aire deshielo para evitar la condensación.",
-      "Mecanismo de montaje de sello de bloqueo rápido"
+      "Sistema automático de cambio rápido de herramientas",
+      "Circuito cerrado de refrigeración con recuperación de energía"
     ],
     "applications": [
       {
@@ -2064,11 +2056,11 @@ window.TRIKNO_PRODUCTS_ES = {
   },
   "spinner": {
     "name": "Centrifugadora",
-    "kicker": "Figura hueca biaxial giratoria",
-    "lead": "Máquina de rotación biaxial para espesor de pared uniforme en figuras huecas de chocolate.",
-    "description": "La suave rotación biaxial 3D distribuye el chocolate líquido de manera uniforme a través de complejos moldes huecos 3D (conejitos de Pascua, Papá Noel, esferas).",
+    "kicker": "Centrifugadora compacta",
+    "lead": "Centrifugadora compacta para una distribución homogénea del chocolate de hasta 24 moldes huecos.",
+    "description": "La centrifugadora hace girar moldes huecos llenos en varios ejes de rotación para que el chocolate se distribuya de manera absolutamente uniforme en la pared interior del molde.",
     "variantsTitle": "Variantes de diseño",
-    "variantsText": "Disponibles desde modelos artesanales compactos de 2 brazos hasta carruseles automatizados de múltiples brazos con portamoldes magnéticos.",
+    "variantsText": "Disponible como centrifugadora doble o múltiple con sujeción rápida electromagnética de moldes.",
     "diagramTitleUSP": "Máquinas de hilar TSM USP",
     "diagramTitleVariants": "Variantes de la máquina de hilar TSM",
     "usps": [
@@ -2159,39 +2151,30 @@ window.TRIKNO_PRODUCTS_ES = {
       ]
     },
     "characteristics": [
-      "Regulación de velocidad independiente en ambos ejes de rotación.",
-      "Fuerte sujeción magnética o mecánica del molde.",
-      "Curvas de aceleración suaves y suaves",
-      "Construcción robusta con amortiguación de vibraciones"
+      "Movimiento planetario de rotación biaxial para espesores de pared uniformes",
+      "Velocidad ajustable para cada eje de rotación",
+      "Diseño compacto con bloqueo de seguridad",
+      "Funcionamiento sin vibraciones gracias a soportes magnéticos equilibrados"
     ],
     "specs": [
       {
-        "label": "Número de brazos",
-        "value": "2 a 8 brazos"
+        "label": "Capacidad",
+        "value": "Hasta 24 moldes simultáneamente"
       },
       {
-        "label": "Rango de velocidad",
-        "value": "Biaxial de 2 a 25 RPM"
-      },
-      {
-        "label": "Peso máximo del molde",
-        "value": "Hasta 15 kg por brazo"
+        "label": "Rotación",
+        "value": "Planetaria de 2 ejes regulable"
       }
     ],
     "variantsDetail": [
       {
-        "name": "Artesano del giro",
-        "desc": "Hilandero de sobremesa de 2 brazos para producción artesanal de temporada."
-      },
-      {
-        "name": "Carrusel industrial giratorio",
-        "desc": "Centrifugadora automática multiestación con túnel de enfriamiento integrado."
+        "name": "Spinner Duo",
+        "desc": "Centrifugadora compacta de doble brazo para confiterías."
       }
     ],
     "options": [
-      "Sopladores de enfriamiento de flujo de aire variable",
-      "Marcos de molde magnéticos de liberación rápida",
-      "Ciclos de movimiento de giro programables."
+      "Soplador de aire frío para acelerar la solidificación durante la rotación",
+      "Abrazaderas especiales para tamaños especiales de conejos de Pascua y Papá Noel"
     ],
     "applications": [
       {
@@ -2230,11 +2213,11 @@ window.TRIKNO_PRODUCTS_ES = {
   },
   "spirale": {
     "name": "Espiral",
-    "kicker": "Enfriamiento en espiral que ahorra espacio",
-    "lead": "Torre de enfriamiento en espiral vertical para un tiempo de retención máximo en un espacio mínimo.",
-    "description": "Proporciona un enfriamiento suave y controlado de moldes de chocolate mediante un recorrido en espiral vertical ascendente, lo que ahorra hasta un 80 % de espacio en el piso.",
+    "kicker": "El sistema de transporte ideal",
+    "lead": "Espiral de acondicionamiento para moldes de los más diversos tamaños en un espacio mínimo.",
+    "description": "La espiral de aire frío y acondicionamiento aprovecha al máximo la altura de la sala y enfría los productos de chocolate de forma suave y uniforme.",
     "variantsTitle": "Variantes de diseño",
-    "variantsText": "Anchos de banda configurables, alturas de niveles y zonas de enfriamiento activas de +5°C a +18°C.",
+    "variantsText": "Disponible como sistema de enfriamiento de torre simple o doble con longitud de banda variable de 30 a 150 metros.",
     "diagramTitleUSP": "Espiral de acondicionamiento TCS USP",
     "diagramTitleVariants": "Variantes de espiral de acondicionamiento TCS",
     "usps": [
@@ -2380,39 +2363,30 @@ window.TRIKNO_PRODUCTS_ES = {
       }
     },
     "characteristics": [
-      "Ahorra hasta un 80% de superficie en comparación con los túneles de enfriamiento rectos",
-      "El flujo de aire laminar evita la floración del chocolate y el choque térmico",
-      "Diseño abierto higiénico de acero inoxidable para una fácil inspección",
-      "Sistema de correa de baja fricción de transmisión directa"
+      "Máximo tiempo de acumulación en una superficie mínima",
+      "Conducción laminar controlada del aire frío",
+      "Sin inclinación ni vuelco de figuras huecas altas",
+      "Tecnología de accionamiento suiza de bajo mantenimiento"
     ],
     "specs": [
       {
+        "label": "Longitud de banda",
+        "value": "30 a 150 m"
+      },
+      {
         "label": "Temperatura de enfriamiento",
-        "value": "+5°C a +18°C controlado"
-      },
-      {
-        "label": "Ancho del cinturón",
-        "value": "300 a 1000 milímetros"
-      },
-      {
-        "label": "Tiempo de residencia",
-        "value": "10 a 60 minutos"
+        "value": "+8°C a +18°C ajustable"
       }
     ],
     "variantsDetail": [
       {
-        "name": "Compacto en espiral",
-        "desc": "Espiral monotorre para confitería mediana."
-      },
-      {
-        "name": "Torre Doble Espiral",
-        "desc": "Sistema de doble torre ascendente y descendente para máxima capacidad."
+        "name": "Spirale Up/Down",
+        "desc": "Transporte ascendente y descendente con enfriamiento integrado."
       }
     ],
     "options": [
-      "Unidad deshumidificadora contra la floración del azúcar.",
-      "Paneles de cerramiento aislados de acero inoxidable",
-      "Estación automática de lavado y secado de cintas."
+      "Estación de deshumidificación integrada",
+      "Sistema automático de lavado de banda"
     ],
     "applications": [
       {
@@ -2462,11 +2436,11 @@ window.TRIKNO_PRODUCTS_ES = {
   },
   "handlingsystem": {
     "name": "Sistema de manipulación",
-    "kicker": "Transferencia y desmoldeo automatizados de moldes",
-    "lead": "Manipulación de moldes llave en mano, desmolde robótico y carga de bandejas blister.",
-    "description": "Sistemas de transferencia de alta precisión para desapilar, girar, desmoldar y alimentar suavemente los moldes a las máquinas de envasado.",
+    "kicker": "Sistema robótico lineal servo sin engranajes",
+    "lead": "Sistema robótico lineal servo sin engranajes con una precisión superior a 0,1 mm.",
+    "description": "El sistema de manipulación Hi-Flex realiza la inserción, transferencia, volteo y desmoldeo totalmente automáticos de pralinés y tabletas con la máxima dinámica.",
     "variantsTitle": "Variantes de diseño",
-    "variantsText": "Robots tipo pórtico Pick and Place o células robóticas delta con pinzas de succión de vacío blandas.",
+    "variantsText": "Pórticos lineales de alta velocidad de 2 a 4 ejes con pinzas de vacío o brazos mecánicos.",
     "diagramTitleUSP": "Sistema de manipulación THS USP",
     "diagramTitleVariants": "Variantes del sistema de manipulación THS",
     "usps": [
@@ -2579,39 +2553,30 @@ window.TRIKNO_PRODUCTS_ES = {
       ]
     },
     "characteristics": [
-      "El manejo suave evita rayar o romper los chocolates brillantes.",
-      "Altas velocidades de hasta 120 productos/min por celda robótica",
-      "Cambio rápido de formato con recuperación de recetas",
-      "Construcción de grado sanitario para salas blancas"
+      "Motores lineales de accionamiento directo sin juego mecánico",
+      "Precisión < 0,1 mm para los productos de chocolate más delicados",
+      "Aceleraciones extremadamente altas para tiempos de ciclo reducidos",
+      "Cambio de pinzas controlado por receta en minutos"
     ],
     "specs": [
       {
-        "label": "Velocidad del ciclo",
-        "value": "Hasta 120 ciclos/min"
+        "label": "Repetibilidad",
+        "value": "< 0,05 mm"
       },
       {
-        "label": "Tipo de pinza",
-        "value": "Ventosas de vacío de silicona suave"
-      },
-      {
-        "label": "controlar",
-        "value": "PLC integrado y guía de visión"
+        "label": "Velocidad",
+        "value": "Hasta 4 m/s"
       }
     ],
     "variantsDetail": [
       {
-        "name": "Unidad desmoldeadora",
-        "desc": "Inversión de molde neumático/servo y desmolde por torsión."
-      },
-      {
-        "name": "Recogida y embalaje robóticos",
-        "desc": "Célula robotizada Delta para la colocación de bombones directamente en bandejas blister."
+        "name": "Hi-Flex Portal",
+        "desc": "Montaje elevado para alimentación compacta de líneas de enfriamiento."
       }
     ],
     "options": [
-      "Alineación de la cámara de visión para orientación aleatoria",
-      "Cabezales de agarre de cambio rápido",
-      "Puerta de rechazo para productos fuera de especificaciones"
+      "Barras de succión por vacío especiales de silicona alimentaria",
+      "Sistema de cámara integrado para detección de posición"
     ],
     "applications": [
       {
@@ -2650,11 +2615,11 @@ window.TRIKNO_PRODUCTS_ES = {
   },
   "vision-control": {
     "name": "Control de visión",
-    "kicker": "Inspección de calidad óptica impulsada por IA",
-    "lead": "Inspección óptica 3D de alta resolución para una verificación 100% de la calidad de la superficie, el contorno y el color.",
-    "description": "La inspección visual multicámara en línea detecta defectos menores, destellos, burbujas de aire o distorsiones de forma en tiempo real.",
+    "kicker": "Inspección y control óptico de calidad",
+    "lead": "Vision Control con inspección automática de moldes vacíos y apilador/desapilador.",
+    "description": "El sistema de inspección óptica garantiza que solo entren moldes limpios y sin daños en el ciclo de dosificación y que ningún producto defectuoso salga de la línea.",
     "variantsTitle": "Variantes de diseño",
-    "variantsText": "Módulos de cámara 2D de arriba hacia abajo, perfiladores láser 3D multiángulo y cámaras termográficas.",
+    "variantsText": "Sistemas de cámaras 2D y 3D de alta resolución con detección de defectos asistida por IA y desviador de rechazo.",
     "diagramTitleUSP": "USP de control de visión TVC",
     "diagramTitleVariants": "Variantes de control de visión TVC",
     "usps": [
@@ -2747,39 +2712,34 @@ window.TRIKNO_PRODUCTS_ES = {
       ]
     },
     "characteristics": [
-      "Control de calidad 100 % en línea a máxima velocidad de línea",
-      "Detección de defectos mediante aprendizaje profundo (grietas, burbujas, peso incorrecto)",
-      "Puerta de rechazo neumática automatizada para productos defectuosos",
-      "Registro y análisis estadísticos detallados de calidad"
+      "Control de calidad 100 % continuo a máxima velocidad de línea",
+      "Detecta restos de chocolate, grietas, suciedad y cuerpos extraños",
+      "Desviador automático de rechazo para moldes defectuosos",
+      "Registro estadístico detallado"
     ],
     "specs": [
       {
-        "label": "Resolución de la cámara",
-        "value": "CMOS de alta velocidad 4K"
+        "label": "Tasa de inspección",
+        "value": "Hasta 60 moldes/min."
       },
       {
-        "label": "Velocidad de inspección",
-        "value": "Hasta 300 piezas/min"
-      },
-      {
-        "label": "Precisión de detección",
-        "value": "Defectos de hasta 0,1 mm"
+        "label": "Resolución de cámara",
+        "value": "Sensor industrial de 5 megapíxeles"
       }
     ],
     "variantsDetail": [
       {
-        "name": "Visión 2D Superficie",
-        "desc": "Comprueba el brillo de la superficie, el estampado del logotipo y las dimensiones."
+        "name": "Vision Control Mold",
+        "desc": "Inspección de suciedad en moldes antes del depósito."
       },
       {
-        "name": "Perfilador de visión 3D",
-        "desc": "Mide volumen, perfil de altura y planitud del fondo."
+        "name": "Vision Control Product",
+        "desc": "Inspección de nivel de llenado y acabado superficial."
       }
     ],
     "options": [
-      "Espectrofotómetro de verificación de color",
-      "Informes del panel de calidad de la nube",
-      "Gabinete lavable de acero inoxidable IP69K"
+      "Cámara a color para verificación de decoraciones",
+      "Informes en la nube para reportes de turno"
     ],
     "applications": [
       {
@@ -2811,8 +2771,8 @@ window.TRIKNO_PRODUCTS_ES = {
   "elevator": {
     "name": "Elevador",
     "fullName": "Ascensor TCM",
-    "kicker": "Almacenamiento vertical que ahorra espacio",
-    "lead": "Buffer de molde vertical de alta capacidad para líneas de automatización continua.",
+    "kicker": "Con y sin refrigeración",
+    "lead": "Utilizado principalmente como acumulador o elevador para el retorno aéreo de moldes.",
     "applications": [
       {
         "title": "Tampón de molde Paternoster",
@@ -2842,15 +2802,45 @@ window.TRIKNO_PRODUCTS_ES = {
     ],
     "cutoutImage": "assets/img/Produkte/Elevator.jpg",
     "pdf": "/assets/pdf/Trikno_company_presentation_spanish_01-26.pdf",
-    "description": "El paternóster vertical supera las diferencias de altura sin esfuerzo y sirve como búfer activo o torre de enfriamiento vertical en la línea de producción.",
+    "description": "El paternóster vertical supera sin esfuerzo las diferencias de altura y permite un retorno de moldes que ahorra espacio bajo el techo.",
     "variantsTitle": "Variantes de diseño",
-    "variantsText": "Disponible como elevador de elevación puro o como torre aislada con refrigeración activa."
+    "variantsText": "Disponible como elevador puro o como torre de enfriamiento aislada con tecnología frigorífica integrada.",
+    "characteristics": [
+      "Transporte vertical que ahorra muchísimo espacio",
+      "Suspensión suave en cuna de los moldes sin inclinación",
+      "Unidades de enfriamiento integrables para enfriamiento intermedio",
+      "Cadencia precisa sincronizada con la línea de depósito"
+    ],
+    "specs": [
+      {
+        "label": "Altura de elevación",
+        "value": "Hasta 6 metros"
+      },
+      {
+        "label": "Capacidad de carga",
+        "value": "Hasta 25 kg por soporte"
+      }
+    ],
+    "variantsDetail": [
+      {
+        "name": "Elevator Transport",
+        "desc": "Superación de altura hacia el almacén de moldes."
+      },
+      {
+        "name": "Elevator Cooling",
+        "desc": "Paternóster refrigerado para enfriar durante el ascenso."
+      }
+    ],
+    "options": [
+      "Carcasa aislada con ventanas de inspección",
+      "Cortinas ópticas de seguridad en entrada y salida"
+    ]
   },
   "roboter": {
     "name": "Robótica",
     "fullName": "Robótica TRIKNO",
-    "kicker": "Embalaje y manipulación automatizados",
-    "lead": "Robótica de recogida y colocación de alta velocidad para embalaje en blister, bandeja y cartón.",
+    "kicker": "Versátil en su aplicación",
+    "lead": "Robots industriales para tareas de embalaje y manipulación altamente flexibles.",
     "applications": [
       {
         "title": "Celdas de refrigeración y calefacción",
@@ -2887,38 +2877,42 @@ window.TRIKNO_PRODUCTS_ES = {
     ],
     "cutoutImage": "assets/img/Produkte/Roboter.jpg",
     "pdf": "/assets/pdf/THS-Handling System_Technical DataSheet_EN.pdf",
-    "description": "Las células robóticas TRIKNO automatizan la carga, el cambio de moldes, el envasado en blíster y el paletizado con la máxima precisión.",
+    "description": "Las celdas robóticas TRIKNO automatizan la inserción, paletización y embalaje con la máxima precisión y un agarre suave para productos de chocolate delicados.",
     "variantsTitle": "Variantes de diseño",
-    "variantsText": "Robots SCARA de 4 ejes y de brazo articulado de 6 ejes con tecnología de pinzas diseñada a medida."
-  },
-  "gesamtanlagen": {
-    "name": "Plantas llave en mano",
-    "fullName": "TRIKNO Plantas Llave en Mano",
-    "kicker": "Líneas de Chocolate Industrial",
-    "lead": "Líneas de producción industrial completas de extremo a extremo, desde la dosificación masiva hasta el envasado.",
-    "applications": [
+    "variantsText": "Robots Scara de 4 ejes y robots articulados de 6 ejes con cabezales de pinza a medida y grado de protección para sala limpia.",
+    "characteristics": [
+      "Máxima flexibilidad para productos y patrones de empaque cambiantes",
+      "Pinzas aptas para alimentos y articulaciones sin lubricantes",
+      "Programación sencilla mediante consola portátil (teach pendant)",
+      "Integración fluida con envasadoras flow-pack y estuchadoras"
+    ],
+    "specs": [
       {
-        "title": "Líneas llave en mano de praliné y tabletas",
-        "image": "assets/img/Applikationen/Gesamtsortiment.jpg",
-        "items": [
-          "Líneas totalmente integradas desde el calentamiento del molde hasta el embalaje.",
-          "Perfecta orquestación de todos los módulos Trikno."
-        ]
+        "label": "Alcance",
+        "value": "800 a 1600 mm"
       },
       {
-        "title": "Ingeniería personalizada",
-        "image": "assets/img/Applikationen/ds/ds-decorations.jpg",
-        "items": [
-          "Plantas suizas llave en mano para producción continua 24 horas al día, 7 días a la semana"
-        ]
+        "label": "Frecuencia de ciclo",
+        "value": "Hasta 90 picks/min."
       }
     ],
-    "description": "TRIKNO planifica, diseña y realiza líneas completas llave en mano de chocolate y confitería para fabricantes líderes en todo el mundo.",
-    "variantsTitle": "Concepto de línea modular",
-    "variantsText": "Integración fluida de máquinas depositadoras, estaciones ColdPress, torres de enfriamiento, líneas de vibración y robótica según estándares Industria 4.0."
+    "variantsDetail": [
+      {
+        "name": "Robot Pick & Place",
+        "desc": "Colocación rápida de pralinés en bandejas y blísteres."
+      },
+      {
+        "name": "Robot Paletizador",
+        "desc": "Apilado automático de cajas terminadas sobre europalets."
+      }
+    ],
+    "options": [
+      "Sistema de seguimiento de cinta basado en cámara 3D (Conveyor Tracking)",
+      "Pinzas de vacío, aguja o sujeción según el tipo de galleta o chocolate"
+    ]
   },
   "alpha-nuss": {
-    "name": "Alfa Nuez",
+    "name": "Alpha Nuss",
     "kicker": "Ideal para inclusiones",
     "lead": "Diseñado para masas con grandes inclusiones, hasta un 40 % de participación; disponible como máquina híbrida o para tuercas dedicada.",
     "description": "TCM Alpha Nut combina la más alta precisión de dosificación con pistones de hasta Ø70 mm para masas gruesas, tuercas enteras y aplicaciones híbridas exigentes de hasta 650 mm de ancho de molde.",
@@ -3143,7 +3137,7 @@ window.TRIKNO_PRODUCTS_ES = {
     }
   },
   "eta-nuss": {
-    "name": "Eta Nuez",
+    "name": "ETA Nuss",
     "kicker": "Diseñado para líneas de terceros (>650 mm)",
     "lead": "Máquina compacta retroadaptada y de alto rendimiento para inclusiones de hasta un 40% de participación y anchos de molde de hasta 1200 mm.",
     "description": "TCM Eta Nut está diseñado para una integración perfecta en líneas existentes de terceros o moldes anchos >650 mm, con o sin caja de seguridad.",
@@ -3180,9 +3174,8 @@ window.TRIKNO_PRODUCTS_ES = {
       }
     ],
     "options": [
-      "Compensación automática de viscosidad",
-      "Integración de inspección por visión en línea",
-      "Sistema de flujo de retorno calentado"
+      "Placas adaptadoras especiales para transportadores de terceros",
+      "Bastidor móvil para una rápida inserción y extracción de la unidad dosificadora"
     ],
     "applications": [
       {
@@ -3377,12 +3370,43 @@ window.TRIKNO_PRODUCTS_ES = {
         }
       ]
     }
+  },
+  "stick-feeder": {
+    "name": "Stick feeder",
+    "kicker": "para piruletas de chocolate",
+    "lead": "Para una inserción eficiente y sin mano de obra de palitos de piruleta en los moldes sin interrupciones",
+    "description": "Para una inserción eficiente y sin mano de obra de palitos de piruleta en los moldes sin interrupciones",
+    "variantsTitle": "Variantes",
+    "variantsText": "Disponible próximamente",
+    "characteristics": [
+      "Disponible próximamente"
+    ],
+    "specs": [],
+    "variantsDetail": [
+      {
+        "name": "Disponible próximamente",
+        "desc": "Los detalles se proporcionarán próximamente."
+      }
+    ],
+    "options": [
+      "Disponible próximamente"
+    ],
+    "applications": [
+      {
+        "title": "Decoraciones",
+        "image": "assets/img/Applikationen/ds/ds-decorations.jpg",
+        "items": [
+          "Piruletas de chocolate",
+          "Inserción automática de palitos de piruleta"
+        ]
+      }
+    ]
   }
 };
 
 window.TRIKNO_PRODUCTS_FR = {
   "omega-compact": {
-    "name": "Oméga Compacte",
+    "name": "Omega Compact",
     "fullName": "TCM Omega compacte",
     "kicker": "Compact, portatif, mobile",
     "lead": "L'outil parfait pour le pâtissier – idéal pour les opérations artisanales avec des moules jusqu'à 405 mm.",
@@ -3608,7 +3632,7 @@ window.TRIKNO_PRODUCTS_FR = {
     ]
   },
   "omega": {
-    "name": "Oméga",
+    "name": "Omega",
     "kicker": "Compact, agile, mobile",
     "lead": "L'outil éprouvé pour le pâtissier – entièrement mobile sur roulettes de précision.",
     "description": "L'Omega est le déposant de confiance pour les confiseries professionnelles nécessitant un débit plus élevé et des systèmes d'alimentation modulaires.",
@@ -3806,7 +3830,7 @@ window.TRIKNO_PRODUCTS_FR = {
     ]
   },
   "alpha-compact": {
-    "name": "Alpha compacte",
+    "name": "Alpha compact",
     "kicker": "Gain de place et rendement élevé",
     "lead": "Déposeur compact à grande vitesse – idéal pour les spécialités remplies One-Shot et les espaces de production restreints.",
     "description": "L'Alpha compact combine une technologie suisse de haute performance avec un encombrement compact, conçu pour les producteurs artisanaux exigeants et les usines de taille moyenne.",
@@ -4499,12 +4523,12 @@ window.TRIKNO_PRODUCTS_FR = {
     ]
   },
   "eta": {
-    "name": "Eta",
-    "kicker": "Dépôt industriel ultra-rapide",
-    "lead": "La centrale haute capacité pour les environnements de production automatisés exigeants.",
-    "description": "Conçu pour les lignes industrielles lourdes 24h/24 et 7j/7, offrant un rendement maximal avec une précision chirurgicale et des temps de changement minimes.",
-    "variantsTitle": "Variantes de conception",
-    "variantsText": "Configurations tandem multi-têtes pour les produits complexes à triple injection et la production industrielle de comprimés en grand volume.",
+    "name": "ETA",
+    "kicker": "Conçu pour les lignes tierces",
+    "lead": "Petite et ultracompacte – le remplacement idéal pour d’anciennes machines de dépôt dans les espaces les plus restreints.",
+    "description": "L’ETA a été spécialement conçue pour être intégrée dans des installations et chaînes de transport existantes de tiers sans avoir à reconstruire toute la ligne.",
+    "variantsTitle": "Variantes d’exécution",
+    "variantsText": "Suspensions de châssis universellement adaptables et interfaces de commande flexibles pour une harmonisation parfaite avec les entraînements existants.",
     "subModes": [
       {
         "key": "standard",
@@ -4944,9 +4968,8 @@ window.TRIKNO_PRODUCTS_FR = {
       }
     ],
     "options": [
-      "Compensation automatique de la viscosité",
-      "Intégration de l'inspection par vision en ligne",
-      "Système de retour chauffé"
+      "Plaques d’adaptation spéciales pour convoyeurs tiers",
+      "Châssis mobile pour l’insertion et le retrait rapides de l’unité de dosage"
     ],
     "applications": [
       {
@@ -4999,10 +5022,10 @@ window.TRIKNO_PRODUCTS_FR = {
   "vibrationstisch": {
     "name": "Table vibrante",
     "kicker": "Silencieux et très efficace",
-    "lead": "Table vibrante très efficace avec plaque oscillante à faible bruit spécialement développée.",
-    "description": "La table vibrante TRIKNO désaère le chocolat déposé de manière fiable et garantit ainsi des surfaces lisses comme un miroir et sans bulles d'air.",
-    "variantsTitle": "Variantes de conception",
-    "variantsText": "Réglage de fréquence horizontal, vertical et multidirectionnel adapté à la viscosité spécifique de la masse de chocolat.",
+    "lead": "Table vibrante très efficace avec plaque oscillante silencieuse spécialement développée.",
+    "description": "La table vibrante TRIKNO désaère de manière fiable le chocolat déposé et assure des surfaces lisses comme un miroir sans bulles d’air gênantes.",
+    "variantsTitle": "Variantes d’exécution",
+    "variantsText": "Réglage de fréquence horizontal, vertical et multidirectionnel adapté à la viscosité respective de la masse de chocolat.",
     "diagramTitleUSP": "Table vibrante TVT USP",
     "diagramTitleVariants": "Variantes de tables vibrantes TVT",
     "usps": [
@@ -5120,15 +5143,11 @@ window.TRIKNO_PRODUCTS_FR = {
     ],
     "specs": [
       {
-        "label": "Fréquence de fonctionnement",
-        "value": "10 à 60 Hz réglable"
+        "label": "Plage de fréquence",
+        "value": "20 à 100 Hz en continu"
       },
       {
-        "label": "Niveau de bruit",
-        "value": "< 65 dB(A)"
-      },
-      {
-        "label": "Construction",
+        "label": "Matériau",
         "value": "Acier inoxydable 1.4301 / AISI 304"
       }
     ],
@@ -5143,9 +5162,8 @@ window.TRIKNO_PRODUCTS_FR = {
       }
     ],
     "options": [
-      "Serrage pneumatique du moule",
-      "Variateur de fréquence avec affichage numérique",
-      "Éléments chauffants intégrés pour fonds de moules"
+      "Fixation magnétique des moules",
+      "Vibration par zones pour dosage multiphasé"
     ],
     "applications": [
       {
@@ -5403,9 +5421,8 @@ window.TRIKNO_PRODUCTS_FR = {
       }
     ],
     "options": [
-      "Unité de refroidissement avec refroidissement au glycol en boucle fermée",
-      "Rideau d'air de dégivrage pour éviter la condensation",
-      "Mécanisme de montage du tampon à verrouillage rapide"
+      "Système automatique de changement rapide d’outils",
+      "Circuit de refroidissement fermé avec récupération d’énergie"
     ],
     "applications": [
       {
@@ -5445,11 +5462,11 @@ window.TRIKNO_PRODUCTS_FR = {
   },
   "spinner": {
     "name": "Machine à filer",
-    "kicker": "Figure creuse biaxiale tournante",
-    "lead": "Machine à rotation biaxiale pour une épaisseur de paroi uniforme dans les figures creuses en chocolat.",
-    "description": "Une rotation biaxiale 3D douce distribue le chocolat liquide uniformément dans des moules creux 3D complexes (lapins de Pâques, Père Noël, sphères).",
-    "variantsTitle": "Variantes de conception",
-    "variantsText": "Disponible depuis les modèles artisanaux compacts à 2 bras jusqu'aux carrousels automatisés multi-bras avec porte-moules magnétiques.",
+    "kicker": "Centrifugeuse compacte",
+    "lead": "Centrifugeuse compacte pour une répartition homogène du chocolat jusqu’à 24 moules creux.",
+    "description": "La centrifugeuse fait tourner des moules creux remplis sur plusieurs axes de rotation afin que le chocolat se répartisse de façon parfaitement uniforme sur la paroi intérieure du moule.",
+    "variantsTitle": "Variantes d’exécution",
+    "variantsText": "Disponible en version double ou multiple avec serrage rapide électromagnétique des moules.",
     "diagramTitleUSP": "Machine à filer TSM USP",
     "diagramTitleVariants": "Variantes de machines à filer TSM",
     "usps": [
@@ -5540,39 +5557,30 @@ window.TRIKNO_PRODUCTS_FR = {
       ]
     },
     "characteristics": [
-      "Régulation indépendante de la vitesse sur les deux axes de rotation",
-      "Fort serrage magnétique ou mécanique du moule",
-      "Courbes d'accélération douces et douces",
-      "Construction robuste amortissant les vibrations"
+      "Mouvement planétaire rotatif biaxial pour des épaisseurs de paroi uniformes",
+      "Vitesse réglable pour chaque axe de rotation",
+      "Construction compacte avec verrouillage de sécurité",
+      "Fonctionnement sans vibrations grâce aux supports magnétiques équilibrés"
     ],
     "specs": [
       {
-        "label": "Nombre de bras",
-        "value": "2 à 8 bras"
+        "label": "Capacité",
+        "value": "Jusqu’à 24 moules simultanément"
       },
       {
-        "label": "Plage de vitesse",
-        "value": "Biaxial de 2 à 25 tr/min"
-      },
-      {
-        "label": "Poids maximum du moule",
-        "value": "Jusqu'à 15 kg par bras"
+        "label": "Rotation",
+        "value": "Planétaire 2 axes réglable"
       }
     ],
     "variantsDetail": [
       {
-        "name": "Artisan de rotation",
-        "desc": "Essoreuse de paillasse à 2 bras pour une production artisanale saisonnière."
-      },
-      {
-        "name": "Carrousel industriel Spin",
-        "desc": "Essoreuse automatique multi-stations avec tunnel de refroidissement intégré."
+        "name": "Spinner Duo",
+        "desc": "Centrifugeuse compacte à double bras pour confiseries."
       }
     ],
     "options": [
-      "Souffleurs de refroidissement à débit d'air variable",
-      "Cadres de moules magnétiques à dégagement rapide",
-      "Cycles de mouvement de rotation programmables"
+      "Soufflerie d’air froid pour accélérer la solidification pendant la rotation",
+      "Pinces spéciales pour formats spéciaux de lapins de Pâques et Pères Noël"
     ],
     "applications": [
       {
@@ -5611,11 +5619,11 @@ window.TRIKNO_PRODUCTS_FR = {
   },
   "spirale": {
     "name": "Spirale",
-    "kicker": "Refroidissement en spirale peu encombrant",
-    "lead": "Tour de refroidissement verticale en spirale pour un temps de rétention maximal dans un espace au sol minimal.",
-    "description": "Fournit un refroidissement doux et contrôlé des moules à chocolat grâce à un déplacement vertical en spirale vers le haut, économisant jusqu'à 80 % d'encombrement au sol.",
-    "variantsTitle": "Variantes de conception",
-    "variantsText": "Largeurs de bande configurables, hauteurs d'étage et zones de refroidissement actives de +5°C à +18°C.",
+    "kicker": "Le système de transport idéal",
+    "lead": "Spirale de conditionnement pour moules de tailles très diverses sur un espace minimal.",
+    "description": "La spirale de refroidissement et de conditionnement exploite de manière optimale la hauteur sous plafond et refroidit les produits en chocolat en douceur et uniformément.",
+    "variantsTitle": "Variantes d’exécution",
+    "variantsText": "Disponible en système de refroidissement à tour simple ou double avec longueur de bande variable de 30 à 150 mètres.",
     "diagramTitleUSP": "Spirale de conditionnement TCS USP",
     "diagramTitleVariants": "Variantes de spirale de conditionnement TCS",
     "usps": [
@@ -5761,39 +5769,30 @@ window.TRIKNO_PRODUCTS_FR = {
       }
     },
     "characteristics": [
-      "Permet d'économiser jusqu'à 80 % de surface au sol par rapport aux tunnels de refroidissement droits",
-      "Le flux d'air laminaire empêche l'éclosion du chocolat et les chocs thermiques",
-      "Conception ouverte hygiénique en acier inoxydable pour une inspection facile",
-      "Système de courroie à faible friction à entraînement direct"
+      "Temps tampon maximal sur une surface au sol minimale",
+      "Guidage laminaire contrôlé de l’air froid",
+      "Aucun basculement ni renversement des grandes figures creuses",
+      "Technologie d’entraînement suisse nécessitant peu d’entretien"
     ],
     "specs": [
       {
+        "label": "Longueur de bande",
+        "value": "30 à 150 m"
+      },
+      {
         "label": "Température de refroidissement",
-        "value": "+5°C à +18°C contrôlé"
-      },
-      {
-        "label": "Largeur de la ceinture",
-        "value": "300 à 1000 mm"
-      },
-      {
-        "label": "Temps de séjour",
-        "value": "10 à 60 minutes"
+        "value": "+8°C à +18°C réglable"
       }
     ],
     "variantsDetail": [
       {
-        "name": "Compact en spirale",
-        "desc": "Spirale monotour pour confiseries moyennes."
-      },
-      {
-        "name": "Double tour en spirale",
-        "desc": "Système à deux tours ascendantes et descendantes pour une capacité maximale."
+        "name": "Spirale Up/Down",
+        "desc": "Convoyage ascendant et descendant avec refroidissement intégré."
       }
     ],
     "options": [
-      "Unité de déshumidification contre le bloom de sucre",
-      "Panneaux de clôture isolés en acier inoxydable",
-      "Station de lavage et séchage automatique des bandes"
+      "Station de déshumidification intégrée",
+      "Système automatique de lavage de bande"
     ],
     "applications": [
       {
@@ -5843,11 +5842,11 @@ window.TRIKNO_PRODUCTS_FR = {
   },
   "handlingsystem": {
     "name": "Système de manutention",
-    "kicker": "Transfert et démoulage de moules automatisés",
-    "lead": "Manutention de moules clé en main, démoulage robotisé et chargement des blisters.",
-    "description": "Systèmes de transfert de haute précision pour un dépilage, un retournement, un démoulage et une alimentation en douceur des moules vers les machines d'emballage.",
-    "variantsTitle": "Variantes de conception",
-    "variantsText": "Robots à portique pick-and-place ou cellules robotisées delta avec pinces d'aspiration sous vide souples.",
+    "kicker": "Système robotique servo linéaire sans engrenage",
+    "lead": "Système robotique servo linéaire sans engrenage avec une précision supérieure à 0,1 mm.",
+    "description": "Le système de manutention Hi-Flex assure l’insertion, le transfert, le retournement et le démoulage entièrement automatiques de pralines et tablettes avec une dynamique maximale.",
+    "variantsTitle": "Variantes d’exécution",
+    "variantsText": "Portiques linéaires haute vitesse de 2 à 4 axes avec préhenseurs à vide ou bras de préhension mécaniques.",
     "diagramTitleUSP": "Système de manutention THS USP",
     "diagramTitleVariants": "Variantes du système de manutention THS",
     "usps": [
@@ -5960,39 +5959,30 @@ window.TRIKNO_PRODUCTS_FR = {
       ]
     },
     "characteristics": [
-      "Une manipulation douce évite d'érafler ou de casser les chocolats brillants",
-      "Vitesses élevées jusqu'à 120 produits/min par cellule robotisée",
-      "Changement de format rapide avec rappel de recette",
-      "Construction de qualité sanitaire pour salle blanche"
+      "Moteurs linéaires à entraînement direct sans jeu",
+      "Précision < 0,1 mm pour les produits en chocolat les plus délicats",
+      "Accélérations extrêmement élevées pour des temps de cycle réduits",
+      "Changement de préhenseur piloté par recette en quelques minutes"
     ],
     "specs": [
       {
-        "label": "Vitesse de cycle",
-        "value": "Jusqu'à 120 cycles/min"
+        "label": "Répétabilité",
+        "value": "< 0,05 mm"
       },
       {
-        "label": "Type de pince",
-        "value": "Ventouses à vide en silicone souple"
-      },
-      {
-        "label": "Contrôle",
-        "value": "Guidage PLC et Vision intégré"
+        "label": "Vitesse",
+        "value": "Jusqu’à 4 m/s"
       }
     ],
     "variantsDetail": [
       {
-        "name": "Unité de démoulage",
-        "desc": "Inversion de moule pneumatique/servo et démoulage par torsion."
-      },
-      {
-        "name": "Sélection et emballage robotisés",
-        "desc": "Cellule robotisée Delta pour la mise en place des pralines directement dans les blisters."
+        "name": "Hi-Flex Portal",
+        "desc": "Montage aérien pour l’alimentation compacte des lignes de refroidissement."
       }
     ],
     "options": [
-      "Alignement de la caméra de vision pour une orientation aléatoire",
-      "Têtes de préhension à changement rapide",
-      "Porte de rejet pour les produits non conformes aux spécifications"
+      "Barres d’aspiration à vide spéciales en silicone de qualité alimentaire",
+      "Système de caméra intégré pour la détection de position"
     ],
     "applications": [
       {
@@ -6031,11 +6021,11 @@ window.TRIKNO_PRODUCTS_FR = {
   },
   "vision-control": {
     "name": "Contrôle visuel",
-    "kicker": "Inspection de la qualité optique basée sur l'IA",
-    "lead": "Inspection optique 3D haute résolution pour une vérification à 100 % de la qualité des surfaces, des contours et des couleurs.",
-    "description": "L'inspection par vision multi-caméras en ligne détecte les défauts mineurs, les éclairs, les bulles d'air ou les distorsions de forme en temps réel.",
-    "variantsTitle": "Variantes de conception",
-    "variantsText": "Modules de caméra 2D descendants, profileurs laser 3D multi-angles et caméras thermiques.",
+    "kicker": "Contrôle optique et inspection qualité",
+    "lead": "Vision Control avec contrôle automatique des moules vides et empileur/dépileur.",
+    "description": "Le système d’inspection optique garantit que seuls des moules propres et intacts entrent dans le cycle de dépôt et qu’aucun produit défectueux ne quitte la ligne.",
+    "variantsTitle": "Variantes d’exécution",
+    "variantsText": "Systèmes de caméras 2D et 3D haute résolution avec détection de défauts assistée par IA et aiguillage d’éjection.",
     "diagramTitleUSP": "TVC Vision Control USP",
     "diagramTitleVariants": "Variantes de contrôle de vision TVC",
     "usps": [
@@ -6128,39 +6118,34 @@ window.TRIKNO_PRODUCTS_FR = {
       ]
     },
     "characteristics": [
-      "Contrôle qualité 100 % en ligne à pleine vitesse de ligne",
-      "Détection de défauts par deep learning (fissures, bulles, poids incorrect)",
-      "Porte de rejet pneumatique automatisée pour produits défectueux",
-      "Journalisation et analyses statistiques détaillées de la qualité"
+      "Contrôle qualité à 100 % en continu à pleine vitesse de ligne",
+      "Détecte les résidus de chocolat, fissures, salissures et corps étrangers",
+      "Éjecteur automatique pour moules défectueux",
+      "Journalisation statistique détaillée"
     ],
     "specs": [
       {
-        "label": "Résolution de la caméra",
-        "value": "CMOS 4K haute vitesse"
+        "label": "Cadence d’inspection",
+        "value": "Jusqu’à 60 moules/min."
       },
       {
-        "label": "Vitesse d'inspection",
-        "value": "Jusqu'à 300 pièces/min"
-      },
-      {
-        "label": "Précision de détection",
-        "value": "Défauts jusqu'à 0,1 mm"
+        "label": "Résolution caméra",
+        "value": "Capteur industriel 5 mégapixels"
       }
     ],
     "variantsDetail": [
       {
-        "name": "Vision 2D Surface",
-        "desc": "Vérifie la brillance de la surface, l’estampage du logo et les dimensions."
+        "name": "Vision Control Mold",
+        "desc": "Contrôle de propreté des moules avant le dépôt."
       },
       {
-        "name": "Profileur Vision 3D",
-        "desc": "Mesure le volume, le profil en hauteur et la planéité du fond."
+        "name": "Vision Control Product",
+        "desc": "Contrôle du niveau de remplissage et de l’aspect de surface."
       }
     ],
     "options": [
-      "Spectrophotomètre de vérification des couleurs",
-      "Rapports du tableau de bord sur la qualité du cloud",
-      "Boîtier de lavage IP69K en acier inoxydable"
+      "Caméra couleur pour la vérification des décorations",
+      "Rapports cloud pour les bilans d’équipe"
     ],
     "applications": [
       {
@@ -6192,8 +6177,8 @@ window.TRIKNO_PRODUCTS_FR = {
   "elevator": {
     "name": "Ascenseur",
     "fullName": "Ascenseur MTC",
-    "kicker": "Stockage vertical peu encombrant",
-    "lead": "Tampon de moule vertical de grande capacité pour lignes d'automatisation continue.",
+    "kicker": "Avec et sans refroidissement",
+    "lead": "Principalement utilisé comme tampon ou élévateur pour le retour aérien des moules.",
     "applications": [
       {
         "title": "Tampon de moisissure Paternoster",
@@ -6223,15 +6208,45 @@ window.TRIKNO_PRODUCTS_FR = {
     ],
     "cutoutImage": "assets/img/Produkte/Elevator.jpg",
     "pdf": "/assets/pdf/Trikno_company_presentation_spanish_01-26.pdf",
-    "description": "Le paternoster vertical franchit les différences de hauteur sans effort et sert de tampon actif ou de tour de refroidissement verticale dans la ligne de production.",
-    "variantsTitle": "Variantes de conception",
-    "variantsText": "Disponible en élévateur simple ou en tour isolée à refroidissement actif."
+    "description": "Le paternoster vertical franchit sans effort les différences de hauteur et permet un retour de moules peu encombrant sous le plafond.",
+    "variantsTitle": "Variantes d’exécution",
+    "variantsText": "Disponible en élévateur simple ou en tour de refroidissement isolée avec technologie frigorifique intégrée.",
+    "characteristics": [
+      "Transport vertical extrêmement peu encombrant",
+      "Suspension douce des moules en balancelle sans inclinaison",
+      "Groupes frigorifiques intégrables pour refroidissement intermédiaire",
+      "Cadencement précis synchronisé avec la ligne de dépôt"
+    ],
+    "specs": [
+      {
+        "label": "Hauteur de levage",
+        "value": "Jusqu’à 6 mètres"
+      },
+      {
+        "label": "Charge utile",
+        "value": "Jusqu’à 25 kg par support"
+      }
+    ],
+    "variantsDetail": [
+      {
+        "name": "Elevator Transport",
+        "desc": "Franchissement de hauteur vers le stock tampon de moules."
+      },
+      {
+        "name": "Elevator Cooling",
+        "desc": "Paternoster refroidi pour le refroidissement pendant la montée."
+      }
+    ],
+    "options": [
+      "Caisson isolé avec fenêtres d’inspection",
+      "Barrières immatérielles de sécurité à l’entrée et à la sortie"
+    ]
   },
   "roboter": {
     "name": "Robotique",
     "fullName": "TRIKNO Robotique",
-    "kicker": "Emballage et manutention automatisés",
-    "lead": "Robotique de prélèvement et de placement à grande vitesse pour les emballages blister, barquettes et cartons.",
+    "kicker": "Polyvalent à l’usage",
+    "lead": "Robots industriels pour des tâches d’emballage et de manutention hautement flexibles.",
     "applications": [
       {
         "title": "Cellules de refroidissement et de chauffage",
@@ -6268,38 +6283,42 @@ window.TRIKNO_PRODUCTS_FR = {
     ],
     "cutoutImage": "assets/img/Produkte/Roboter.jpg",
     "pdf": "/assets/pdf/THS-Handling System_Technical DataSheet_EN.pdf",
-    "description": "Les cellules robotisées TRIKNO automatisent le chargement, le changement de moules, le conditionnement sous blister et la palettisation avec une précision maximale.",
-    "variantsTitle": "Variantes de conception",
-    "variantsText": "Robots SCARA 4 axes et bras articulés 6 axes dotés de préhenseurs sur mesure."
-  },
-  "gesamtanlagen": {
-    "name": "Usines clé en main",
-    "fullName": "Installations clé en main TRIKNO",
-    "kicker": "Lignes de chocolat industrielles",
-    "lead": "Lignes de production industrielle complètes de bout en bout, du dosage de masse au conditionnement.",
-    "applications": [
+    "description": "Les cellules robotisées TRIKNO automatisent l’insertion, la palettisation et l’emballage avec une précision maximale et une préhension douce pour les produits en chocolat délicats.",
+    "variantsTitle": "Variantes d’exécution",
+    "variantsText": "Robots Scara 4 axes et robots articulés 6 axes avec têtes de préhension sur mesure et indice de protection salle blanche.",
+    "characteristics": [
+      "Flexibilité maximale pour des produits et schémas d’emballage changeants",
+      "Préhenseurs de qualité alimentaire et articulations sans lubrifiant",
+      "Programmation simple via boîtier d’apprentissage (teach pendant)",
+      "Intégration fluide avec ensacheuses flow-pack et étuyeuses"
+    ],
+    "specs": [
       {
-        "title": "Lignes clé en main de pralines et de tablettes",
-        "image": "assets/img/Applikationen/Gesamtsortiment.jpg",
-        "items": [
-          "Lignes entièrement intégrées, du réchauffement des moules à l'emballage",
-          "Orchestration parfaite de tous les modules Trikno"
-        ]
+        "label": "Portée",
+        "value": "800 à 1600 mm"
       },
       {
-        "title": "Ingénierie personnalisée",
-        "image": "assets/img/Applikationen/ds/ds-decorations.jpg",
-        "items": [
-          "Des installations suisses clé en main pour une production continue 24h/24 et 7j/7"
-        ]
+        "label": "Cadence",
+        "value": "Jusqu’à 90 picks/min."
       }
     ],
-    "description": "TRIKNO planifie, conçoit et réalise des lignes complètes clé en main pour le chocolat et la confiserie pour des fabricants leaders dans le monde entier.",
-    "variantsTitle": "Concept de ligne modulaire",
-    "variantsText": "Intégration fluide des déposeuses, stations ColdPress, tours de refroidissement, lignes de vibration et robotique selon les normes Industrie 4.0."
+    "variantsDetail": [
+      {
+        "name": "Robot Pick & Place",
+        "desc": "Insertion rapide de pralines dans les barquettes et blisters."
+      },
+      {
+        "name": "Robot de palettisation",
+        "desc": "Empilage automatique des cartons finis sur europalettes."
+      }
+    ],
+    "options": [
+      "Système de suivi de convoyeur par caméra 3D (Conveyor Tracking)",
+      "Préhenseurs à vide, à aiguilles ou à pince selon le type de biscuit ou de chocolat"
+    ]
   },
   "alpha-nuss": {
-    "name": "Noix Alpha",
+    "name": "Alpha Nuss",
     "kicker": "Idéal pour les inclusions",
     "lead": "Conçu pour les masses avec de grandes inclusions jusqu'à 40 % de part — disponible sous forme de machine dédiée aux noix ou hybride.",
     "description": "Le TCM Alpha Nut combine la plus haute précision de dosage avec des pistons jusqu'à Ø70 mm pour les masses volumineuses, les noix entières et les applications hybrides exigeantes jusqu'à 650 mm de largeur de moule.",
@@ -6524,7 +6543,7 @@ window.TRIKNO_PRODUCTS_FR = {
     }
   },
   "eta-nuss": {
-    "name": "Eta Noix",
+    "name": "ETA Nuss",
     "kicker": "Conçu pour les lignes tierces (>650 mm)",
     "lead": "Machine compacte de modernisation et à haut rendement pour des inclusions jusqu'à 40 % de part et des largeurs de moule jusqu'à 1 200 mm.",
     "description": "Le TCM Eta Nut est conçu pour une intégration transparente dans les lignes tierces existantes ou dans les moules larges >650 mm — avec ou sans boîtier de sécurité.",
@@ -6561,9 +6580,8 @@ window.TRIKNO_PRODUCTS_FR = {
       }
     ],
     "options": [
-      "Compensation automatique de la viscosité",
-      "Intégration de l'inspection par vision en ligne",
-      "Système de retour chauffé"
+      "Plaques d’adaptation spéciales pour convoyeurs tiers",
+      "Châssis mobile pour l’insertion et le retrait rapides de l’unité de dosage"
     ],
     "applications": [
       {
@@ -6758,5 +6776,36 @@ window.TRIKNO_PRODUCTS_FR = {
         }
       ]
     }
+  },
+  "stick-feeder": {
+    "name": "Stick feeder",
+    "kicker": "pour sucettes en chocolat",
+    "lead": "Pour une insertion efficace et sans main-d’œuvre des bâtonnets de sucettes dans les moules sans interruption",
+    "description": "Pour une insertion efficace et sans main-d’œuvre des bâtonnets de sucettes dans les moules sans interruption",
+    "variantsTitle": "Variantes",
+    "variantsText": "Bientôt disponible",
+    "characteristics": [
+      "Bientôt disponible"
+    ],
+    "specs": [],
+    "variantsDetail": [
+      {
+        "name": "Bientôt disponible",
+        "desc": "Les détails seront fournis prochainement."
+      }
+    ],
+    "options": [
+      "Bientôt disponible"
+    ],
+    "applications": [
+      {
+        "title": "Décorations",
+        "image": "assets/img/Applikationen/ds/ds-decorations.jpg",
+        "items": [
+          "Sucettes en chocolat",
+          "Insertion automatique de bâtonnets de sucettes"
+        ]
+      }
+    ]
   }
 };

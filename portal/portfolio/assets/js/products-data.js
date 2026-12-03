@@ -582,8 +582,8 @@ window.TRIKNO_PRODUCTS = [
     "cutoutImage": "assets/img/Produkte/Alpha Compact Z 9-18-35-clean.png",
     "diagramImage": "assets/img/Produkte/Alpha Compact Z 9-18-35-clean.png",
     "pdf": "/assets/pdf/TCM-Alpha Compact_Technisches Datenblatt.pdf",
-    "video": "https://www.youtube.com/playlist?list=PLJ2T3_x-XuTU",
-    "youtubePlaylist": "https://www.youtube.com/playlist?list=PLJ2T3_x-XuTU",
+    "video": "https://youtube.com/playlist?list=PLJ2T3_x-XuTU&si=bSWE20JFn3yoiWq_",
+    "youtubePlaylist": "https://youtube.com/playlist?list=PLJ2T3_x-XuTU&si=bSWE20JFn3yoiWq_",
     "youtubeVideos": [
       {
         "id": "MZMBirXAaGA",
@@ -596,6 +596,14 @@ window.TRIKNO_PRODUCTS = [
       {
         "id": "PS_WdaBkYcQ",
         "title": "Alpha Compact (Step 1 Line)"
+      },
+      {
+        "id": "DXcaGPjtT-A",
+        "title": "Dutch Homemade Macarons"
+      },
+      {
+        "id": "EtzBnHpKugU",
+        "title": "Standard Piston 4K"
       }
     ],
     "lead": "Die kompakte High-Speed Giessmaschine – optimal für One-Shot gefüllte Produkte und begrenzte Platzverhältnisse.",
@@ -909,20 +917,24 @@ window.TRIKNO_PRODUCTS = [
     "cutoutImage": "assets/img/Produkte/Alpha X HD 48-96-30-2-clean.png",
     "diagramImage": "assets/img/Produkte/Alpha X HD 48-96-30-2-clean.png",
     "pdf": "/assets/pdf/TCM-Alpha_Technisches Datenblatt.pdf",
-    "video": "https://www.youtube.com/playlist?list=PLJ2T3_x-XuTU",
-    "youtubePlaylist": "https://www.youtube.com/playlist?list=PLJ2T3_x-XuTU",
+    "video": "https://youtube.com/playlist?list=PLEBLj2FeNpUU&si=lMiekCN3sb6qnF3Z",
+    "youtubePlaylist": "https://youtube.com/playlist?list=PLEBLj2FeNpUU&si=lMiekCN3sb6qnF3Z",
     "youtubeVideos": [
       {
-        "id": "MZMBirXAaGA",
-        "title": "Curtain One-Shot"
+        "id": "L3e6pNG-PdQ",
+        "title": "Alpha CAD 2 Colours & RFID Moulds"
       },
       {
-        "id": "D2Ae4B-54jo",
-        "title": "One-Shot Transfer Sheet"
+        "id": "EtzBnHpKugU",
+        "title": "Standard Piston 4K"
       },
       {
-        "id": "PS_WdaBkYcQ",
-        "title": "Alpha Compact (Step 1 Line)"
+        "id": "x1A658EMk8M",
+        "title": "Alpha CAD 2 Color Decoration"
+      },
+      {
+        "id": "IdbRqOjYnQ8",
+        "title": "Alpha CAD Panda with Demoulding"
       }
     ],
     "lead": "Die Referenz für höchste Anforderungen im industriellen Bereich und in grossen Confiserien.",
@@ -1576,21 +1588,6 @@ window.TRIKNO_PRODUCTS = [
     "diagramImage": "assets/img/Produkte/Alpha X HD 48-96-30-2-clean.png",
     "pdf": "/assets/pdf/TCM-Alpha Nuss_Technisches Datenblatt.pdf",
     "video": "assets/media/products/Nuss-I_Piston_EN_4k.mp4",
-    "youtubePlaylist": "https://www.youtube.com/playlist?list=PLJ2T3_x-XuTU",
-    "youtubeVideos": [
-      {
-        "id": "MZMBirXAaGA",
-        "title": "Curtain One-Shot"
-      },
-      {
-        "id": "D2Ae4B-54jo",
-        "title": "One-Shot Transfer Sheet"
-      },
-      {
-        "id": "PS_WdaBkYcQ",
-        "title": "Alpha Compact (Step 1 Line)"
-      }
-    ],
     "lead": "Speziell für Massen mit grossen Inklusionen bis zu 40 % Anteil – als reine Nussmaschine oder Hybrid-Variante.",
     "description": "Die TCM Alpha Nuss kombiniert höchste Dosierpräzision mit bis zu Ø70 mm Kolben für stückige Massen, ganze Nüsse und anspruchsvolle Hybrid-Anwendungen bis 650 mm Formbreite.",
     "variantsTitle": "Ausführungs-Varianten",
@@ -3179,7 +3176,22 @@ window.TRIKNO_PRODUCTS = [
     "cutoutImage": "assets/img/Produkte/Coldpress-clean.png",
     "diagramImage": "assets/img/Produkte/Coldpress-clean.png",
     "pdf": "/assets/pdf/TCP-Cold Press_Technisches Datenblatt.pdf",
-    "video": "assets/media/products/one shot transfer sheet sep 22 trikno .movie.mp4",
+    "video": "https://youtube.com/playlist?list=PLJtkNwHtow-A&si=bPCrCazWuvYy33n",
+    "youtubePlaylist": "https://youtube.com/playlist?list=PLJtkNwHtow-A&si=bPCrCazWuvYy33n",
+    "youtubeVideos": [
+      {
+        "id": "noBSMiEhEX0",
+        "title": "ColdPress Large Hollow Bear"
+      },
+      {
+        "id": "TcVUf5kGRQQ",
+        "title": "ColdPress Blister 3D Balls"
+      },
+      {
+        "id": "slMs_o72sJ0",
+        "title": "TRIKNO ColdPress 2.0 Lab"
+      }
+    ],
     "lead": "Das patentierte Stempelkaltpressen für perfekt gleichmässige, ultradünne Schokoladenschalen.",
     "description": "Das ColdPress-System von TRIKNO setzt weltweite Massstäbe in der Herstellung makelloser Schalen. Es ermöglicht ultradünne Wandstärken bei absolut homogener Schokoladenverteilung.",
     "variantsTitle": "Ausführungs-Varianten",
@@ -4729,6 +4741,42 @@ window.TRIKNO_PRODUCTS = [
         "items": [
           "Schonendes Einlegen empfindlicher Artikel in Blister und Schachteln",
           "Hohe Geschwindigkeit bis zu 24 Zyklen/min"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stick-feeder",
+    "name": "Stick feeder",
+    "kicker": "Für Schokoladen-Lollis",
+    "category": "Peripheriegeräte",
+    "image": "assets/img/Produkte/Stick-feeder.jpg",
+    "cutoutImage": "assets/img/Produkte/Stick-feeder.jpg",
+    "pdfPending": true,
+    "lead": "Für das effiziente, personalfreie Einlegen von Lolli-Stielen in die Formen ohne Produktionsunterbrüche.",
+    "description": "Für das effiziente, personalfreie Einlegen von Lolli-Stielen in die Formen ohne Produktionsunterbrüche.",
+    "variantsTitle": "Varianten",
+    "variantsText": "Folgt in Kürze",
+    "characteristics": [
+      "Folgt in Kürze"
+    ],
+    "specs": [],
+    "variantsDetail": [
+      {
+        "name": "Folgt in Kürze",
+        "desc": "Details werden in Kürze bereitgestellt."
+      }
+    ],
+    "options": [
+      "Folgt in Kürze"
+    ],
+    "applications": [
+      {
+        "title": "Dekorationen",
+        "image": "assets/img/Applikationen/ds/ds-decorations.jpg",
+        "items": [
+          "Schokoladen-Lollis",
+          "Automatisches Einlegen von Lolli-Stielen"
         ]
       }
     ]
