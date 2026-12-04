@@ -267,7 +267,7 @@ img{ max-width:100%; display:block; }
 }
 @media (max-width:640px){
   .header-inner{ padding:8px 12px 8px 18px; }
-  .header-cta .btn{ display:none;  white-space:nowrap; }
+  .header-cta .btn:not(.btn-portal-header) { display:none !important; white-space:nowrap; }
   .footer-grid{ grid-template-columns:1fr; gap:28px; }
   .footer-bottom{ flex-direction:column; gap:12px; text-align:center; }
 }
@@ -718,9 +718,16 @@ img{ max-width:100%; display:block; }
 
 @media (max-width: 540px) {
   /* Under 540px, hide desktop CTA button so logo and hamburger don't get squished */
-  .header-cta .btn {
+  .header-cta .btn:not(.btn-portal-header) {
     display: none !important;
    white-space:nowrap; }
+  .header-cta .btn-portal-header {
+    display: inline-flex !important;
+    padding: 6px 10px !important;
+    font-size: 0.74rem !important;
+    gap: 4px !important;
+    white-space: nowrap !important;
+  }
   .header-inner {
     padding: 6px 10px 6px 14px !important;
   }
@@ -957,8 +964,8 @@ img{ max-width:100%; display:block; }
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
           </div>
           <div class="machine-details">
-            <strong>Massif</strong>
-            <span>Tablettes de chocolat massif en ligne continue</span>
+            <strong>Solide</strong>
+            <span>Tablettes de chocolat solide en ligne continue</span>
           </div>
           <span class="machine-arrow">→</span>
         </a>

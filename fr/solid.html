@@ -705,9 +705,16 @@ img{ max-width:100%; display:block; }
 
 @media (max-width: 540px) {
   /* Under 540px, hide desktop CTA button so logo and hamburger don't get squished */
-  .header-cta .btn {
+  .header-cta .btn:not(.btn-portal-header) {
     display: none !important;
    white-space:nowrap; }
+  .header-cta .btn-portal-header {
+    display: inline-flex !important;
+    padding: 6px 10px !important;
+    font-size: 0.74rem !important;
+    gap: 4px !important;
+    white-space: nowrap !important;
+  }
   .header-inner {
     padding: 6px 10px 6px 14px !important;
   }
@@ -841,7 +848,7 @@ img{ max-width:100%; display:block; }
       <span>/</span>
       <a href="index#applications">Applications</a>
       <span>/</span>
-      <span>Massif</span>
+      <span>Solide</span>
     </div>
 
     <div class="hero-tag">
@@ -849,7 +856,7 @@ img{ max-width:100%; display:block; }
       <span>Facile mais bon</span>
     </div>
 
-    <h1>Massif</h1>
+    <h1>Solide</h1>
     <p class="app-hero-sub">La plus haute précision, l'ingénierie suisse et une fiabilité sans compromis pour votre production de confiserie et de chocolat.</p>
   </div>
 </section>

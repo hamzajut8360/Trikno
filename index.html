@@ -976,9 +976,16 @@ section{ padding:80px 0; }
 
 @media (max-width: 540px) {
   /* Under 540px, hide desktop CTA button so logo and hamburger don't get squished */
-  .header-cta .btn {
+  .header-cta .btn:not(.btn-portal-header) {
     display: none !important;
    white-space:nowrap; }
+  .header-cta .btn-portal-header {
+    display: inline-flex !important;
+    padding: 6px 10px !important;
+    font-size: 0.74rem !important;
+    gap: 4px !important;
+    white-space: nowrap !important;
+  }
   .header-inner {
     padding: 6px 10px 6px 14px !important;
   }
@@ -1207,7 +1214,7 @@ section{ padding:80px 0; }
       <a class="card reveal" href="coldpress">
         <div class="card-media card-media--tint"><img src="assets/img/Applikationen/ColdPress-shell.png" alt="ColdPress Verfahren" loading="lazy"></div>
         <div class="card-body">
-          <span class="card-kicker">Patentiert – nur bei TRIKNO</span>
+          <span class="card-kicker">Einzigartig – nur bei TRIKNO</span>
           <h3>ColdPress-Verfahren</h3>
           <p>Unser einzigartiges Verfahren für Pralinen, Tafeln, Hohlfiguren, Halbfabrikate im Blister und Schokolade mit Waffeln oder Keksen.</p>
         </div>

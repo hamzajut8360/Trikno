@@ -705,9 +705,16 @@ img{ max-width:100%; display:block; }
 
 @media (max-width: 540px) {
   /* Under 540px, hide desktop CTA button so logo and hamburger don't get squished */
-  .header-cta .btn {
+  .header-cta .btn:not(.btn-portal-header) {
     display: none !important;
    white-space:nowrap; }
+  .header-cta .btn-portal-header {
+    display: inline-flex !important;
+    padding: 6px 10px !important;
+    font-size: 0.74rem !important;
+    gap: 4px !important;
+    white-space: nowrap !important;
+  }
   .header-inner {
     padding: 6px 10px 6px 14px !important;
   }
@@ -865,7 +872,7 @@ img{ max-width:100%; display:block; }
         </div>
 
         <div class="reveal">
-          <p class="app-text">ColdPress bezeichnet unser einzigartiges, patentiertes Verfahren für die Produktion von perfekten, dünnen und gleichmässigen Schalen mit perfekten Rändern und dichten Deckeln. Durch ein individuelles Stempeldesign können komplexe Produkte einfach hergestellt werden. Aufgrund der Stempelgeometrie kann sichergestellt werden, dass die Schale unabhängig vom Produktdesign überall dieselbe Wandstärke (ab 1.0 mm) aufweist.</p>
+          <p class="app-text">ColdPress bezeichnet unser einzigartiges Verfahren für die Produktion von perfekten, dünnen und gleichmässigen Schalen mit perfekten Rändern und dichten Deckeln. Durch ein individuelles Stempeldesign können komplexe Produkte einfach hergestellt werden. Aufgrund der Stempelgeometrie kann sichergestellt werden, dass die Schale unabhängig vom Produktdesign überall dieselbe Wandstärke (ab 1.0 mm) aufweist.</p>
 
         </div>
 

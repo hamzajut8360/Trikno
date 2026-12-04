@@ -9,7 +9,18 @@ window.TRIKNO_PRODUCTS = [
     "image": "assets/img/Produkte/Omega-compact-clean.png",
     "cutoutImage": "assets/img/Produkte/Omega-compact-diagram.png",
     "pdf": "/assets/pdf/TCM-Omega Compact_Technisches Datenblatt.pdf",
-    "video": "assets/media/products/trikno omega compact sept26 video.mp4",
+    "video": "https://youtube.com/playlist?list=PLaOL3oVKdyqI&si=Refecs6rakI3ei__",
+    "youtubePlaylist": "https://youtube.com/playlist?list=PLaOL3oVKdyqI&si=Refecs6rakI3ei__",
+    "youtubeVideos": [
+      {
+        "id": "EtzBnHpKugU",
+        "title": "Standard Piston 4K"
+      },
+      {
+        "id": "bzeZaDalT4Y",
+        "title": "TRIKNO Omega compact"
+      }
+    ],
     "lead": "Das perfekte Werkzeug für den Confiseur – ideal geeignet für handwerkliche Betriebe mit Formen bis 405 mm.",
     "description": "Die Omega Compact ist das perfekte Werkzeug für den Confiseur. Sie ist dank ihrer Rollen mobil einsetzbar.",
     "variantsTitle": "Ausführungs-Varianten",
@@ -304,7 +315,18 @@ window.TRIKNO_PRODUCTS = [
     "diagramImage": "assets/img/Produkte/Omega_9-18-clean.png",
     "variantsDiagramImage": "assets/img/Produkte/Omega-varianten-diagram.png",
     "pdf": "/assets/pdf/TCM-Omega_Technisches Datenblatt.pdf",
-    "video": "assets/media/products/Omega.mp4",
+    "video": "https://youtube.com/playlist?list=PLdlQJwluBVSs&si=QsE6NyQY5rIE4vn7",
+    "youtubePlaylist": "https://youtube.com/playlist?list=PLdlQJwluBVSs&si=QsE6NyQY5rIE4vn7",
+    "youtubeVideos": [
+      {
+        "id": "BsbcmErG4nE",
+        "title": "Trikno Omega Tablets"
+      },
+      {
+        "id": "EtzBnHpKugU",
+        "title": "Standard Piston 4K"
+      }
+    ],
     "lead": "Das perfekte Werkzeug für den Confiseur – dank Rollen mobil einsetzbar.",
     "description": "Die Omega ist die bewährte Giessmaschine für den professionellen Confiseriebetrieb mit höheren Durchsatzraten und modularer Zufuhr.",
     "variantsTitle": "Ausführungs-Varianten",
@@ -1228,7 +1250,18 @@ window.TRIKNO_PRODUCTS = [
         "key": "nuss",
         "label": "Nuss (Hybrid)",
         "pdf": "/assets/pdf/TCM-Alpha Nuss_Technisches Datenblatt.pdf",
-        "video": "assets/media/products/Nuss-I_Piston_EN_4k.mp4",
+        "video": "https://www.youtube.com/playlist?list=PLArkPG8-vmqs",
+        "youtubePlaylist": "https://www.youtube.com/playlist?list=PLArkPG8-vmqs",
+        "youtubeVideos": [
+          {
+            "id": "rj4DMzhxEO8",
+            "title": "TRIKNO Nut Overview"
+          },
+          {
+            "id": "XgSnig2ymDM",
+            "title": "Whole Almond Royce"
+          }
+        ],
         "diagramTitleUSP": "TCM Alpha Nuss USP's",
         "diagramTitleVariants": "TCM Alpha Nuss Varianten",
         "usps": [
@@ -1587,7 +1620,18 @@ window.TRIKNO_PRODUCTS = [
     "cutoutImage": "assets/img/Produkte/Alpha X HD 48-96-30-2-clean.png",
     "diagramImage": "assets/img/Produkte/Alpha X HD 48-96-30-2-clean.png",
     "pdf": "/assets/pdf/TCM-Alpha Nuss_Technisches Datenblatt.pdf",
-    "video": "assets/media/products/Nuss-I_Piston_EN_4k.mp4",
+    "video": "https://www.youtube.com/playlist?list=PLArkPG8-vmqs",
+    "youtubePlaylist": "https://www.youtube.com/playlist?list=PLArkPG8-vmqs",
+    "youtubeVideos": [
+      {
+        "id": "rj4DMzhxEO8",
+        "title": "TRIKNO Nut Overview"
+      },
+      {
+        "id": "XgSnig2ymDM",
+        "title": "Whole Almond Royce"
+      }
+    ],
     "lead": "Speziell für Massen mit grossen Inklusionen bis zu 40 % Anteil – als reine Nussmaschine oder Hybrid-Variante.",
     "description": "Die TCM Alpha Nuss kombiniert höchste Dosierpräzision mit bis zu Ø70 mm Kolben für stückige Massen, ganze Nüsse und anspruchsvolle Hybrid-Anwendungen bis 650 mm Formbreite.",
     "variantsTitle": "Ausführungs-Varianten",
@@ -2217,7 +2261,22 @@ window.TRIKNO_PRODUCTS = [
         "key": "nuss",
         "label": "Nuss (Hybrid)",
         "pdf": "/assets/pdf/TCM-Eta Nuss_Technisches Datenblatt.pdf",
-        "video": "assets/media/products/TRIKNO_Nut.mp4",
+        "video": "https://www.youtube.com/playlist?list=PLZe4gwsxU_HQ",
+        "youtubePlaylist": "https://www.youtube.com/playlist?list=PLZe4gwsxU_HQ",
+        "youtubeVideos": [
+          {
+            "id": "7AkatKzWg68",
+            "title": "Shoei Nut Cluster"
+          },
+          {
+            "id": "4Av9ZMovJvg",
+            "title": "ETA Nut"
+          },
+          {
+            "id": "_Xy5DW14ZvQ",
+            "title": "Nut Retrofit W&D"
+          }
+        ],
         "diagramImage": "assets/img/Produkte/Alpha X HD 48-96-30-2-clean.png",
         "diagramTitleUSP": "TCM Eta Nuss USP's",
         "diagramTitleVariants": "TCM Eta Nuss Varianten",
@@ -2597,7 +2656,22 @@ window.TRIKNO_PRODUCTS = [
     "cutoutImage": "assets/img/Produkte/eta-clean.png",
     "diagramImage": "assets/img/Produkte/Alpha X HD 48-96-30-2-clean.png",
     "pdf": "/assets/pdf/TCM-Eta Nuss_Technisches Datenblatt.pdf",
-    "video": "assets/media/products/TRIKNO_Nut.mp4",
+    "video": "https://www.youtube.com/playlist?list=PLZe4gwsxU_HQ",
+    "youtubePlaylist": "https://www.youtube.com/playlist?list=PLZe4gwsxU_HQ",
+    "youtubeVideos": [
+      {
+        "id": "7AkatKzWg68",
+        "title": "Shoei Nut Cluster"
+      },
+      {
+        "id": "4Av9ZMovJvg",
+        "title": "ETA Nut"
+      },
+      {
+        "id": "_Xy5DW14ZvQ",
+        "title": "Nut Retrofit W&D"
+      }
+    ],
     "lead": "Kompakte Retrofit- und Hochleistungsmaschine für Inklusionen bis zu 40 % Anteil und Formbreiten bis 1200 mm.",
     "description": "Die TCM Eta Nuss eignet sich ideal für die Integration in bestehende Linien oder breite Formen >650 mm – wahlweise mit Sicherheitsverschalung oder als offenes Retrofit-Modul.",
     "variantsTitle": "Ausführungs-Varianten",

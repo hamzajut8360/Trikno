@@ -114,7 +114,7 @@ window.TRIKNO_PRODUCTS_ES = {
       "specs": [
         {
           "label": "Tipo de máquina:",
-          "value": "MTC 9 o MTC 9/18"
+          "value": "TCM 9 o TCM 9/18"
         },
         {
           "label": "Eje Z:",
@@ -316,13 +316,13 @@ window.TRIKNO_PRODUCTS_ES = {
       "Varias boquillas y placas de boquillas (p. ej. boquilla de cortina, boquilla pivotante, One Shot, ...)"
     ],
     "applicationCustom": {
-      "title": "MTC Omega",
+      "title": "TCM Omega",
       "subtitle": "Pequeño, manejable, móvil",
       "specsTitle": "Configuración Z",
       "specs": [
         {
           "label": "Tipo de máquina:",
-          "value": "MTC 9 o MTC 9/18"
+          "value": "TCM 9 o TCM 9/18"
         },
         {
           "label": "Eje Z:",
@@ -652,7 +652,7 @@ window.TRIKNO_PRODUCTS_ES = {
         "key": "standard",
         "label": "Estándar",
         "diagramTitleUSP": "TCM Alpha USP",
-        "diagramTitleVariants": "Variantes alfa de MTC",
+        "diagramTitleVariants": "Variantes alfa de TCM",
         "usps": [
           {
             "id": "axes",
@@ -748,13 +748,13 @@ window.TRIKNO_PRODUCTS_ES = {
           "RFID para reconocimiento de moho"
         ],
         "applicationCustom": {
-          "title": "MTC Alfa",
+          "title": "TCM Alfa",
           "subtitle": "Muy adecuado para decorar.",
           "specsTitle": "Configuración Z/X o CAD",
           "specs": [
             {
               "label": "Tipo de máquina:",
-              "value": "MTC 9 a 96/192"
+              "value": "TCM 9 a 96/192"
             },
             {
               "label": "Eje Z/X e Y:",
@@ -953,7 +953,7 @@ window.TRIKNO_PRODUCTS_ES = {
           "specs": [
             {
               "label": "Tipo de máquina:",
-              "value": "MTC 9 al 24/48"
+              "value": "TCM 9 al 24/48"
             },
             {
               "label": "Carrera del pistón:",
@@ -1127,7 +1127,7 @@ window.TRIKNO_PRODUCTS_ES = {
       {
         "key": "standard",
         "label": "Estándar",
-        "diagramTitleUSP": "MTC Eta USP",
+        "diagramTitleUSP": "TCM Eta USP",
         "diagramTitleVariants": "Variantes de TCM Eta",
         "usps": [
           {
@@ -1235,13 +1235,13 @@ window.TRIKNO_PRODUCTS_ES = {
           "RFID para reconocimiento de moho"
         ],
         "applicationCustom": {
-          "title": "MTC Eta",
+          "title": "TCM Eta",
           "subtitle": "Diseñado para líneas de terceros o moldes >650 mm",
           "specsTitle": "Configuración Z/X/CAD",
           "specs": [
             {
               "label": "Tipo de máquina:",
-              "value": "MTC 9 a 96/192"
+              "value": "TCM 9 a 96/192"
             },
             {
               "label": "Eje Z/X e Y:",
@@ -1451,7 +1451,7 @@ window.TRIKNO_PRODUCTS_ES = {
           "specs": [
             {
               "label": "Tipo de máquina:",
-              "value": "MTC 9 al 24/48"
+              "value": "TCM 9 al 24/48"
             },
             {
               "label": "Carrera del pistón:",
@@ -3103,7 +3103,7 @@ window.TRIKNO_PRODUCTS_ES = {
       "specs": [
         {
           "label": "Tipo de máquina:",
-          "value": "MTC 9 al 24/48"
+          "value": "TCM 9 al 24/48"
         },
         {
           "label": "Carrera del pistón:",
@@ -3338,7 +3338,7 @@ window.TRIKNO_PRODUCTS_ES = {
       "specs": [
         {
           "label": "Tipo de máquina:",
-          "value": "MTC 9 al 24/48"
+          "value": "TCM 9 al 24/48"
         },
         {
           "label": "Carrera del pistón:",
@@ -3520,7 +3520,7 @@ window.TRIKNO_PRODUCTS_FR = {
       "specs": [
         {
           "label": "Type de machine :",
-          "value": "MTC 9 ou MTC 9/18"
+          "value": "TCM 9 ou TCM 9/18"
         },
         {
           "label": "Axe Z :",
@@ -3638,7 +3638,7 @@ window.TRIKNO_PRODUCTS_FR = {
     "description": "L'Omega est le déposant de confiance pour les confiseries professionnelles nécessitant un débit plus élevé et des systèmes d'alimentation modulaires.",
     "variantsTitle": "Variantes de conception",
     "variantsText": "Disponible en configurations Single ou Boxer avec tailles de piston variables pour des ganaches délicates jusqu'aux pâtes denses de noisettes.",
-    "diagramTitleUSP": "MTC Omega USP",
+    "diagramTitleUSP": "TCM Omega USP",
     "diagramTitleVariants": "Variantes TCM Oméga",
     "usps": [
       {
@@ -3722,13 +3722,13 @@ window.TRIKNO_PRODUCTS_FR = {
       "Diverses buses et plaques à buses (par exemple buse à rideau, buse pivotante, One Shot, ...)"
     ],
     "applicationCustom": {
-      "title": "MTC Oméga",
+      "title": "TCM Oméga",
       "subtitle": "Petit, maniable, mobile",
       "specsTitle": "Configuration Z",
       "specs": [
         {
           "label": "Type de machine :",
-          "value": "MTC 9 ou MTC 9/18"
+          "value": "TCM 9 ou TCM 9/18"
         },
         {
           "label": "Axe Z :",
@@ -3941,7 +3941,7 @@ window.TRIKNO_PRODUCTS_FR = {
       "specs": [
         {
           "label": "Type de machine :",
-          "value": "MTC 9 à MTC 24/48"
+          "value": "TCM 9 à TCM 24/48"
         },
         {
           "label": "Axe Z :",
@@ -4057,8 +4057,8 @@ window.TRIKNO_PRODUCTS_FR = {
       {
         "key": "standard",
         "label": "Norme",
-        "diagramTitleUSP": "MTC Alpha USP",
-        "diagramTitleVariants": "Variantes alpha de la MTC",
+        "diagramTitleUSP": "TCM Alpha USP",
+        "diagramTitleVariants": "Variantes alpha de la TCM",
         "usps": [
           {
             "id": "axes",
@@ -4154,13 +4154,13 @@ window.TRIKNO_PRODUCTS_FR = {
           "RFID pour la reconnaissance des moisissures"
         ],
         "applicationCustom": {
-          "title": "MTC Alpha",
+          "title": "TCM Alpha",
           "subtitle": "Bien adapté pour la décoration",
           "specsTitle": "Configuration Z/X ou CAO",
           "specs": [
             {
               "label": "Type de machine :",
-              "value": "MTC 9 à 96/192"
+              "value": "TCM 9 à 96/192"
             },
             {
               "label": "Axes Z/X et Y :",
@@ -4353,13 +4353,13 @@ window.TRIKNO_PRODUCTS_FR = {
           "Machine hybride (1 côté chocolat, 1 côté noix) ou machine dédiée aux noix"
         ],
         "applicationCustom": {
-          "title": "Écrou Alpha MTC",
+          "title": "Écrou Alpha TCM",
           "subtitle": "Idéal pour les inclusions",
           "specsTitle": "Configuration Z/X",
           "specs": [
             {
               "label": "Type de machine :",
-              "value": "MTC 9 au 24/48"
+              "value": "TCM 9 au 24/48"
             },
             {
               "label": "Course du piston :",
@@ -4533,8 +4533,8 @@ window.TRIKNO_PRODUCTS_FR = {
       {
         "key": "standard",
         "label": "Norme",
-        "diagramTitleUSP": "MTC Eta USP",
-        "diagramTitleVariants": "Variantes ETA de la MTC",
+        "diagramTitleUSP": "TCM Eta USP",
+        "diagramTitleVariants": "Variantes ETA de la TCM",
         "usps": [
           {
             "id": "axes",
@@ -4641,13 +4641,13 @@ window.TRIKNO_PRODUCTS_FR = {
           "RFID pour la reconnaissance des moisissures"
         ],
         "applicationCustom": {
-          "title": "MTC Eta",
+          "title": "TCM Eta",
           "subtitle": "Conçu pour les lignes ou moules tiers >650 mm",
           "specsTitle": "Configuration Z-/X-/CAD",
           "specs": [
             {
               "label": "Type de machine :",
-              "value": "MTC 9 à 96/192"
+              "value": "TCM 9 à 96/192"
             },
             {
               "label": "Axes Z/X et Y :",
@@ -4851,13 +4851,13 @@ window.TRIKNO_PRODUCTS_FR = {
           "Machine hybride (1 côté chocolat, 1 côté noix) ou machine dédiée aux noix"
         ],
         "applicationCustom": {
-          "title": "MTC Eta Nut",
+          "title": "TCM Eta Nut",
           "subtitle": "Conçu pour les lignes ou moules tiers >650 mm",
           "specsTitle": "Configuration Z-/X-/CAD",
           "specs": [
             {
               "label": "Type de machine :",
-              "value": "MTC 9 au 24/48"
+              "value": "TCM 9 au 24/48"
             },
             {
               "label": "Course du piston :",
@@ -6176,7 +6176,7 @@ window.TRIKNO_PRODUCTS_FR = {
   },
   "elevator": {
     "name": "Ascenseur",
-    "fullName": "Ascenseur MTC",
+    "fullName": "Ascenseur TCM",
     "kicker": "Avec et sans refroidissement",
     "lead": "Principalement utilisé comme tampon ou élévateur pour le retour aérien des moules.",
     "applications": [
@@ -6503,13 +6503,13 @@ window.TRIKNO_PRODUCTS_FR = {
       "Machine hybride (1 côté chocolat, 1 côté noix) ou machine dédiée aux noix"
     ],
     "applicationCustom": {
-      "title": "Écrou Alpha MTC",
+      "title": "Écrou Alpha TCM",
       "subtitle": "Idéal pour les inclusions",
       "specsTitle": "Configuration Z/X",
       "specs": [
         {
           "label": "Type de machine :",
-          "value": "MTC 9 au 24/48"
+          "value": "TCM 9 au 24/48"
         },
         {
           "label": "Course du piston :",
@@ -6738,13 +6738,13 @@ window.TRIKNO_PRODUCTS_FR = {
       "Machine hybride (1 côté chocolat, 1 côté noix) ou machine dédiée aux noix"
     ],
     "applicationCustom": {
-      "title": "MTC Eta Nut",
+      "title": "TCM Eta Nut",
       "subtitle": "Conçu pour les lignes ou moules tiers >650 mm",
       "specsTitle": "Configuration Z-/X-/CAD",
       "specs": [
         {
           "label": "Type de machine :",
-          "value": "MTC 9 au 24/48"
+          "value": "TCM 9 au 24/48"
         },
         {
           "label": "Course du piston :",
