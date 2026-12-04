@@ -1388,15 +1388,26 @@ document.addEventListener('DOMContentLoaded', function () {
         },
         body: JSON.stringify(payload)
       })
-      .then(function (res) { return res.json(); })
-      .then(function (data) {
-        contactForm.reset();
-        if (statusMsg) {
+      .then(function (res) {
+        return res.json().then(function (data) { return { ok: res.ok, data: data }; });
+      })
+      .then(function (result) {
+        var data = result.data || {};
+        if (result.ok && (data.success === true || data.success === 'true')) {
+          contactForm.reset();
+          if (statusMsg) {
+            statusMsg.style.display = 'block';
+            statusMsg.style.background = '#e6f7ef';
+            statusMsg.style.color = '#0e6245';
+            statusMsg.style.border = '1px solid #a3e2c5';
+            statusMsg.innerHTML = 'Merci beaucoup ! Votre message a bien été envoyé à info@trikno.ch.';
+          }
+        } else if (statusMsg) {
           statusMsg.style.display = 'block';
-          statusMsg.style.background = '#e6f7ef';
-          statusMsg.style.color = '#0e6245';
-          statusMsg.style.border = '1px solid #a3e2c5';
-          statusMsg.innerHTML = 'Merci beaucoup ! Votre message a bien été envoyé à info@trikno.ch.';
+          statusMsg.style.background = '#fef2f2';
+          statusMsg.style.color = '#991b1b';
+          statusMsg.style.border = '1px solid #fecaca';
+          statusMsg.textContent = data.message || 'Le message n’a pas pu être envoyé. Veuillez nous contacter directement à info@trikno.ch.';
         }
       })
       .catch(function () {
