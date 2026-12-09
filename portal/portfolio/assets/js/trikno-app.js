@@ -255,7 +255,9 @@
         ? 'assets/pdf/Trikno_company_presentation_german_01-26.pdf'
         : (lang === 'es')
           ? 'assets/pdf/Trikno_company_presentation_spanish_01-26.pdf'
-          : 'assets/pdf/Trikno_company_presentation_english_1-26.pdf';
+          : (lang === 'fr')
+            ? 'assets/pdf/Trikno_company_presentation_french_01-26.pdf'
+            : 'assets/pdf/Trikno_company_presentation_english_1-26.pdf';
       $('#btn-about-presentation').attr('href', presPdf);
       $('#btn-about-presentation').attr('aria-label', t.aboutBtnPresentation || (lang === 'de' ? 'Firmenpräsentation' : 'Company Presentation'));
     }
@@ -601,6 +603,7 @@
     if (rawPdf.indexOf('Trikno_company_presentation_') !== -1) {
       if (currentLang === 'de') return '/assets/pdf/Trikno_company_presentation_german_01-26.pdf';
       if (currentLang === 'es') return '/assets/pdf/Trikno_company_presentation_spanish_01-26.pdf';
+      if (currentLang === 'fr') return '/assets/pdf/Trikno_company_presentation_french_01-26.pdf';
       return '/assets/pdf/Trikno_company_presentation_english_1-26.pdf';
     }
     var isGerman = (currentLang === 'de');

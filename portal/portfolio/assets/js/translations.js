@@ -40,7 +40,7 @@ window.TRIKNO_TRANSLATIONS = {
       },
       {
         "slug": "coldpress",
-        "kicker": "Patentiert – nur bei TRIKNO",
+        "kicker": "Einzigartig – nur bei TRIKNO",
         "title": "ColdPress-Verfahren",
         "desc": "Unser einzigartiges Verfahren für Pralinen, Tafeln, Hohlfiguren, Halbfabrikate im Blister und Schokolade mit Waffeln oder Keksen."
       },
@@ -140,9 +140,9 @@ window.TRIKNO_TRANSLATIONS = {
       },
       {
         "slug": "coldpress",
-        "kicker": "Patented – Only at TRIKNO",
+        "kicker": "Unique – Only at TRIKNO",
         "title": "ColdPress method",
-        "desc": "Our unique patented process for pralines, tablets, hollow figures, blister pre-products, and chocolate with wafers or biscuits."
+        "desc": "Our unique process for pralines, tablets, hollow figures, blister pre-products, and chocolate with wafers or biscuits."
       },
       {
         "slug": "freidressieren",
@@ -235,9 +235,9 @@ window.TRIKNO_TRANSLATIONS = {
       },
       {
         "slug": "coldpress",
-        "kicker": "Patentado – Solo en TRIKNO",
+        "kicker": "Único – Solo en TRIKNO",
         "title": "Método ColdPress",
-        "desc": "Nuestro exclusivo proceso patentado para bombones, tabletas, figuras huecas, blísteres y chocolate con barquillos o galletas."
+        "desc": "Nuestro proceso único para bombones, tabletas, figuras huecas, blísteres y chocolate con barquillos o galletas."
       },
       {
         "slug": "freidressieren",
@@ -330,9 +330,9 @@ window.TRIKNO_TRANSLATIONS = {
       },
       {
         "slug": "coldpress",
-        "kicker": "Breveté – Uniquement chez TRIKNO",
+        "kicker": "Unique – Uniquement chez TRIKNO",
         "title": "Procédé ColdPress",
-        "desc": "Notre procédé exclusif et breveté pour pralines, tablettes, moulages creux, blisters et chocolat avec gaufrettes ou biscuits."
+        "desc": "Notre procédé unique pour pralines, tablettes, moulages creux, blisters et chocolat avec gaufrettes ou biscuits."
       },
       {
         "slug": "freidressieren",
@@ -963,7 +963,7 @@ window.TRIKNO_PRODUCTS_EN = {
       "Small footprint with maximum line performance",
       "High-dynamic servomotors for high cycle rates",
       "Integrated mold heating and belt cleaning",
-      "Patented anti-drip nozzle system"
+      "Precision anti-drip nozzle system"
     ],
     "specs": [
       {
@@ -2171,8 +2171,8 @@ window.TRIKNO_PRODUCTS_EN = {
   },
   "coldpress": {
     "name": "Coldpress System",
-    "kicker": "Patented Stamp Cold-Pressing",
-    "lead": "Patented cold stamp pressing for perfectly uniform, ultra-thin chocolate shells.",
+    "kicker": "Unique Stamp Cold-Pressing",
+    "lead": "Unique cold stamp pressing for perfectly uniform, ultra-thin chocolate shells.",
     "description": "The Coldpress System produces razor-thin, perfectly consistent shells with zero flash and precise wall thickness.",
     "variantsTitle": "Design Variants",
     "variantsText": "Custom tool sets CNC-machined from food-safe alloys with internal liquid chilling down to -15°C.",
@@ -2368,7 +2368,7 @@ window.TRIKNO_PRODUCTS_EN = {
       ]
     },
     "characteristics": [
-      "Patented stamp cooling technology with anti-stick surface",
+      "Unique stamp cooling technology with anti-stick surface",
       "Precise shell thickness from 0.8 mm to 2.5 mm",
       "Zero chocolate waste & no trimming required",
       "Fast tool changeover in under 10 minutes"

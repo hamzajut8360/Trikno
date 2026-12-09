@@ -870,7 +870,7 @@ window.TRIKNO_PRODUCTS = [
       "Kompakter Footprint bei maximaler Linienleistung",
       "Hochdynamische Servomotoren für extreme Taktzahlen",
       "Integrierte Formenwärmung und Bandreinigung",
-      "Patentiertes Düsensystem gegen Nachtropfen"
+      "Präzisions-Düsensystem gegen Nachtropfen"
     ],
     "specs": [
       {
@@ -3244,7 +3244,7 @@ window.TRIKNO_PRODUCTS = [
   {
     "id": "coldpress",
     "name": "Coldpress System",
-    "kicker": "Patentiertes Stempelkaltpressen",
+    "kicker": "Einzigartiges Stempelkaltpressen",
     "category": "Peripheriegeräte",
     "image": "assets/img/Produkte/Coldpress-clean.png",
     "cutoutImage": "assets/img/Produkte/Coldpress-clean.png",
@@ -3266,7 +3266,7 @@ window.TRIKNO_PRODUCTS = [
         "title": "TRIKNO ColdPress 2.0 Lab"
       }
     ],
-    "lead": "Das patentierte Stempelkaltpressen für perfekt gleichmässige, ultradünne Schokoladenschalen.",
+    "lead": "Das einzigartige Stempelkaltpressen für perfekt gleichmässige, ultradünne Schokoladenschalen.",
     "description": "Das ColdPress-System von TRIKNO setzt weltweite Massstäbe in der Herstellung makelloser Schalen. Es ermöglicht ultradünne Wandstärken bei absolut homogener Schokoladenverteilung.",
     "variantsTitle": "Ausführungs-Varianten",
     "variantsText": "Vom Einzelstempel für Confiserien bis zu gekühlten Mehrfachstempel-Werkzeugen für industrielle Formenförderer.",
@@ -3663,7 +3663,14 @@ window.TRIKNO_PRODUCTS = [
     "cutoutImage": "assets/img/Produkte/spinner-clean.png?v=20261206_clean2",
     "diagramImage": "assets/img/Produkte/spinner-clean.png?v=20261206_clean2",
     "pdf": "/assets/pdf/TSM-Schleuder_Technisches Datenblatt.pdf",
-    "video": "assets/media/products/Swivel nozzle and transfer sheets.MOV",
+    "video": "https://www.youtube.com/playlist?list=PLUHLEZr5zGuE",
+    "youtubePlaylist": "https://www.youtube.com/playlist?list=PLUHLEZr5zGuE",
+    "youtubeVideos": [
+      {
+        "id": "TQMJnU2VIls",
+        "title": "Trikno Spinner"
+      }
+    ],
     "lead": "Kompakte Schleuder für eine homogene Schokoladenverteilung von bis zu 24 Hohlformen.",
     "description": "Der Spinner schleudert gefüllte Hohlformen in mehreren Rotationsachsen, sodass sich die Schokolade absolut gleichmässig an der Forminnenwand verteilt.",
     "variantsTitle": "Ausführungs-Varianten",
@@ -4824,9 +4831,17 @@ window.TRIKNO_PRODUCTS = [
     "name": "Stick feeder",
     "kicker": "Für Schokoladen-Lollis",
     "category": "Peripheriegeräte",
-    "image": "assets/img/Produkte/Stick-feeder.jpg",
-    "cutoutImage": "assets/img/Produkte/Stick-feeder.jpg",
+    "image": "assets/img/Produkte/Stick-feeder-clean.png?v=20261209_fr",
+    "cutoutImage": "assets/img/Produkte/Stick-feeder-clean.png?v=20261209_fr",
     "pdfPending": true,
+    "video": "https://youtube.com/playlist?list=PLd992Rv1SDbA&si=u5qo5EShjQgyjEvj",
+    "youtubePlaylist": "https://youtube.com/playlist?list=PLd992Rv1SDbA&si=u5qo5EShjQgyjEvj",
+    "youtubeVideos": [
+      {
+        "id": "To7W1xN6L_Y",
+        "title": "Lolly Stick Feeder 21 Trikno"
+      }
+    ],
     "lead": "Für das effiziente, personalfreie Einlegen von Lolli-Stielen in die Formen ohne Produktionsunterbrüche.",
     "description": "Für das effiziente, personalfreie Einlegen von Lolli-Stielen in die Formen ohne Produktionsunterbrüche.",
     "variantsTitle": "Varianten",

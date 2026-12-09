@@ -580,7 +580,7 @@ window.TRIKNO_PRODUCTS_ES = {
       "Tamaño reducido con máximo rendimiento de línea",
       "Servomotores de alta dinámica para altas tasas de ciclos",
       "Calentamiento de molde y limpieza de cinta integrados",
-      "Sistema de boquilla antigoteo patentado."
+      "Sistema de boquilla antigoteo de precisión."
     ],
     "specs": [
       {
@@ -1788,8 +1788,8 @@ window.TRIKNO_PRODUCTS_ES = {
   },
   "coldpress": {
     "name": "Sistema de prensado en frío",
-    "kicker": "Prensado en frío con sello patentado",
-    "lead": "Prensado en frío patentado para una cobertura de chocolate ultrafina y perfectamente uniforme.",
+    "kicker": "Prensado en frío único",
+    "lead": "Prensado en frío único para una cobertura de chocolate ultrafina y perfectamente uniforme.",
     "description": "El sistema Coldpress produce cáscaras finas como una navaja, perfectamente consistentes, sin rebabas y con un espesor de pared preciso.",
     "variantsTitle": "Variantes de diseño",
     "variantsText": "Juegos de herramientas personalizados mecanizados por CNC a partir de aleaciones aptas para alimentos con refrigeración líquida interna hasta -15 °C.",
@@ -1985,7 +1985,7 @@ window.TRIKNO_PRODUCTS_ES = {
       ]
     },
     "characteristics": [
-      "Tecnología patentada de enfriamiento de sellos con superficie antiadherente.",
+      "Tecnología única de enfriamiento de sellos con superficie antiadherente.",
       "Espesor de carcasa preciso de 0,8 mm a 2,5 mm",
       "Cero desperdicio de chocolate y no es necesario recortarlo",
       "Cambio rápido de herramienta en menos de 10 minutos"
@@ -3986,7 +3986,7 @@ window.TRIKNO_PRODUCTS_FR = {
       "Faible encombrement avec des performances de ligne maximales",
       "Servomoteurs hautement dynamiques pour des cadences élevées",
       "Chauffage du moule et nettoyage des bandes intégrés",
-      "Système de buse anti-goutte breveté"
+      "Système de buse anti-goutte de précision"
     ],
     "specs": [
       {
@@ -5194,8 +5194,8 @@ window.TRIKNO_PRODUCTS_FR = {
   },
   "coldpress": {
     "name": "Système de pression à froid",
-    "kicker": "Timbre breveté pressé à froid",
-    "lead": "Pressage à froid breveté pour des coques de chocolat ultra fines et parfaitement uniformes.",
+    "kicker": "Pressage à froid unique",
+    "lead": "Pressage à froid unique pour des coques de chocolat ultra fines et parfaitement uniformes.",
     "description": "Le système Coldpress produit des coques ultra fines et parfaitement homogènes, sans éclat et avec une épaisseur de paroi précise.",
     "variantsTitle": "Variantes de conception",
     "variantsText": "Ensembles d'outils personnalisés usinés CNC à partir d'alliages de qualité alimentaire avec refroidissement interne du liquide jusqu'à -15°C.",
@@ -5391,7 +5391,7 @@ window.TRIKNO_PRODUCTS_FR = {
       ]
     },
     "characteristics": [
-      "Technologie brevetée de refroidissement des tampons avec surface antiadhésive",
+      "Technologie unique de refroidissement des tampons avec surface antiadhésive",
       "Épaisseur précise de la coque de 0,8 mm à 2,5 mm",
       "Zéro déchet de chocolat et aucune coupe requise",
       "Changement d'outil rapide en moins de 10 minutes"
@@ -6175,8 +6175,8 @@ window.TRIKNO_PRODUCTS_FR = {
     ]
   },
   "elevator": {
-    "name": "Ascenseur",
-    "fullName": "Ascenseur TCM",
+    "name": "Elevateur",
+    "fullName": "TCM Elevateur",
     "kicker": "Avec et sans refroidissement",
     "lead": "Principalement utilisé comme tampon ou élévateur pour le retour aérien des moules.",
     "applications": [
