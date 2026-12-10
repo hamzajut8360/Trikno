@@ -2,6 +2,7 @@
 (function () {
   const SESSION_KEY = 'trikno_portal_user';
   const DYNAMIC_USERS_KEY = 'trikno_portal_dynamic_users';
+  const DELETED_USERS_KEY = 'trikno_portal_deleted_users';
 
   // Helper: Get dynamically added users from storage
   function getDynamicUsers() {
@@ -17,14 +18,33 @@
     localStorage.setItem(DYNAMIC_USERS_KEY, JSON.stringify(users));
   }
 
+  // Helper: Track deleted seed/initial accounts so they stay removed
+  function getDeletedUsers() {
+    try {
+      const data = localStorage.getItem(DELETED_USERS_KEY);
+      return data ? JSON.parse(data) : [];
+    } catch (e) {
+      return [];
+    }
+  }
+
+  function saveDeletedUsers(emails) {
+    localStorage.setItem(DELETED_USERS_KEY, JSON.stringify(emails));
+  }
+
   // Combined accounts list
   function getAllAccounts() {
     const initial = window.TRIKNO_INITIAL_ACCOUNTS || [];
     const dynamic = getDynamicUsers();
-    // Dynamic users take precedence if email overlaps
+    const deletedEmails = new Set(getDeletedUsers().map(e => e.toLowerCase()));
+    // Dynamic users take precedence if email overlaps; deleted users are excluded
     const dynamicEmails = new Set(dynamic.map(u => u.email.toLowerCase()));
-    const filteredInitial = initial.filter(u => !dynamicEmails.has(u.email.toLowerCase()));
-    return [...filteredInitial, ...dynamic];
+    const filteredInitial = initial.filter(u => {
+      const em = u.email.toLowerCase();
+      return !dynamicEmails.has(em) && !deletedEmails.has(em);
+    });
+    const filteredDynamic = dynamic.filter(u => !deletedEmails.has(u.email.toLowerCase()));
+    return [...filteredInitial, ...filteredDynamic];
   }
 
   // Generate strong random password
@@ -50,6 +70,11 @@
 
     if (!email || !password) {
       return { success: false, message: (window.TriknoI18n ? window.TriknoI18n.t("errEmpty") : "Bitte geben Sie E-Mail und Passwort ein.") };
+    }
+
+    const deletedEmails = new Set(getDeletedUsers().map(e => e.toLowerCase()));
+    if (deletedEmails.has(email)) {
+      return { success: false, message: (window.TriknoI18n ? window.TriknoI18n.t("errInvalid") : "Ungültige E-Mail oder falsches Passwort.") };
     }
 
     // 1. Try Live Firebase Cloud Auth
@@ -141,6 +166,10 @@
 
     saveDynamicUsers(dynamic);
 
+    // If this email was previously deleted, restore it
+    const deleted = getDeletedUsers().filter(e => e.toLowerCase() !== email);
+    saveDeletedUsers(deleted);
+
     // Also register in Live Firebase Cloud Auth
     let fbSuccess = false;
     if (window.firebase && window.firebase.auth && window.TRIKNO_FIREBASE_CONFIG) {
@@ -167,9 +196,18 @@
 
   function deleteUser(email) {
     email = (email || '').trim().toLowerCase();
+    if (!email) return { success: false };
+
     let dynamic = getDynamicUsers();
     dynamic = dynamic.filter(u => u.email.toLowerCase() !== email);
     saveDynamicUsers(dynamic);
+
+    const deleted = getDeletedUsers();
+    if (!deleted.some(e => e.toLowerCase() === email)) {
+      deleted.push(email);
+      saveDeletedUsers(deleted);
+    }
+
     return { success: true };
   }
 
