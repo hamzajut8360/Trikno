@@ -1107,11 +1107,10 @@ img, video, iframe {
         <h2>Envíenos un mensaje</h2>
         <p>Cuéntenos brevemente sobre su proyecto o requisitos de producción; nuestro equipo le responderá a la brevedad.</p>
       </div>
-      <form class="contact-panel-form" id="contact-form" action="https://formsubmit.co/info@trikno.ch" method="POST">
+      <form class="contact-panel-form" id="contact-form" action="https://formsubmit.co/sales@trikno.ch" method="POST">
         <input type="hidden" name="_subject" value="Nueva consulta de contacto a través del sitio web de TRIKNO">
         <input type="hidden" name="_captcha" value="false">
         <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_cc" value="sales@trikno.ch">
         <div class="contact-form-row">
           <input required type="text" name="Nombre" placeholder="Nombre">
           <input required type="text" name="Apellidos" placeholder="Apellidos">
@@ -1446,7 +1445,7 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
-  /* Contact form handling -> info@trikno.ch */
+  /* Contact form handling -> sales@trikno.ch */
   var contactForm = document.getElementById('contact-form');
   if (contactForm) {
     contactForm.addEventListener('submit', function (e) {
@@ -1462,7 +1461,7 @@ document.addEventListener('DOMContentLoaded', function () {
       var payload = {};
       formData.forEach(function (value, key) { payload[key] = value; });
 
-      fetch('https://formsubmit.co/ajax/info@trikno.ch', {
+      fetch('https://formsubmit.co/ajax/sales@trikno.ch', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -1482,14 +1481,14 @@ document.addEventListener('DOMContentLoaded', function () {
             statusMsg.style.background = '#e6f7ef';
             statusMsg.style.color = '#0e6245';
             statusMsg.style.border = '1px solid #a3e2c5';
-            statusMsg.innerHTML = '¡Muchas gracias! Su mensaje ha sido enviado con éxito a info@trikno.ch.';
+            statusMsg.innerHTML = '¡Muchas gracias! Su mensaje ha sido enviado con éxito a sales@trikno.ch.';
           }
         } else if (statusMsg) {
           statusMsg.style.display = 'block';
           statusMsg.style.background = '#fef2f2';
           statusMsg.style.color = '#991b1b';
           statusMsg.style.border = '1px solid #fecaca';
-          statusMsg.textContent = data.message || 'No se pudo enviar el mensaje. Por favor contáctenos directamente en info@trikno.ch.';
+          statusMsg.textContent = data.message || 'No se pudo enviar el mensaje. Por favor contáctenos directamente en sales@trikno.ch.';
         }
       })
       .catch(function () {

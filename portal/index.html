@@ -117,6 +117,46 @@ img { max-width: 100%; display: block; }
 .btn-nav-logout:hover {
   background: var(--orange); color: #fff;
 }
+@media (max-width: 768px) {
+  .site-header {
+    position: relative;
+    padding: 12px 12px 0;
+  }
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    border-radius: 16px;
+    padding: 12px 14px;
+  }
+  .brand img {
+    height: 30px;
+  }
+  .header-actions {
+    width: 100%;
+    gap: 6px;
+    justify-content: flex-start;
+  }
+  .user-badge {
+    font-size: 0.76rem;
+    padding: 5px 10px;
+    max-width: 100%;
+  }
+  .user-badge #user-display {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 190px;
+  }
+  .lang-btn, .btn-nav-admin, .btn-nav-logout {
+    font-size: 0.76rem;
+    padding: 6px 11px;
+  }
+  .lang-menu {
+    left: 0;
+    right: auto;
+  }
+}
 
 /* Page Hero */
 .app-hero {
