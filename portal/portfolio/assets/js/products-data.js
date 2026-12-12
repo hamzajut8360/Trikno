@@ -1945,7 +1945,7 @@ window.TRIKNO_PRODUCTS = [
     "category": "Giessmaschinen",
     "image": "assets/img/Produkte/eta-clean.png",
     "cutoutImage": "assets/img/Produkte/eta-clean.png",
-    "diagramImage": "assets/img/Produkte/Alpha X HD 48-96-30-2-clean.png",
+    "diagramImage": "assets/img/Produkte/eta-clean.png",
     "pdf": "/assets/pdf/TCM-Eta_Technisches Datenblatt.pdf",
     "video": "https://youtube.com/playlist?list=PLcO9KNasv7nc&si=I21yvuoHIpd26hfI",
     "youtubePlaylist": "https://youtube.com/playlist?list=PLcO9KNasv7nc&si=I21yvuoHIpd26hfI",
@@ -1959,7 +1959,7 @@ window.TRIKNO_PRODUCTS = [
         "key": "standard",
         "label": "Standard",
         "pdf": "/assets/pdf/TCM-Eta_Technisches Datenblatt.pdf",
-        "diagramImage": "assets/img/Produkte/Alpha X HD 48-96-30-2-clean.png",
+        "diagramImage": "assets/img/Produkte/eta-clean.png",
         "diagramTitleUSP": "TCM Eta USP's",
         "diagramTitleVariants": "TCM Eta Varianten",
         "usps": [
@@ -2278,7 +2278,7 @@ window.TRIKNO_PRODUCTS = [
             "title": "Nut Retrofit W&D"
           }
         ],
-        "diagramImage": "assets/img/Produkte/Alpha X HD 48-96-30-2-clean.png",
+        "diagramImage": "assets/img/Produkte/eta-clean.png",
         "diagramTitleUSP": "TCM Eta Nuss USP's",
         "diagramTitleVariants": "TCM Eta Nuss Varianten",
         "usps": [
@@ -2655,7 +2655,7 @@ window.TRIKNO_PRODUCTS = [
     "category": "Giessmaschinen",
     "image": "assets/img/Produkte/eta-clean.png",
     "cutoutImage": "assets/img/Produkte/eta-clean.png",
-    "diagramImage": "assets/img/Produkte/Alpha X HD 48-96-30-2-clean.png",
+    "diagramImage": "assets/img/Produkte/eta-clean.png",
     "pdf": "/assets/pdf/TCM-Eta Nuss_Technisches Datenblatt.pdf",
     "video": "https://www.youtube.com/playlist?list=PLZe4gwsxU_HQ",
     "youtubePlaylist": "https://www.youtube.com/playlist?list=PLZe4gwsxU_HQ",
