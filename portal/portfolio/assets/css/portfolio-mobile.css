@@ -523,7 +523,7 @@
 
   .about-page-action {
     display: grid !important;
-    grid-template-columns: repeat(2, 1fr) !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     gap: 8px !important;
     width: 100% !important;
     margin-top: 12px !important;
@@ -532,6 +532,8 @@
   .about-page-action button,
   .about-page-action a {
     width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
     min-height: 44px !important;
     height: auto !important;
     padding: 10px 8px !important;
@@ -542,6 +544,7 @@
     box-sizing: border-box !important;
     border-radius: 999px !important;
     white-space: normal !important;
+    overflow-wrap: break-word !important;
     line-height: 1.25 !important;
     display: inline-flex !important;
     align-items: center !important;
