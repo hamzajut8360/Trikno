@@ -925,4 +925,139 @@
     padding: 7px 11px !important;
     font-size: 11px !important;
   }
+
+  /* 8. INTERACTIVE DIAGRAM TABS (DESKTOP-STYLE 3-COLUMN SCALED FOR MOBILE) */
+  .trikno-diagram-view {
+    padding: 10px 0 95px !important;
+    height: auto !important;
+    min-height: calc(100vh - 54px) !important;
+    overflow-x: hidden !important;
+    overflow-y: visible !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .diagram-header {
+    padding: 0 12px !important;
+    margin-bottom: 10px !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 8px !important;
+    text-align: center !important;
+  }
+
+  .diagram-heading {
+    font-size: clamp(19px, 5.4vw, 24px) !important;
+    line-height: 1.2 !important;
+    text-align: center !important;
+    margin: 0 !important;
+  }
+
+  .diagram-canvas {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1fr) !important;
+    align-items: center !important;
+    gap: 6px !important;
+    padding: 8px 6px 20px !important;
+    width: 100% !important;
+    max-width: 100vw !important;
+    box-sizing: border-box !important;
+    min-height: 0 !important;
+    position: relative !important;
+  }
+
+  .diagram-lines-svg {
+    display: block !important;
+  }
+
+  .diagram-dots-overlay {
+    display: block !important;
+  }
+
+  .diagram-center-visual {
+    order: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-sizing: border-box !important;
+  }
+
+  .diagram-machine-img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: 46vh !important;
+    object-fit: contain !important;
+    display: block !important;
+  }
+
+  .diagram-dot {
+    width: 16px !important;
+    height: 16px !important;
+  }
+
+  .diagram-dot .dot-core {
+    width: 8px !important;
+    height: 8px !important;
+    border-width: 1.5px !important;
+  }
+
+  .diagram-dot .dot-pulse {
+    width: 16px !important;
+    height: 16px !important;
+  }
+
+  .diagram-cards-col,
+  .diagram-cards-left,
+  .diagram-cards-right,
+  .diagram-cards-col.is-compact-col {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 6px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .diagram-card {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    padding: 6px 7px !important;
+    border-radius: 8px !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+  }
+
+  .diagram-card-title {
+    font-size: 9.5px !important;
+    line-height: 1.2 !important;
+    white-space: normal !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+    hyphens: none !important;
+  }
+
+  .diagram-card-desc {
+    font-size: 8.5px !important;
+    line-height: 1.25 !important;
+    white-space: normal !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+    hyphens: none !important;
+  }
+
+  .options-grid-layout {
+    padding: 0 12px 90px !important;
+    gap: 14px !important;
+  }
 }
