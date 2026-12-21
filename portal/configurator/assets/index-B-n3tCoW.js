@@ -4258,7 +4258,7 @@ void main() {
           <i class="fa fa-search"></i>
           <p>${Q(`noComponentsFound`,Z.language)}</p>
         </div>
-      `:e.forEach(e=>{let t=document.createElement(`div`);t.className=`component-card`;let n=!1;e.excluded&&e.excluded.and&&(n=e.excluded.and.every(e=>{let t=Object.values(e)[0];return t&&t[1]!==Z.mouldWidth})),t.innerHTML=`
+      `:e.forEach(e=>{let t=document.createElement(`div`);t.className=`component-card`;let n=function r(x){if(!x||typeof x!=`object`)return!1;if(x.and)return x.and.every(r);if(x.or)return x.or.some(r);let i=a=>a===`$values.67050ec6b2191d849e99f726`?Z.mouldWidth:a===`$values.67050eca9c5eda9d0a747895`?Z.mouldLength:a===`$values.67050f02b619a5357af1f920`?Z.conveyorHeight:a;return x[`!=`]?i(x[`!=`][0])!==i(x[`!=`][1]):x[`==`]?i(x[`==`][0])===i(x[`==`][1]):!1}(e.excluded);t.innerHTML=`
         <div class="card-header">
           <span class="cat-pill">${this.getCategoryCode(e.category)}</span>
           ${n?`<span class="warn-pill" title="${Q(`incompatibleTooltip`,Z.language)}"><i class="fa fa-info-circle"></i> ${Q(`incompatible`,Z.language)}</span>`:``}
