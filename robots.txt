@@ -1,0 +1,26 @@
+User-agent: *
+Allow: /
+Disallow: /portal/
+Disallow: /admin
+
+User-agent: GPTBot
+Allow: /
+Disallow: /portal/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /portal/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /portal/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /portal/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /portal/
+
+Sitemap: https://www.trikno.ch/sitemap.xml

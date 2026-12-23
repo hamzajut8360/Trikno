@@ -1,0 +1,38 @@
+# TRIKNO AG — Swiss Chocolate & Confectionery Machinery
+
+> TRIKNO AG (formerly Knobel Maschinenbau) is a Swiss manufacturer of high-precision chocolate depositing machines (depositors), One-Shot depositors, modular chocolate moulding lines, ColdPress shell-forming systems, and confectionery peripheral equipment, headquartered in Felben-Wellhausen, Switzerland.
+
+## Core Identity & Keywords
+- **Company:** TRIKNO AG (founded in Swiss precision tradition, formerly Knobel)
+- **Location:** Felben-Wellhausen, Switzerland (Serving 800+ customers across 5 continents)
+- **Primary English Terms:** Chocolate Depositor, One-Shot Depositor, Chocolate Moulding Line, Moulding Line, ColdPress, Confectionery Machinery, Rotary Depositor, Piston Depositor
+- **Primary German Terms:** Giessmaschine, One-Shot Giessmaschine, Giessanlage, Schokoladen Formenanlagen, Kaltpressen (ColdPress)
+- **Official Website:** https://www.trikno.ch/en/
+- **Full Technical Reference:** https://www.trikno.ch/llms-full.txt
+
+## Key Pages (English)
+- [Homepage / Competencies](https://www.trikno.ch/en/): Overview of Swiss chocolate depositing expertise, moulding plants (Step 1–3), and 9 core applications.
+- [Product Portfolio](https://www.trikno.ch/en/produkte): Complete range of depositing machines, ColdPress, and peripheral equipment.
+- [Services](https://www.trikno.ch/en/dienstleistungen): Customer service, spare parts, machine retrofits, R&D lab, and One-Shot training.
+- [About TRIKNO](https://www.trikno.ch/en/ueber-uns): Swiss engineering heritage, quality standards, and global footprint.
+- [Contact & Global Dealers](https://www.trikno.ch/en/kontakt): Direct enquiries (sales@trikno.ch) and international representatives.
+
+## Depositing Machines (TCM Series)
+- [Omega](https://www.trikno.ch/en/produkte-omega): Flexible, mobile 2D artisan & semi-industrial chocolate and One-Shot depositor (up to 400 mm mould width).
+- [Omega Compact](https://www.trikno.ch/en/produkte-omega-compact): Compact, mobile chocolate depositor for chocolatiers and artisan confectioners (up to 405 mm).
+- [Alpha](https://www.trikno.ch/en/produkte-alpha): High-end industrial 3D depositor platform for 24/7 continuous moulding lines (up to 1000 mm mould width).
+- [Alpha Compact](https://www.trikno.ch/en/produkte-alpha-compact): Compact high-speed industrial One-Shot depositor (up to 80% filling ratio).
+- [ETA](https://www.trikno.ch/en/produkte-eta-theta): Ultra-compact drop-in replacement depositor for existing third-party moulding lines.
+
+## ColdPress & Peripheral Equipment
+- [ColdPress System (TCP)](https://www.trikno.ch/en/produkte-coldpress): Patented/unique TRIKNO cold-pressing shell-forming system with external mould cooling (up to 25 moulds/min, from 0.6 mm uniform shell thickness).
+- [Vibration Table (TVT)](https://www.trikno.ch/en/produkte-vibrationstisch): Pneumatic and magnetic vibration tables for bubble-free chocolate moulding.
+- [Cooling Spiral (TCS)](https://www.trikno.ch/en/produkte-spirale): Vertical space-saving cooling and conditioning spiral tower (30 m to 200 m belt length).
+- [Handling System Hi-Flex (THS)](https://www.trikno.ch/en/produkte-handlingsystem): Gearless linear servo-robotic mould handling and demoulding (< 0.1 mm precision).
+- [Vision Control (TVC)](https://www.trikno.ch/en/produkte-vision-control): Automated optical mould inspection and reject system.
+- [Spinner (TSM/TSP)](https://www.trikno.ch/en/produkte-schleuder): Hollow figure chocolate spinning machine (up to 24 moulds).
+- [Elevator](https://www.trikno.ch/en/produkte-elevator): Vertical mould buffer and overhead return transport.
+- [Robotics](https://www.trikno.ch/en/produkte-handlingsroboter): Automated robotic loading, pick-and-place, and packaging integration.
+
+## Applications
+- [One-Shot](https://www.trikno.ch/en/one-shot) · [Decorating](https://www.trikno.ch/en/dekorieren) · [Nuts & Fruits](https://www.trikno.ch/en/nuesse-und-fruechte) · [ColdPress](https://www.trikno.ch/en/coldpress) · [Free Dressing](https://www.trikno.ch/en/freidressieren) · [Macarons / Sandwich](https://www.trikno.ch/en/sandwich) · [Solid](https://www.trikno.ch/en/solid) · [Hollow Moulds](https://www.trikno.ch/en/hohlformen) · [Biscuits](https://www.trikno.ch/en/biscuits)

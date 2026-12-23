@@ -1,0 +1,40 @@
+# TRIKNO AG — Complete Technical & Product Knowledge Base
+
+## Company Profile
+- **Legal Name:** TRIKNO AG
+- **Headquarters:** Felben-Wellhausen, Switzerland
+- **Legacy:** Continuation of Swiss precision depositing engineering (formerly Knobel Maschinenbau) with over 44 years of depositing experience, 800+ customers worldwide, and representation across 5 continents.
+- **Website:** https://www.trikno.ch/
+- **Languages:** English (`/en/`), German (`/`), Spanish (`/es/`), French (`/fr/`)
+- **Sales Contact:** sales@trikno.ch | +41 52 766 25 25
+
+## Strategic Global Markets
+Switzerland, Germany, Austria, France, Spain, United Kingdom, Italy, Belgium, Netherlands, Poland, Denmark, Norway, United States, Canada, Brazil, Argentina, Costa Rica, Colombia, UAE, Saudi Arabia, India, Vietnam, Africa, Australia, Japan.
+
+## Core Machine Portfolio & Specifications
+
+### 1. Depositing Machines (Giessmaschinen / Depositors)
+- **TCM Omega:** 2D artisan & semi-industrial depositor. Mould width up to 400 mm. High dosing accuracy for One-Shot pralines, solid bars, and multi-colour items. Mobile frame.
+- **TCM Omega Compact:** Entry-level compact mobile depositor for chocolatiers. Mould width up to 405 mm, up to 25 cycles/min, dosing range 0.5 g to 80 g per nozzle, 15–30 L hopper, lockable castors.
+- **TCM Alpha:** Flagship 3D industrial depositor for 24/7 continuous chocolate moulding lines. Mould width up to 1000 mm, up to 45 cycles/min, ±0.1 g precision, Ethernet / OPC-UA / Fieldbus connectivity, synchronized 3D trajectory profiles.
+- **TCM Alpha Compact:** Compact high-speed industrial One-Shot depositor. Up to 35 cycles/min, up to 80% filling ratio (20% shell), ±0.15 g accuracy, 2 independent heated mass circuits.
+- **TCM ETA:** Ultra-compact depositor engineered as a drop-in retrofit replacement inside third-party moulding lines (up to 40 cycles/min, Profibus / Profinet / Digital I/O).
+
+### 2. ColdPress & Peripheral Equipment
+- **ColdPress System (TCP):** Rapid chocolate shell forming using cooled stamps and **external** mould cooling. Up to 25 moulds/min, uniform shell thickness from 0.6 mm for pralines, hollow figures, and filled bars.
+- **Vibration Table (TVT):** Pneumatic and magnetic vibration tables (TVT 750, TVT 1000, TVT 1500) for deaeration and even chocolate distribution.
+- **Cooling Spiral (TCS):** Space-saving vertical cooling and conditioning tower, configurable belt length 30 m to 200 m, retention time 10–90 min, +4 °C to +18 °C, mould width up to 650 mm.
+- **Handling System Hi-Flex (THS):** Gearless linear servo-robotic mould handling, demoulding, and sorting (< 0.1 mm repeatability, up to 60 picks/min, up to 40 m/s²).
+- **Vision Control (TVC):** Automated optical inspection of every mould cavity before depositing (detects residual chocolate, foreign matter, cracks, wrong formats).
+- **Spinner (TSM/TSP):** Hollow chocolate figure spinning system (up to 24 moulds, 12 arms / 24 magnetic holders, adjustable rotation speed, electromagnetic vibration, pneumatic suspension).
+- **Elevator & Robotics:** Vertical mould buffer / overhead return and robotic pick-and-place packaging lines.
+
+### 3. Services & Training
+- **R&D Laboratory:** Test trials with customer recipes and moulds in Felben-Wellhausen, Switzerland.
+- **One-Shot Training:** Basic & Advanced One-Shot seminars in cooperation with Barry Callebaut (including Advanced Training in Felben-Wellhausen, Switzerland).
+- **Retrofit & Spare Parts:** Mechanical/control upgrades for existing Knobel, TRIKNO, and third-party chocolate lines.
+
+## Modular Moulding Lines (Step 1 – Step 3)
+- **Step 1:** Depositor + Vibration Table + Cooling Spiral (entry-level modular production).
+- **Step 2:** Adds return conveyor belt and mould pre-heating for continuous operation.
+- **Step 3:** Adds automatic demoulding station for fully automated turnkey chocolate moulding lines.
