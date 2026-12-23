@@ -34,9 +34,9 @@
       // User is on an /en/, /es/, or /fr/ page -> persist it
       safeSet(STORAGE_KEY, pageLang);
     } else {
-      // User is on a German root page -> check if they previously chose EN, ES, or FR
-      var saved = safeGet(STORAGE_KEY);
-      if (saved && saved !== 'de' && SUPPORTED[saved]) {
+      // User is on a German root page -> default to English on first visit, or respect saved EN/ES/FR choice
+      var saved = safeGet(STORAGE_KEY) || 'en';
+      if (saved !== 'de' && SUPPORTED[saved]) {
         var p = window.location.pathname || '/';
         var target;
         if (p === '/' || p === '/index' || p === '/index.html') {

@@ -20,7 +20,7 @@
       var saved = localStorage.getItem('trikno_portal_lang') || localStorage.getItem('trikno_site_lang') || localStorage.getItem('trikno_lang');
       if (saved === 'de' || saved === 'en' || saved === 'es' || saved === 'fr') return saved;
     } catch (e) {}
-    return 'de';
+    return 'en';
   }
   var currentLang = detectInitialLang();
 

@@ -369,16 +369,11 @@
       if (document.referrer.includes('/fr/')) return 'fr';
       if (document.referrer.includes('/en/')) return 'en';
     }
-    if (navigator.language) {
-      if (navigator.language.startsWith('es')) return 'es';
-      if (navigator.language.startsWith('fr')) return 'fr';
-      if (navigator.language.startsWith('en')) return 'en';
-    }
-    return 'de';
+    return 'en';
   }
 
   function setLang(lang) {
-    if (!SUPPORTED_LANGS.includes(lang)) lang = 'de';
+    if (!SUPPORTED_LANGS.includes(lang)) lang = 'en';
     localStorage.setItem(LANG_KEY, lang);
     localStorage.setItem('trikno_site_lang', lang);
     try {
