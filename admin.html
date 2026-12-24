@@ -1118,7 +1118,7 @@ img, video, iframe {
 
         <div style="display:flex; gap:24px; align-items:center; flex-wrap:wrap;">
           <div style="width:140px; height:120px; background:var(--bg-main); border:1px solid var(--line); border-radius:14px; display:flex; align-items:center; justify-content:center; overflow:hidden;">
-            <img id="dash-active-img" src="assets/img/Produkte/Omega Compact.png" style="max-height:85%; object-fit:contain;" alt="Maschine">
+            <img id="dash-active-img" src="assets/img/Produkte/Omega-Compact.png" style="max-height:85%; object-fit:contain;" alt="Maschine">
           </div>
           <div style="flex:1;">
             <h3 id="dash-active-name" style="font-size:1.4rem; color:var(--ink); margin-bottom:4px;">Omega Compact</h3>
@@ -1184,10 +1184,10 @@ img, video, iframe {
             <label class="form-label">Hauptbild der Maschine</label>
             <div class="image-upload-wrapper">
               <div class="image-thumb-preview">
-                <img id="preview-m-img" src="assets/img/Produkte/Omega Compact.png" alt="Vorschau">
+                <img id="preview-m-img" src="assets/img/Produkte/Omega-Compact.png" alt="Vorschau">
               </div>
               <div class="upload-controls">
-                <input type="text" class="form-input" id="inp-m-img" placeholder="assets/img/Produkte/Omega Compact.png">
+                <input type="text" class="form-input" id="inp-m-img" placeholder="assets/img/Produkte/Omega-Compact.png">
                 <div style="display:flex; gap:10px; align-items:center;">
                   <input type="file" id="file-m-img" accept="image/*" style="display:none;" onchange="handleFileUpload(this, 'inp-m-img', 'preview-m-img')">
                   <button type="button" class="btn btn-outline" onclick="document.getElementById('file-m-img').click();">
@@ -1249,7 +1249,7 @@ img, video, iframe {
           <!-- Left: Canvas / Click to place pin -->
           <div class="placer-canvas-card">
             <div class="placer-canvas-box" id="placer-box" onclick="handleCanvasClick(event)">
-              <img id="placer-img" class="placer-canvas-img" src="assets/img/Produkte/Omega Compact.png" alt="Maschine">
+              <img id="placer-img" class="placer-canvas-img" src="assets/img/Produkte/Omega-Compact.png" alt="Maschine">
               <div id="placer-pins-container">
                 <!-- Pins rendered here -->
               </div>
@@ -1543,7 +1543,7 @@ img, video, iframe {
     document.getElementById('stat-count-variants').textContent = (m.variants || []).length;
     document.getElementById('stat-count-apps').textContent = (m.applications || []).length;
 
-    document.getElementById('dash-active-img').src = m.image || 'assets/img/Produkte/Omega Compact.png';
+    document.getElementById('dash-active-img').src = m.image || 'assets/img/Produkte/Omega-Compact.png';
     document.getElementById('dash-active-name').textContent = m.name;
     document.getElementById('dash-active-kicker').textContent = m.kicker || '';
     document.getElementById('dash-active-desc').textContent = m.description || '';
@@ -1556,7 +1556,7 @@ img, video, iframe {
       card.style.cssText = 'background:#fff; border:1px solid var(--line); border-radius:14px; padding:16px; display:flex; align-items:center; gap:14px;';
       card.innerHTML = `
         <div style="width:60px; height:60px; background:var(--bg-main); border-radius:10px; display:flex; align-items:center; justify-content:center; overflow:hidden;">
-          <img src="${item.image || 'assets/img/Produkte/Omega Compact.png'}" style="max-height:80%; object-fit:contain;">
+          <img src="${item.image || 'assets/img/Produkte/Omega-Compact.png'}" style="max-height:80%; object-fit:contain;">
         </div>
         <div style="flex:1;">
           <strong style="font-family:'Poppins',sans-serif; color:var(--ink);">${escapeHtml(item.name)}</strong>
@@ -1590,7 +1590,7 @@ img, video, iframe {
     document.getElementById('inp-m-desc').value = m.description || '';
     document.getElementById('inp-m-long-desc').value = m.longDescription || '';
     document.getElementById('inp-m-img').value = m.image || '';
-    document.getElementById('preview-m-img').src = m.image || 'assets/img/Produkte/Omega Compact.png';
+    document.getElementById('preview-m-img').src = m.image || 'assets/img/Produkte/Omega-Compact.png';
     document.getElementById('inp-m-video').value = m.videoUrl || '';
     document.getElementById('inp-m-datasheet').value = m.datasheetUrl || '';
 
@@ -1655,7 +1655,7 @@ img, video, iframe {
   // 8. Features & Hotspots Editor
   function renderFeatures() {
     const m = getActiveMachine();
-    document.getElementById('placer-img').src = m.image || 'assets/img/Produkte/Omega Compact.png';
+    document.getElementById('placer-img').src = m.image || 'assets/img/Produkte/Omega-Compact.png';
     const pinsContainer = document.getElementById('placer-pins-container');
     const listEditor = document.getElementById('features-list-editor');
     pinsContainer.innerHTML = '';
@@ -1928,7 +1928,7 @@ img, video, iframe {
       card.className = 'item-entry-card';
       card.innerHTML = `
         <div style="width:70px; height:60px; border-radius:10px; overflow:hidden; background:var(--bg-main); border:1px solid var(--line); flex-shrink:0;">
-          <img src="${a.image || 'assets/img/Applikationen/One-Shot.jpg'}" style="width:100%; height:100%; object-fit:cover;">
+          <img src="${a.image || 'assets/img/Applikationen/One-Shot.webp'}" style="width:100%; height:100%; object-fit:cover;">
         </div>
         <div class="item-entry-left">
           <h4>${escapeHtml(a.title)} ${a.subtitle ? `<span style="font-size:.85rem; color:var(--ink-soft); font-weight:normal;">(${escapeHtml(a.subtitle)})</span>` : ''}</h4>
@@ -1950,7 +1950,7 @@ img, video, iframe {
     if (!title) return;
     const subtitle = prompt('Untertitel (z.B. One-Shot):', '');
     const desc = prompt('Beschreibung:');
-    const image = prompt('Bildpfad (z.B. assets/img/Applikationen/One-Shot.jpg):', 'assets/img/Applikationen/One-Shot.jpg');
+    const image = prompt('Bildpfad (z.B. assets/img/Applikationen/One-Shot.webp):', 'assets/img/Applikationen/One-Shot.webp');
 
     const m = getActiveMachine();
     if (!m.applications) m.applications = [];
@@ -1959,7 +1959,7 @@ img, video, iframe {
       title,
       subtitle,
       description: desc || '',
-      image: image || 'assets/img/Applikationen/One-Shot.jpg',
+      image: image || 'assets/img/Applikationen/One-Shot.webp',
       bullets: ['Exakte Dosierung', 'Schweizer Qualität']
     });
     renderApplications();
@@ -2048,16 +2048,16 @@ img, video, iframe {
     const grid = document.getElementById('media-library-grid');
     grid.innerHTML = '';
     const sampleImages = [
-      'assets/img/Produkte/Omega Compact.png',
+      'assets/img/Produkte/Omega-Compact.png',
       'assets/img/Produkte/omega.png',
       'assets/img/Produkte/alpha.png',
       'assets/img/Produkte/alpha_compact.png',
-      'assets/img/Produkte/eta.png',
-      'assets/img/Applikationen/One-Shot.jpg',
-      'assets/img/Applikationen/Solid.png',
-      'assets/img/Applikationen/Sandwich.jpg',
-      'assets/img/Applikationen/Dekorieren.jpg',
-      'assets/img/Applikationen/ColdPress-shell.png'
+      'assets/img/Produkte/eta.webp',
+      'assets/img/Applikationen/One-Shot.webp',
+      'assets/img/Applikationen/Solid.webp',
+      'assets/img/Applikationen/Sandwich.webp',
+      'assets/img/Applikationen/Dekorieren.webp',
+      'assets/img/Applikationen/ColdPress-shell.webp'
     ];
 
     sampleImages.forEach(imgUrl => {
@@ -2109,7 +2109,7 @@ img, video, iframe {
       badge: 'Neu',
       description: `${name} ist die neueste Generation modularer TRIKNO Giessmaschinen.`,
       longDescription: `${name} bietet maximale Flexibilität, unerreichte Dosiergenauigkeit und sekundenschnelle Formatwechsel.`,
-      image: 'assets/img/Produkte/Omega Compact.png',
+      image: 'assets/img/Produkte/Omega-Compact.png',
       videoUrl: 'https://www.youtube.com/embed/bzeZaDalT4Y',
       datasheetUrl: 'assets/pdf/TCM-Omega Compact_Technical DataSheet_DE.pdf',
       specs: [

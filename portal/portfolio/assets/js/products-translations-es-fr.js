@@ -135,13 +135,13 @@ window.TRIKNO_PRODUCTS_ES = {
       ],
       "products": [
         {
-          "image": "assets/img/Applikationen/Solid.png",
+          "image": "assets/img/Applikationen/Solid.webp",
           "title": "Barra de 100g",
           "stat1": "7.200 bares/h",
           "stat2": "720 kilos por hora"
         },
         {
-          "image": "assets/img/Applikationen/One-Shot.jpg",
+          "image": "assets/img/Applikationen/One-Shot.webp",
           "title": "10 g de praliné",
           "stat1": "8.640 bombones/h",
           "stat2": "86,4 kilogramos por hora"
@@ -2030,7 +2030,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Conchas y formas",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ColdPress-shell.webp",
         "items": [
           "Conchas de varios tamaños y formas.",
           "Redondos, cuadrados, ovalados y asimétricos."
@@ -2038,7 +2038,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Conchas y mitades de barra",
-        "image": "assets/img/Applikationen/Hohlformen.png",
+        "image": "assets/img/Applikationen/Hohlformen.webp",
         "items": [
           "Conchas de barra y mitades de esfera hueca",
           "Grosor de pared ultrafino"
@@ -2744,7 +2744,7 @@ window.TRIKNO_PRODUCTS_ES = {
     "applications": [
       {
         "title": "Inspección de moldes",
-        "image": "assets/img/Produkte/vision-control.png",
+        "image": "assets/img/Produkte/vision-control.webp",
         "items": [
           "Inspección 100% óptica de todas las cavidades del molde.",
           "Detección de residuos antes de depositarlos."
@@ -2776,7 +2776,7 @@ window.TRIKNO_PRODUCTS_ES = {
     "applications": [
       {
         "title": "Tampón de molde Paternoster",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ColdPress-shell.webp",
         "items": [
           "Sistema de almacenamiento intermedio y almacenamiento para hasta 6 moldes por nivel",
           "Diseño compacto para anchos de molde de 275 mm a 650 mm",
@@ -2785,7 +2785,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Retorno del molde aéreo",
-        "image": "assets/img/Applikationen/Hohlformen.png",
+        "image": "assets/img/Applikationen/Hohlformen.webp",
         "items": [
           "Transporte de regreso que ahorra espacio bajo el techo de la fábrica",
           "Puenteo de altura vertical de hasta 6 metros."
@@ -2793,7 +2793,7 @@ window.TRIKNO_PRODUCTS_ES = {
       },
       {
         "title": "Enfriamiento vertical",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/Solid.webp",
         "items": [
           "Función de torre de enfriamiento integrada para una cristalización suave del chocolate",
           "Ejecución opcional con o sin refrigeración activa"
@@ -2875,7 +2875,7 @@ window.TRIKNO_PRODUCTS_ES = {
         ]
       }
     ],
-    "cutoutImage": "assets/img/Produkte/Roboter.jpg",
+    "cutoutImage": "assets/img/Produkte/Roboter.webp",
     "pdf": "/assets/pdf/THS-Handling System_Technical DataSheet_EN.pdf",
     "description": "Las celdas robóticas TRIKNO automatizan la inserción, paletización y embalaje con la máxima precisión y un agarre suave para productos de chocolate delicados.",
     "variantsTitle": "Variantes de diseño",
@@ -3541,13 +3541,13 @@ window.TRIKNO_PRODUCTS_FR = {
       ],
       "products": [
         {
-          "image": "assets/img/Applikationen/Solid.png",
+          "image": "assets/img/Applikationen/Solid.webp",
           "title": "Barre de 100g",
           "stat1": "7 200 bars/h",
           "stat2": "720kg/h"
         },
         {
-          "image": "assets/img/Applikationen/One-Shot.jpg",
+          "image": "assets/img/Applikationen/One-Shot.webp",
           "title": "10g Praliné",
           "stat1": "8 640 pralines/h",
           "stat2": "86,4 kg/heure"
@@ -5436,7 +5436,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Coquilles et formes",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ColdPress-shell.webp",
         "items": [
           "Coquilles de différentes tailles et formes",
           "Rond, carré, ovale et asymétrique"
@@ -5444,7 +5444,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Coquilles et moitiés de barres",
-        "image": "assets/img/Applikationen/Hohlformen.png",
+        "image": "assets/img/Applikationen/Hohlformen.webp",
         "items": [
           "Coquilles de barre et moitiés de sphère creuse",
           "Épaisseur de paroi ultra fine"
@@ -6150,7 +6150,7 @@ window.TRIKNO_PRODUCTS_FR = {
     "applications": [
       {
         "title": "Inspection des moisissures",
-        "image": "assets/img/Produkte/vision-control.png",
+        "image": "assets/img/Produkte/vision-control.webp",
         "items": [
           "Inspection optique à 100 % de toutes les cavités du moule",
           "Détection des résidus avant dépôt"
@@ -6182,7 +6182,7 @@ window.TRIKNO_PRODUCTS_FR = {
     "applications": [
       {
         "title": "Tampon de moisissure Paternoster",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ColdPress-shell.webp",
         "items": [
           "Système tampon et de stockage pour jusqu'à 6 moules par niveau",
           "Conception compacte pour des largeurs de moule de 275 mm à 650 mm",
@@ -6191,7 +6191,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Retour du moule aérien",
-        "image": "assets/img/Applikationen/Hohlformen.png",
+        "image": "assets/img/Applikationen/Hohlformen.webp",
         "items": [
           "Transport retour peu encombrant sous le plafond de l'usine",
           "Pont vertical jusqu'à 6 mètres"
@@ -6199,7 +6199,7 @@ window.TRIKNO_PRODUCTS_FR = {
       },
       {
         "title": "Refroidissement vertical",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/Solid.webp",
         "items": [
           "Fonction tour de refroidissement intégrée pour une cristallisation douce du chocolat",
           "Exécution au choix avec ou sans refroidissement actif"
@@ -6281,7 +6281,7 @@ window.TRIKNO_PRODUCTS_FR = {
         ]
       }
     ],
-    "cutoutImage": "assets/img/Produkte/Roboter.jpg",
+    "cutoutImage": "assets/img/Produkte/Roboter.webp",
     "pdf": "/assets/pdf/THS-Handling System_Technical DataSheet_EN.pdf",
     "description": "Les cellules robotisées TRIKNO automatisent l’insertion, la palettisation et l’emballage avec une précision maximale et une préhension douce pour les produits en chocolat délicats.",
     "variantsTitle": "Variantes d’exécution",

@@ -218,13 +218,13 @@ window.TRIKNO_PRODUCTS = [
           "title": "100g Tafel",
           "stat1": "7'200 Tafeln/h",
           "stat2": "720 kg/h",
-          "image": "assets/img/Applikationen/Solid.png"
+          "image": "assets/img/Applikationen/Solid.webp"
         },
         {
           "title": "10g Praline",
           "stat1": "8'640 Pralinen/h",
           "stat2": "86.4 kg/h",
-          "image": "assets/img/Applikationen/One-Shot.jpg"
+          "image": "assets/img/Applikationen/One-Shot.webp"
         }
       ]
     },
@@ -516,13 +516,13 @@ window.TRIKNO_PRODUCTS = [
           "title": "100g Tafel",
           "stat1": "3'600 Tafeln/h",
           "stat2": "360 kg/h",
-          "image": "assets/img/Applikationen/Solid.png"
+          "image": "assets/img/Applikationen/Solid.webp"
         },
         {
           "title": "10g Praline",
           "stat1": "8'640 Pralinen/h",
           "stat2": "86.4 kg/h",
-          "image": "assets/img/Applikationen/One-Shot.jpg"
+          "image": "assets/img/Applikationen/One-Shot.webp"
         }
       ]
     },
@@ -856,13 +856,13 @@ window.TRIKNO_PRODUCTS = [
           "title": "100g Tafel",
           "stat1": "12'240 Tafeln/h",
           "stat2": "1'240 kg/h",
-          "image": "assets/img/Applikationen/Solid.png"
+          "image": "assets/img/Applikationen/Solid.webp"
         },
         {
           "title": "10g Praline",
           "stat1": "28'800 Pralinen/h",
           "stat2": "288 kg/h",
-          "image": "assets/img/Applikationen/One-Shot.jpg"
+          "image": "assets/img/Applikationen/One-Shot.webp"
         }
       ]
     },
@@ -1188,13 +1188,13 @@ window.TRIKNO_PRODUCTS = [
               "title": "100g Tafel",
               "stat1": "16'320 Tafeln/h",
               "stat2": "1'632 kg/h",
-              "image": "assets/img/Applikationen/Solid.png"
+              "image": "assets/img/Applikationen/Solid.webp"
             },
             {
               "title": "10g Praline",
               "stat1": "86'400 Pralinen/h",
               "stat2": "864 kg/h",
-              "image": "assets/img/Applikationen/One-Shot.jpg"
+              "image": "assets/img/Applikationen/One-Shot.webp"
             }
           ]
         },
@@ -1470,13 +1470,13 @@ window.TRIKNO_PRODUCTS = [
               "title": "100g Tafel",
               "stat1": "9'000 Tafeln/h",
               "stat2": "900 kg/h",
-              "image": "assets/img/Applikationen/Nusse_Fruechte.jpg"
+              "image": "assets/img/Applikationen/Nusse_Fruechte.webp"
             },
             {
               "title": "10g Praline",
               "stat1": "28'800 Pralinen/h",
               "stat2": "288 kg/h",
-              "image": "assets/img/Applikationen/One-Shot.jpg"
+              "image": "assets/img/Applikationen/One-Shot.webp"
             }
           ]
         },
@@ -1927,13 +1927,13 @@ window.TRIKNO_PRODUCTS = [
           "title": "100g Tafel",
           "stat1": "9'000 Tafeln/h",
           "stat2": "900 kg/h",
-          "image": "assets/img/Applikationen/Nusse_Fruechte.jpg"
+          "image": "assets/img/Applikationen/Nusse_Fruechte.webp"
         },
         {
           "title": "10g Praline",
           "stat1": "28'800 Pralinen/h",
           "stat2": "288 kg/h",
-          "image": "assets/img/Applikationen/One-Shot.jpg"
+          "image": "assets/img/Applikationen/One-Shot.webp"
         }
       ]
     }
@@ -2200,13 +2200,13 @@ window.TRIKNO_PRODUCTS = [
               "title": "100g Tafel",
               "stat1": "10'800 Tafeln/h",
               "stat2": "1'080 kg/h",
-              "image": "assets/img/Applikationen/Solid.png"
+              "image": "assets/img/Applikationen/Solid.webp"
             },
             {
               "title": "10g Praline",
               "stat1": "86'400 Pralinen/h",
               "stat2": "864 kg/h",
-              "image": "assets/img/Applikationen/One-Shot.jpg"
+              "image": "assets/img/Applikationen/One-Shot.webp"
             }
           ]
         },
@@ -2508,13 +2508,13 @@ window.TRIKNO_PRODUCTS = [
               "title": "100g Tafel",
               "stat1": "9'000 Tafeln/h",
               "stat2": "900 kg/h",
-              "image": "assets/img/Applikationen/Nusse_Fruechte.jpg"
+              "image": "assets/img/Applikationen/Nusse_Fruechte.webp"
             },
             {
               "title": "10g Praline",
               "stat1": "28'800 Pralinen/h",
               "stat2": "288 kg/h",
-              "image": "assets/img/Applikationen/One-Shot.jpg"
+              "image": "assets/img/Applikationen/One-Shot.webp"
             }
           ]
         },
@@ -2988,13 +2988,13 @@ window.TRIKNO_PRODUCTS = [
           "title": "100g Tafel",
           "stat1": "9'000 Tafeln/h",
           "stat2": "900 kg/h",
-          "image": "assets/img/Applikationen/Nusse_Fruechte.jpg"
+          "image": "assets/img/Applikationen/Nusse_Fruechte.webp"
         },
         {
           "title": "10g Praline",
           "stat1": "28'800 Pralinen/h",
           "stat2": "288 kg/h",
-          "image": "assets/img/Applikationen/One-Shot.jpg"
+          "image": "assets/img/Applikationen/One-Shot.webp"
         }
       ]
     }
@@ -3154,13 +3154,13 @@ window.TRIKNO_PRODUCTS = [
           "title": "Tafeln & Inklusionen",
           "stat1": "Vertikalvibration (Magnet)",
           "stat2": "Frequenz einstellbar",
-          "image": "assets/img/Applikationen/Solid.png"
+          "image": "assets/img/Applikationen/Solid.webp"
         },
         {
           "title": "Pralinen & Dekor",
           "stat1": "Boden- & Seitenvibration",
           "stat2": "Flüsterleiser Betrieb",
-          "image": "assets/img/Applikationen/Dekorieren.jpg"
+          "image": "assets/img/Applikationen/Dekorieren.webp"
         }
       ],
       "specs": [
@@ -3551,13 +3551,13 @@ window.TRIKNO_PRODUCTS = [
           "title": "Schalen",
           "stat1": "ab 1.0 mm Wandstärke",
           "stat2": "bis zu 30 Formen/min",
-          "image": "assets/img/Applikationen/ColdPress-shell.png"
+          "image": "assets/img/Applikationen/ColdPress-shell.webp"
         },
         {
           "title": "Hohleier & Kugeln",
           "stat1": "1.0 … 1.8 mm Wandstärke",
           "stat2": "mit / ohne Schmelzrand",
-          "image": "assets/img/Applikationen/Hohlformen.png"
+          "image": "assets/img/Applikationen/Hohlformen.webp"
         }
       ],
       "specs": [
@@ -3632,7 +3632,7 @@ window.TRIKNO_PRODUCTS = [
       },
       {
         "title": "Schalen & Formen",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ColdPress-shell.webp",
         "items": [
           "Schalen in diversen Grössen & Formen",
           "Rund, eckig, oval und asymmetrisch"
@@ -3640,7 +3640,7 @@ window.TRIKNO_PRODUCTS = [
       },
       {
         "title": "Riegelschalen & Halbkugeln",
-        "image": "assets/img/Applikationen/Hohlformen.png",
+        "image": "assets/img/Applikationen/Hohlformen.webp",
         "items": [
           "Riegelschalen & Hohlkugelhälften",
           "Hauchdünne Wandstärken"
@@ -3799,13 +3799,13 @@ window.TRIKNO_PRODUCTS = [
           "title": "Hohlfiguren",
           "stat1": "Bis zu 24 Formen",
           "stat2": "Formen bis 500x500 mm",
-          "image": "assets/img/Applikationen/Hohlformen.png"
+          "image": "assets/img/Applikationen/Hohlformen.webp"
         },
         {
           "title": "Hohlkugeln & Eier",
           "stat1": "Porenfreie Wandstärke",
           "stat2": "Biaxiale Rotation",
-          "image": "assets/img/Applikationen/ColdPress-shell.png"
+          "image": "assets/img/Applikationen/ColdPress-shell.webp"
         }
       ],
       "bulletsTitle": "Technische Highlights & Aufbau:",
@@ -4105,13 +4105,13 @@ window.TRIKNO_PRODUCTS = [
           "title": "Tafeln & Inklusionen",
           "stat1": "Kühlstrecke 9 – 500 m",
           "stat2": "Formbreite bis 650 mm",
-          "image": "assets/img/Applikationen/Solid.png"
+          "image": "assets/img/Applikationen/Solid.webp"
         },
         {
           "title": "Pralinen & Riegel",
           "stat1": "Beidseitige Kühlung",
           "stat2": "One / Triple / Quatro Shot",
-          "image": "assets/img/Applikationen/One-Shot.jpg"
+          "image": "assets/img/Applikationen/One-Shot.webp"
         }
       ],
       "specs": [
@@ -4366,13 +4366,13 @@ window.TRIKNO_PRODUCTS = [
           "title": "Tafeln & Riegel",
           "stat1": "Bis zu 24 Formen/min",
           "stat2": "Präzision < 0.1 mm",
-          "image": "assets/img/Applikationen/Solid.png"
+          "image": "assets/img/Applikationen/Solid.webp"
         },
         {
           "title": "Pralinen & Blister",
           "stat1": "Vakuum- oder Klopfstation",
           "stat2": "Pick'n'Turn & Pick'n'Place",
-          "image": "assets/img/Applikationen/One-Shot.jpg"
+          "image": "assets/img/Applikationen/One-Shot.webp"
         }
       ],
       "specs": [
@@ -4606,13 +4606,13 @@ window.TRIKNO_PRODUCTS = [
           "title": "Tafeln & Pralinen",
           "stat1": "24/7 Live-Kontrolle",
           "stat2": "RFID-Formerkennung",
-          "image": "assets/img/Applikationen/Gesamtsortiment.jpg"
+          "image": "assets/img/Applikationen/Gesamtsortiment.webp"
         },
         {
           "title": "Formen-Magazin",
           "stat1": "25 Formen Speicher",
           "stat2": "Fliegender Formwechsel",
-          "image": "assets/img/Applikationen/One-Shot.jpg"
+          "image": "assets/img/Applikationen/One-Shot.webp"
         }
       ],
       "bulletsTitle": "Funktionsumfang & Anwendung:",
@@ -4658,7 +4658,7 @@ window.TRIKNO_PRODUCTS = [
     "applications": [
       {
         "title": "Formenprüfung",
-        "image": "assets/img/Produkte/vision-control.png",
+        "image": "assets/img/Produkte/vision-control.webp",
         "items": [
           "100% optische Inspektion aller Formkavitäten",
           "Erkennung von Produktresten vor dem Giessen"
@@ -4729,7 +4729,7 @@ window.TRIKNO_PRODUCTS = [
     "applications": [
       {
         "title": "Formenpaternoster (Puffer)",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ColdPress-shell.webp",
         "items": [
           "Puffer- und Speichersystem für bis zu 6 Formen pro Lage",
           "Kompakte Bauweise für Formenbreiten von 275 mm bis 650 mm",
@@ -4738,7 +4738,7 @@ window.TRIKNO_PRODUCTS = [
       },
       {
         "title": "Überkopf-Rücktransport",
-        "image": "assets/img/Applikationen/Hohlformen.png",
+        "image": "assets/img/Applikationen/Hohlformen.webp",
         "items": [
           "Platzsparender Formenrücktransport unter der Hallendecke",
           "Vertikale Höhenüberwindung bis zu 6 Meter"
@@ -4746,7 +4746,7 @@ window.TRIKNO_PRODUCTS = [
       },
       {
         "title": "Vertikale Kühlung",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/Solid.webp",
         "items": [
           "Integrierte Kühlturm-Funktion zur schonenden Kristallisation",
           "Ausführung wahlweise mit oder ohne aktive Kühlung"
@@ -4759,8 +4759,8 @@ window.TRIKNO_PRODUCTS = [
     "name": "Roboter (Handling)",
     "kicker": "Vielseitig einsetzbar",
     "category": "Peripheriegeräte",
-    "image": "assets/img/Produkte/Roboter.jpg",
-    "cutoutImage": "assets/img/Produkte/Roboter.jpg",
+    "image": "assets/img/Produkte/Roboter.webp",
+    "cutoutImage": "assets/img/Produkte/Roboter.webp",
     "pdf": "/assets/pdf/THS-Handling System_Technisches Datenblatt.pdf",
     "video": "https://youtube.com/playlist?list=PLT18enincwpY&si=geY_NaUnwO3LjxxV",
     "youtubePlaylist": "https://youtube.com/playlist?list=PLT18enincwpY&si=geY_NaUnwO3LjxxV",

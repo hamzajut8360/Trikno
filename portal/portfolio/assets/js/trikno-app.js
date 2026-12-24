@@ -1013,7 +1013,7 @@
     var gridClass = (cardsCount <= 2) ? 'cols-2' : ((cardsCount <= 4) ? 'cols-2-or-4' : 'cols-3');
 
     var cardsHtml = appsList.map(function(app) {
-      var img = app.image || 'assets/img/Applikationen/Solid.png';
+      var img = app.image || 'assets/img/Applikationen/Solid.webp';
 
       var bulletsHtml = '';
       if (Array.isArray(app.items) && app.items.length > 0) {
