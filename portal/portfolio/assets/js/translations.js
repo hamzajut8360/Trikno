@@ -518,13 +518,13 @@ window.TRIKNO_PRODUCTS_EN = {
       ],
       "products": [
         {
-          "image": "assets/img/Applikationen/Solid.png",
+          "image": "assets/img/Applikationen/Solid.webp",
           "title": "100g Bar",
           "stat1": "7,200 bars/h",
           "stat2": "720 kg/h"
         },
         {
-          "image": "assets/img/Applikationen/One-Shot.jpg",
+          "image": "assets/img/Applikationen/One-Shot.webp",
           "title": "10g Praline",
           "stat1": "8,640 pralines/h",
           "stat2": "86.4 kg/h"
@@ -2413,7 +2413,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Shells & Shapes",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ColdPress-shell.webp",
         "items": [
           "Shells in various sizes and shapes",
           "Round, square, oval, and asymmetric"
@@ -2421,7 +2421,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Bar Shells & Halves",
-        "image": "assets/img/Applikationen/Hohlformen.png",
+        "image": "assets/img/Applikationen/Hohlformen.webp",
         "items": [
           "Bar shells & hollow sphere halves",
           "Ultra-thin wall thickness"
@@ -3127,7 +3127,7 @@ window.TRIKNO_PRODUCTS_EN = {
     "applications": [
       {
         "title": "Mold Inspection",
-        "image": "assets/img/Produkte/vision-control.png",
+        "image": "assets/img/Produkte/vision-control.webp",
         "items": [
           "100% optical inspection of all mold cavities",
           "Detection of residue before depositing"
@@ -3159,7 +3159,7 @@ window.TRIKNO_PRODUCTS_EN = {
     "applications": [
       {
         "title": "Paternoster Mould Buffer",
-        "image": "assets/img/Applikationen/ColdPress-shell.png",
+        "image": "assets/img/Applikationen/ColdPress-shell.webp",
         "items": [
           "Buffer and storage system for up to 6 moulds per tier",
           "Compact design for mould widths from 275 mm to 650 mm",
@@ -3168,7 +3168,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Overhead Mould Return",
-        "image": "assets/img/Applikationen/Hohlformen.png",
+        "image": "assets/img/Applikationen/Hohlformen.webp",
         "items": [
           "Space-saving return transport under the factory ceiling",
           "Vertical height bridging up to 6 meters"
@@ -3176,7 +3176,7 @@ window.TRIKNO_PRODUCTS_EN = {
       },
       {
         "title": "Vertical Cooling",
-        "image": "assets/img/Applikationen/Solid.png",
+        "image": "assets/img/Applikationen/Solid.webp",
         "items": [
           "Integrated cooling tower function for gentle chocolate crystallization",
           "Execution optionally with or without active cooling"
@@ -3258,7 +3258,7 @@ window.TRIKNO_PRODUCTS_EN = {
         ]
       }
     ],
-    "cutoutImage": "assets/img/Produkte/Roboter.jpg",
+    "cutoutImage": "assets/img/Produkte/Roboter.webp",
     "pdf": "/assets/pdf/THS-Handling System_Technical DataSheet_EN.pdf",
     "description": "TRIKNO robot cells automate inserting, palletizing, and packaging with maximum precision and gentle gripping behavior for delicate chocolate products.",
     "variantsTitle": "Design Variants",
