@@ -2,6 +2,7 @@
 window.TRIKNO_FIREBASE_CONFIG = {
   apiKey: "AIzaSyCeJ5E2sKpnXdFhm287RnfMhJklaZbzypM",
   authDomain: "trikno-portal.firebaseapp.com",
+  databaseURL: "https://trikno-portal-default-rtdb.firebaseio.com",
   projectId: "trikno-portal",
   storageBucket: "trikno-portal.firebasestorage.app",
   messagingSenderId: "997862084206",

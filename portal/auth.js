@@ -3,6 +3,45 @@
   const SESSION_KEY = 'trikno_portal_user';
   const DYNAMIC_USERS_KEY = 'trikno_portal_dynamic_users';
   const DELETED_USERS_KEY = 'trikno_portal_deleted_users';
+  const RTDB_STORE_URL = ((window.TRIKNO_FIREBASE_CONFIG && window.TRIKNO_FIREBASE_CONFIG.databaseURL) || 'https://trikno-portal-default-rtdb.firebaseio.com').replace(/\/+$/, '') + '/portal_store.json';
+
+  async function syncFromCloud() {
+    try {
+      const res = await fetch(RTDB_STORE_URL + '?t=' + Date.now(), { cache: 'no-store' });
+      if (!res.ok) return null;
+      const data = await res.json();
+      if (data && typeof data === 'object') {
+        if (Array.isArray(data.dynamicUsers)) {
+          saveDynamicUsers(data.dynamicUsers);
+        }
+        if (Array.isArray(data.deletedUsers)) {
+          saveDeletedUsers(data.deletedUsers);
+        }
+        return data;
+      }
+    } catch (e) {
+      console.warn('Cloud user sync read:', e);
+    }
+    return null;
+  }
+
+  async function pushToCloud(dynamic, deleted) {
+    try {
+      await fetch(RTDB_STORE_URL, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          dynamicUsers: Array.isArray(dynamic) ? dynamic : [],
+          deletedUsers: Array.isArray(deleted) ? deleted : [],
+          updatedAt: new Date().toISOString()
+        })
+      });
+      return true;
+    } catch (e) {
+      console.warn('Cloud user sync write:', e);
+      return false;
+    }
+  }
 
   // Helper: Get dynamically added users from storage
   function getDynamicUsers() {
@@ -71,6 +110,9 @@
     if (!email || !password) {
       return { success: false, message: (window.TriknoI18n ? window.TriknoI18n.t("errEmpty") : "Bitte geben Sie E-Mail und Passwort ein.") };
     }
+
+    // Pull latest users/deletions from cloud database before checking credentials
+    await syncFromCloud();
 
     const deletedEmails = new Set(getDeletedUsers().map(e => e.toLowerCase()));
     if (deletedEmails.has(email)) {
@@ -170,6 +212,9 @@
     const deleted = getDeletedUsers().filter(e => e.toLowerCase() !== email);
     saveDeletedUsers(deleted);
 
+    // Sync updated user list to Firebase Realtime Database for all devices
+    await pushToCloud(dynamic, deleted);
+
     // Also register in Live Firebase Cloud Auth
     let fbSuccess = false;
     if (window.firebase && window.firebase.auth && window.TRIKNO_FIREBASE_CONFIG) {
@@ -194,7 +239,7 @@
     };
   }
 
-  function deleteUser(email) {
+  async function deleteUser(email) {
     email = (email || '').trim().toLowerCase();
     if (!email) return { success: false };
 
@@ -208,6 +253,7 @@
       saveDeletedUsers(deleted);
     }
 
+    await pushToCloud(dynamic, deleted);
     return { success: true };
   }
 
@@ -220,6 +266,7 @@
     getAllAccounts: getAllAccounts,
     addUser: addUser,
     deleteUser: deleteUser,
+    syncFromCloud: syncFromCloud,
     generatePassword: generatePassword
   };
   window.TriknoAuth = window.PortalAuth;

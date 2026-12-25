@@ -295,6 +295,8 @@ img { max-width: 100%; display: block; }
 /* Table */
 .table-wrap {
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  width: 100%;
 }
 .portal-table {
   width: 100%;
@@ -617,9 +619,9 @@ function copyCreds(email, pwd) {
   });
 }
 
-function removeUser(email) {
+async function removeUser(email) {
   if (confirm(`${TriknoI18n.t('deleteConfirm')} "${email}"?`)) {
-    PortalAuth.deleteUser(email);
+    await PortalAuth.deleteUser(email);
     renderUsers();
   }
 }
@@ -659,6 +661,11 @@ window.addEventListener('trikno-lang-change', function () {
 });
 autoGenerate();
 renderUsers();
+if (PortalAuth.syncFromCloud) {
+  PortalAuth.syncFromCloud().then(function () {
+    renderUsers();
+  });
+}
 </script>
 
 </body>
