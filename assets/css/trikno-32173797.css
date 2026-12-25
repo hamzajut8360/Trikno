@@ -920,28 +920,29 @@ img, video, iframe {
     flex-shrink: 0 !important;
   }
   .lang-btn {
-    padding: 5px 8px !important;
-    font-size: 0.72rem !important;
+    padding: 5px 7px !important;
+    font-size: 0.70rem !important;
   }
   .header-cta .btn-portal-header {
     display: inline-flex !important;
-    padding: 5px 9px !important;
-    font-size: 0.72rem !important;
+    padding: 5px 8px !important;
+    font-size: 0.70rem !important;
     gap: 4px !important;
     white-space: nowrap !important;
   }
   .header-inner {
     padding: 6px 10px !important;
-    gap: 6px !important;
+    gap: 8px !important;
     width: 100% !important;
   }
   .brand {
-    flex-shrink: 1 !important;
+    flex-shrink: 0 !important;
+    margin-right: 4px !important;
     min-width: 0 !important;
   }
   .brand img {
-    height: 22px !important;
-    max-width: 96px !important;
+    height: 20px !important;
+    max-width: 86px !important;
     width: auto !important;
   }
   .nav-toggle {

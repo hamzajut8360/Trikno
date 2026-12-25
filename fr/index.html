@@ -81,6 +81,7 @@
     <p class="lede">Nous fournissons nos systèmes de dosage, périphériques et ColdPress aux fabricants de confiserie du monde entier – des chocolatiers artisans aux plus grandes lignes de production industrielle.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="produkte">Découvrir les produits</a>
+      <button type="button" class="btn btn-ghost-light" id="btn-hero-trikno-video" style="display:inline-flex;align-items:center;gap:8px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Vidéo TRIKNO</span></button>
     </div>
   </div>
 </section>
@@ -570,5 +571,32 @@ document.addEventListener('DOMContentLoaded', function () {
       if (b) b.setAttribute('aria-expanded', 'false');
     });
   });</script>
+<div class="trikno-prod-video-modal" id="trikno-hero-video-modal" role="dialog" aria-modal="true" aria-labelledby="trikno-hero-video-title">
+  <div class="trikno-prod-video-dialog">
+    <div class="trikno-prod-video-head">
+      <span id="trikno-hero-video-title">Vidéo TRIKNO</span>
+      <button type="button" class="trikno-prod-video-close" id="trikno-hero-video-close" aria-label="Fermer">&times;</button>
+    </div>
+    <div class="trikno-prod-video-wrap">
+      <iframe id="trikno-hero-video-iframe" title="Vidéo TRIKNO" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  var openBtn = document.getElementById('btn-hero-trikno-video');
+  var modal = document.getElementById('trikno-hero-video-modal');
+  var closeBtn = document.getElementById('trikno-hero-video-close');
+  var iframe = document.getElementById('trikno-hero-video-iframe');
+  var YT_SRC = 'https://www.youtube-nocookie.com/embed/P3FV-z-8sNE?autoplay=1&rel=0';
+  if (!openBtn || !modal || !iframe) return;
+  function openModal() { iframe.setAttribute('src', YT_SRC); modal.classList.add('is-open'); }
+  function closeModal() { modal.classList.remove('is-open'); iframe.setAttribute('src', 'about:blank'); }
+  openBtn.addEventListener('click', openModal);
+  if (closeBtn) closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal(); });
+})();
+</script>
 </body>
 </html>
