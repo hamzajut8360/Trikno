@@ -69,7 +69,7 @@ p{ margin:0 0 1em; color:var(--ink-soft); max-width:70ch; font-size:1.08rem; }
 a{ color:var(--ink); text-decoration:none; transition:color .18s ease; }
 a:hover{ color:var(--blue-dark); }
 
-img{ max-width:100%; display:block; }
+img{ max-width:100%; height:auto; display:block; }
 
 .container{ max-width:var(--container); margin:0 auto; padding:0 28px; }
 
@@ -1028,3 +1028,4 @@ img, video, iframe {
 }
 .lang-menu { pointer-events:auto !important; }
 .lang-opt { pointer-events:auto !important; cursor:pointer !important; }
+.site-footer img[src*="trikno-logo-footer"], footer img[src*="trikno-logo-footer"]{ width:auto !important; height:38px; max-width:100%; }
