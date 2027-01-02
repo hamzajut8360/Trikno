@@ -15,6 +15,21 @@ RewriteRule ^en-nuesse-und-fruechte/?$ en/nuesse-und-fruechte [R=301,NC,L]
 RewriteRule ^en-freidressieren/?$ en/freidressieren [R=301,NC,L]
 RewriteRule ^en-hohlformen/?$ en/hohlformen [R=301,NC,L]
 
+# Legacy 404 URL redirects from Google Search Console
+RewriteRule ^(?:de/)?Home\.htm$ / [R=301,NC,L]
+RewriteRule ^en/Home\.htm$ /en/ [R=301,NC,L]
+RewriteRule ^fr/Home(?:\.htm)?$ /fr/ [R=301,NC,L]
+RewriteRule ^impressum\.html$ /kontakt [R=301,NC,L]
+RewriteRule ^en/(?:en-News/)?en-impressum\.html$ /en/kontakt [R=301,NC,L]
+RewriteRule ^en/en-News/en-unternehmen\.html$ /en/unternehmen [R=301,NC,L]
+RewriteRule ^en/(?:en-News/en-)?produkte-alt\.html$ /en/produkte [R=301,NC,L]
+RewriteRule ^en/dienstleistungen\.html$ /en/dienstleistungen [R=301,NC,L]
+RewriteRule ^en/(?:en-News/)?(?:en-)?news\.html$ /en/news [R=301,NC,L]
+RewriteRule ^en/en-News/.*\.html$ /en/news [R=301,NC,L]
+RewriteRule ^News/(?:fooma-review|hi-flex-story-brazil)\.html$ /news [R=301,NC,L]
+RewriteRule ^fr/assets/pdf/(.*)$ /assets/pdf/$1 [R=301,NC,L]
+RewriteRule ^es/News/([^/]+\.pdf)$ /assets/pdf/$1 [R=301,NC,L]
+
 # Special directory conflicts: prioritize the main overview pages
 RewriteRule ^news/?$ news.html [NC,L]
 RewriteRule ^en/news/?$ en/news.html [NC,L]

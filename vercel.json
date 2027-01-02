@@ -76,6 +76,25 @@
     { "source": "/es/en-hohlformen", "destination": "/es/hohlformen", "permanent": true },
     { "source": "/fr/en-nuesse-und-fruechte", "destination": "/fr/nuesse-und-fruechte", "permanent": true },
     { "source": "/fr/en-freidressieren", "destination": "/fr/freidressieren", "permanent": true },
-    { "source": "/fr/en-hohlformen", "destination": "/fr/hohlformen", "permanent": true }
+    { "source": "/fr/en-hohlformen", "destination": "/fr/hohlformen", "permanent": true },
+    { "source": "/Home.htm", "destination": "/", "permanent": true },
+    { "source": "/de/Home.htm", "destination": "/", "permanent": true },
+    { "source": "/en/Home.htm", "destination": "/en/", "permanent": true },
+    { "source": "/fr/Home.htm", "destination": "/fr/", "permanent": true },
+    { "source": "/fr/Home", "destination": "/fr/", "permanent": true },
+    { "source": "/impressum.html", "destination": "/kontakt", "permanent": true },
+    { "source": "/en/en-impressum.html", "destination": "/en/kontakt", "permanent": true },
+    { "source": "/en/en-News/en-impressum.html", "destination": "/en/kontakt", "permanent": true },
+    { "source": "/en/en-News/en-unternehmen.html", "destination": "/en/unternehmen", "permanent": true },
+    { "source": "/en/produkte-alt.html", "destination": "/en/produkte", "permanent": true },
+    { "source": "/en/en-News/en-produkte-alt.html", "destination": "/en/produkte", "permanent": true },
+    { "source": "/en/dienstleistungen.html", "destination": "/en/dienstleistungen", "permanent": true },
+    { "source": "/en/en-news.html", "destination": "/en/news", "permanent": true },
+    { "source": "/en/news.html", "destination": "/en/news", "permanent": true },
+    { "source": "/en/en-News/:slug*", "destination": "/en/news", "permanent": true },
+    { "source": "/News/fooma-review.html", "destination": "/news", "permanent": true },
+    { "source": "/News/hi-flex-story-brazil.html", "destination": "/news", "permanent": true },
+    { "source": "/fr/assets/pdf/:file*", "destination": "/assets/pdf/:file*", "permanent": true },
+    { "source": "/es/News/:file*.pdf", "destination": "/assets/pdf/:file*.pdf", "permanent": true }
   ]
 }
